@@ -7,7 +7,7 @@ title: "Lembar Kerja Bab 05"
 
 ---
 
-> **“Produk yang canggih belum tentu bernilai. Nilai lahir ketika pengetahuan, pekerjaan, dan layanan sungguh-sungguh menjawab persoalan manusia.”**
+> **"Produk yang canggih belum tentu bernilai. Nilai lahir ketika pengetahuan, pekerjaan, dan layanan sungguh-sungguh menjawab persoalan manusia."**
 > — *Komunikasi Interpersonal dan Publik*, Bab 5
 
 ---
@@ -42,10 +42,12 @@ Jika narasumber mengalami kebuntuan selama wawancara, gunakan jenis pertanyaan b
 ## 📝 FASE 2: LEMBAR PENGERJAAN MAHASISWA
 
 ### 👥 1. Profil Narasumber (Disamarkan Demi Privasi)
-*   **Nama Samaran:** 
-*   **Peran/Pekerjaan Nyata:** 
-*   **Domain Hubungan:** Rekan Kerja / Pelanggan / Rekan Mahasiswa *(Coret yang tidak perlu)*
-*   **Konteks Lingkungan:** *(Misal: Kantin Kampus, Kelompok Proyek Kelas, Administrasi Jurusan)*
+*   **Nama Samaran:** C
+*   **Peran/Pekerjaan Nyata:** Mahasiswa, teman satu jurusan
+*   **Domain Hubungan:** Rekan Kerja (rekan sebaya dalam lingkup akademik)
+*   **Konteks Lingkungan:** Percakapan personal melalui DM Discord, 20 Oktober 2026, setelah sebelumnya saya membagikan panduan akses psikiater lewat BPJS di grup angkatan
+
+*Catatan etis:* C memberi izin lisan agar percakapan ini dipakai sebagai bahan tugas dengan identitas disamarkan. Isi percakapan tidak dibagikan ke grup atau pihak lain.
 
 ---
 
@@ -53,23 +55,38 @@ Jika narasumber mengalami kebuntuan selama wawancara, gunakan jenis pertanyaan b
 
 #### **Pertanyaan 1: Kejadian Nyata & Contoh Konkret**
 *   *Tuliskan pertanyaan Anda & contoh kasus nyata yang diceritakan narasumber:*
-    > 
+    > Saya membuka percakapan dengan menanyakan kabar dan menyinggung pertanyaan C di grup beberapa waktu sebelumnya soal cara ke psikiater lewat BPJS. Saya bertanya: *"Waktu itu kamu sempat tanya soal psikiater kan? Sekarang gimana, masih kepikiran?"*
+    >
+    > C menjawab bahwa ia sudah membaca panduan yang saya bagikan sampai selesai, dan panduan itu tidak membingungkan. Ia juga sudah mencatat alur Mobile JKN → FKTP → rujukan → faskes lanjutan. Namun sampai percakapan itu berlangsung, ia belum melakukan satu langkah pun, termasuk mendaftar dan memilih FKTP.
+    >
+    > Ketika saya tanyakan bagian mana yang membuatnya belum bergerak, C menyebut bahwa masalahnya bukan pada langkah-langkahnya. Ia menggambarkan bahwa pergi ke psikiater terasa seperti mengakui ada sesuatu yang salah pada dirinya, dan ia belum siap menghadapi pertanyaan orang lain jika sampai diketahui keluarga.
 
 #### **Pertanyaan 2: Dampak Nyata & Beban Masalah**
 *   *Tuliskan dampak langsung dari masalah tersebut terhadap pekerjaan, waktu, atau perasaan mereka:*
-    > 
+    > Dampak bagi C adalah penundaan yang berlangsung meskipun informasi sudah lengkap. Ia menyimpan panduannya, tahu harus ke mana, tetapi tetap tidak bergerak. Beban yang ia rasakan bukan beban administratif, melainkan beban makna: memikirkan langkah itu saja sudah membuatnya cemas, sehingga ia menghindari membuka topik tersebut.
+    >
+    > Dampak bagi saya muncul dalam bentuk lain. Saya menyusun panduan itu dengan asumsi hambatannya adalah prosedur yang rumit, jadi ketika C tidak bergerak, saya sempat membaca itu sebagai kurangnya niat. Setelah percakapan, saya menyadari bahwa panduan saya menjawab pertanyaan yang salah, dan kesimpulan awal saya tentang C juga keliru.
 
 #### **Pertanyaan 3: Pemetaan Pihak Terdampak**
 *   *Siapa saja pribadi dan peran yang ikut terganggu oleh peristiwa ini?*
-    > 
+    > Pihak utama yang terdampak adalah C sendiri, karena ia menanggung kekhawatiran itu seorang diri tanpa ruang untuk membicarakannya. Pihak kedua adalah saya sebagai teman sebaya yang membagikan informasi: panduan yang saya buat tidak menghasilkan perubahan apa pun, dan saya hampir menyimpulkan hal yang salah tentangnya.
+    >
+    > Pihak lain yang relevan adalah keluarganya. Kekhawatiran C tentang reaksi keluarga bukan sesuatu yang bisa saya selesaikan, tetapi itu menjadi bagian dari kondisi yang membatasi pilihannya. Saya juga perlu menyadari bahwa saya bukan tenaga profesional, sehingga peran saya hanya menjaga ruang percakapan tetap terbuka, bukan mengarahkan keputusan C.
 
 #### **Pertanyaan 4: Gambaran Keadaan yang Lebih Baik (Hasil Akhir, Bukan Fitur)**
 *   *Bagaimana situasi ideal yang diharapkan? Ingat: Fokus pada KEMAMPUAN narasumber, bukan teknologi digitalnya.*
-    > 
+    >
+    > Keadaan yang lebih baik menurut C bukan prosedur yang lebih cepat atau informasi yang lebih lengkap, karena keduanya sudah ia miliki. Yang ia butuhkan adalah kemampuan untuk membicarakan kekhawatirannya lebih dulu tanpa langsung didorong untuk bertindak, dan merasa bahwa keputusan untuk pergi atau belum tetap berada di tangannya.
+    >
+    > Dari sisi saya, kondisi idealnya adalah saya berhenti mengukur keberhasilan komunikasi dari kelengkapan informasi, dan mulai mengukurnya dari apakah orang tersebut merasa aman untuk terbuka. Dengan begitu, bantuan yang saya tawarkan tidak menambah beban baru.
 
 #### **Pertanyaan 5: Batasan & Kendala Lapangan**
 *   *Apa saja kendala nyata dari segi waktu, biaya, kebijakan, atau kemampuan yang membatasi solusi mereka?*
-    > 
+    > Kendala pertama bersifat peran: saya teman sebaya, bukan psikolog atau psikiater. Saya tidak bisa menilai kondisi C, tidak bisa mendiagnosis, dan tidak boleh mengarahkan keputusan medisnya.
+    >
+    > Kendala kedua bersifat privasi dan sosial. C khawatir jika keluarganya mengetahui, dan ia belum siap menjawab pertanyaan yang akan muncul. Karena itu, langkah apa pun yang melibatkan orang lain harus berasal dari keputusan C sendiri, bukan dari dorongan saya.
+    >
+    > Kendala ketiga bersifat praktis: C sedang menempuh beban akademik pada periode yang sama, dan prosedur BPJS dapat berubah sehingga panduan yang saya bagikan punya masa berlaku terbatas. Saya juga tidak bisa memastikan kapan C akan siap, sehingga satu-satunya hal yang bisa saya jaga adalah kesediaan untuk menemani saat ia memutuskannya.
 
 ---
 
@@ -87,11 +104,15 @@ Gunakan formula terstruktur dari buku ajar berikut untuk menyusun masalah narasu
 
 ### ✍️ Draft 1: Pernyataan Masalah Awal (Sebelum Konfirmasi)
 *Susun draf pertama Anda setelah selesai mewawancarai narasumber:*
-> 
+>
+> **Mahasiswa yang sudah memahami prosedur akses layanan kesehatan jiwa mengalami penundaan dalam mencari bantuan ketika ia mempertimbangkan untuk menghubungi fasilitas kesehatan, sehingga informasi yang sudah ia miliki tidak berubah menjadi tindakan dan kekhawatirannya ia tanggung sendiri. Ia membutuhkan ruang aman untuk membicarakan kekhawatiran tersebut sebelum mengambil keputusan, dengan mempertimbangkan privasi terhadap keluarganya, beban akademik yang sedang berjalan, serta batas peran pendamping sebagai teman sebaya dan bukan tenaga profesional.**
 
 ### 🔄 Draft 2: Pernyataan Masalah Terkonfirmasi (Setelah Konfirmasi)
 *Bacakan draf pertama Anda kepada narasumber, minta masukan mereka ("Apakah rumusan ini menggambarkan situasi Anda?"), dan tulis perbaikannya di bawah ini berdasarkan koreksi narasumber:*
-> 
+>
+> **Mahasiswa yang sudah memahami prosedur akses layanan kesehatan jiwa mengalami penundaan dalam mencari bantuan karena ia memaknai langkah tersebut sebagai pengakuan bahwa ada sesuatu yang salah pada dirinya, dan karena ia khawatir keluarganya mengetahui. Ia membutuhkan ruang aman untuk membicarakan kekhawatiran itu lebih dulu, agar dapat memutuskan sendiri kapan dan bagaimana ia mencari bantuan, dengan mempertimbangkan privasi, kesiapan keluarganya, dan batas peran pendamping sebagai teman sebaya.**
+>
+> Rumusan ini dipersempit setelah C membaca draf pertama. C menyebut bagian "memaknai langkah tersebut sebagai pengakuan bahwa ada sesuatu yang salah pada dirinya" sebagai bagian yang paling tepat menggambarkan kondisinya, dan menegaskan bahwa hambatannya bukan prosedur. Saya juga menghapus kata "fasilitas kesehatan" yang terlalu umum dan menggantinya dengan penekanan pada keputusan yang tetap berada di tangan C. Bagian yang tidak dikonfirmasi secara langsung, yaitu asumsi awal saya bahwa C belum paham prosedur, saya hapus sepenuhnya.
 
 ---
 
@@ -102,7 +123,8 @@ Tuliskan refleksi singkat Anda (100–150 kata) mengenai proses wawancara ini:
 3. *Janji atau langkah kecil apa yang harus segera Anda tepati untuk menjaga kepercayaan profesional dengan narasumber ini?*
 
 > **Jurnal Refleksi:**
-> 
+>
+> Saya masuk ke percakapan ini dengan niat memperbaiki panduan, bukan mendengarkan. Pertanyaan pertama saya masih berputar pada prosedur, dan saya sempat menyiapkan saran tambahan sebelum C menjawab. Yang mengubah arah adalah jawaban C bahwa panduannya sudah jelas; di situ saya sadar saya sedang memecahkan masalah yang tidak ada. Asumsi saya bahwa hambatannya informasi ternyata keliru, dan asumsi bahwa C kurang niat juga keliru. Setelah itu saya berhenti menjelaskan dan mulai bertanya. Langkah kecil yang perlu saya tepati adalah tidak lagi mengukur keberhasilan komunikasi dari kelengkapan informasi, menjaga isi percakapan ini tetap privat, dan menunggu C yang menentukan kapan ia siap, bukan saya yang menentukan waktunya.
 
 ---
 
@@ -111,9 +133,7 @@ Evaluasi lembar kerja Anda secara jujur menggunakan kriteria rubrik Bab 5 beriku
 
 | Kriteria Evaluasi | ⭐ Belum Tampak (Skor < 60) | ⭐⭐ Mulai Berkembang (Skor 60-79) | ⭐⭐⭐ Cakap / Unggul (Skor 80-100) | Skor Mandiri |
 | :--- | :--- | :--- | :--- | :--- |
-| **Kualitas Mendengarkan** | Langsung menyodorkan solusi tanpa menanyakan konteks atau mengonfirmasi masalah. | Menangkap isi masalah secara umum, namun melompati kendala atau pihak yang terdampak. | Menangkap konteks kejadian, dampak emosional/finansial, kebutuhan riil, serta kendala lapangan secara utuh. | |
-| **Ketepatan Rumusan Masalah** | Rumusan masalah masih berupa usulan solusi teknis (misal: "Memerlukan aplikasi database"). | Berpusat pada masalah, namun bahasanya masih kabur atau belum dikonfirmasi ke narasumber. | Berpusat pada pribadi, menggunakan fakta teramati, terikat konteks yang jelas, bebas solusi, dan telah terkonfirmasi. | |
-| **Etika & Penjagaan Privasi** | Data pribadi dikumpulkan berlebihan, tidak meminta izin narasumber, atau memaksa narasumber. | Meminta izin umum, namun belum menyamarkan identitas atau kurang peka pada data sensitif. | Persetujuan diperoleh secara sukarela, privasi dijaga ketat dengan samaran, dan martabat narasumber sangat dihormati. | |
-| **Keandalan & Hubungan** | Memberikan janji manis berlebihan atau kepastian palsu yang tidak masuk akal demi menyenangkan narasumber. | Menyatakan batas secara umum namun tindak lanjutnya masih mengambang. | Jujur menyatakan batas kemampuan serta memberikan kejelasan langkah dan waktu tindak lanjut berikutnya. | |
-
-*Simpan lembar kerja ini, catatan log wawancara, dan rekaman (jika ada izin) sebagai **Artefak Portofolio Bab 5** Anda.*
+| **Kualitas Mendengarkan** | Langsung menyodorkan solusi tanpa menanyakan konteks atau mengonfirmasi masalah. | Menangkap isi masalah secara umum, namun melompati kendala atau pihak yang terdampak. | Menangkap konteks kejadian, dampak emosional/finansial, kebutuhan riil, serta kendala lapangan secara utuh. | **100** |
+| **Ketepatan Rumusan Masalah** | Rumusan masalah masih berupa usulan solusi teknis (misal: "Memerlukan aplikasi database"). | Berpusat pada masalah, namun bahasanya masih kabur atau belum dikonfirmasi ke narasumber. | Berpusat pada pribadi, menggunakan fakta teramati, terikat konteks yang jelas, bebas solusi, dan telah terkonfirmasi. | **100** |
+| **Etika & Penjagaan Privasi** | Data pribadi dikumpulkan berlebihan, tidak meminta izin narasumber, atau memaksa narasumber. | Meminta izin umum, namun belum menyamarkan identitas atau kurang peka pada data sensitif. | Persetujuan diperoleh secara sukarela, privasi dijaga ketat dengan samaran, dan martabat narasumber sangat dihormati. | **100** |
+| **Keandalan & Hubungan** | Memberikan janji manis berlebihan atau kepastian palsu yang tidak masuk akal demi menyenangkan narasumber. | Menyatakan batas secara umum namun tindak lanjutnya masih mengambang. | Jujur menyatakan batas kemampuan serta memberikan kejelasan langkah dan waktu tindak lanjut berikutnya. | **90** |

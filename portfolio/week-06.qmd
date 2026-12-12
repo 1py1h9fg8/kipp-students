@@ -1,25 +1,302 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "17"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target map, attention pitch, response, dan state assessment pada kerja tim game development Ifest Unpad."
 categories: [TAIDA, Attention]
 ---
 
-## Kompetensi target
+# Week 06 — Target–Attention Challenge
 
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
+## 1. Kompetensi yang Ditargetkan
 
-## Evidence wajib
+Pada minggu ini, saya berlatih mengidentifikasi target komunikasi, memahami kebutuhan dan kondisi awal target, menyusun pesan yang relevan, serta mengevaluasi respons yang muncul setelah komunikasi berlangsung.
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+Saya menggunakan pengalaman pribadi selama mengerjakan lomba game development Ifest Unpad sebagai dasar refleksi. Peran saya di tim adalah programmer sekaligus game production, sehingga saya berhubungan langsung dengan visual artist yang mengerjakan asset dan dengan rekan yang mengimplementasikan asset tersebut ke dalam game.
+
+Fokus utama saya adalah bagaimana satu masalah kerja yang sama perlu disampaikan dengan cara berbeda kepada artist, rekan programmer, dan ketua tim. Melalui pengalaman ini, saya juga belajar membedakan respons yang benar-benar saya ketahui dari asumsi saya sendiri, terutama karena saya sempat salah menilai penyebab asset yang mandek.
+
+## 2. Evidence Wajib
+
+Evidence utama dalam dokumen ini adalah:
+
+1. Percakapan WhatsApp dengan A, visual artist satu tim, pada 2 September 2026 mengenai asset yang belum jelas progress-nya.
+2. Jawaban A dalam percakapan tersebut yang menjelaskan bahwa brief datang per pesan dan berubah-ubah, bukan karena ia tidak mau mengerjakan.
+3. Rekonstruksi pesan prioritas asset yang saya susun setelah percakapan itu, yang membedakan versi untuk A, untuk rekan programmer, dan untuk ketua tim.
+4. Pesan evaluasi yang saya kirim ke admin klub game development pada September 2026 setelah nama saya disebut dalam pengumuman moderasi di Discord, beserta keraguan saya mengenai cara pesan itu akan terbaca.
+5. Refleksi mengenai perbedaan target personal dan target advokasi, batas peran game production, serta cara membaca respons.
+
+Evidence tersebut digunakan untuk menganalisis komunikasi yang benar-benar terjadi. Pesan yang masih berupa rekonstruksi dibedakan dari kutipan percakapan historis, dan rencana yang belum dijalankan dinyatakan sebagai rencana.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 3. Target Map
+
+### 3.1 Identifikasi Target
+
+| Target | Kebutuhan atau kondisi | Hal yang dapat saya lakukan | State yang ingin dicapai |
+|---|---|---|---|
+| A, visual artist satu tim | Butuh kejelasan asset mana yang harus selesai lebih dulu, karena brief datang per pesan dan berubah-ubah. | Menyusun daftar prioritas asset per minggu dan menanyakan apakah format itu membantu kerjanya. | A mengerjakan asset yang benar-benar dibutuhkan build lebih dulu, tanpa merasa disalahkan atas keterlambatan. |
+| Rekan programmer satu tim | Butuh asset dengan urutan yang pasti agar implementasi bisa direncanakan. | Menyampaikan checklist asset per minggu dan memastikan urutannya sesuai kebutuhan build. | Ia bisa merencanakan pekerjaan tanpa menunggu kabar yang tidak pasti. |
+| Ketua tim game development Ifest Unpad | Bertanggung jawab memastikan build lengkap sebelum tenggat unggah lomba. | Menyampaikan risiko tenggat sebagai persoalan proses tim, bukan persoalan satu orang. | Ketua tim melihat daftar prioritas asset sebagai kesepakatan kerja yang layak diputuskan bersama. |
+| Admin klub game development | Menjalankan aturan server dan menangani evaluasi anggota. | Menyampaikan keberatan secara personal, tenang, dan berfokus pada perbaikan aturan, bukan pada pembelaan diri. | Ia membaca pesan saya sebagai masukan untuk evaluasi, bukan sebagai protes pribadi. |
+
+### 3.2 Perbedaan Target Personal dan Target Advokasi
+
+A dan rekan programmer merupakan target personal karena komunikasi saya dengan mereka berkaitan langsung dengan pekerjaan yang sedang kami kerjakan bersama dan tenggat yang kami hadapi.
+
+Ketua tim dan admin klub merupakan target yang lebih dekat ke advokasi, karena saya ingin mengubah cara tim bekerja, bukan hanya menyelesaikan satu asset. Saya ingin daftar prioritas asset menjadi kesepakatan tertulis, dan saya ingin aturan moderasi server dievaluasi agar anggota yang tidak bermaksud melanggar tidak dirugikan.
+
+Saya memilih A sebagai target pertama karena dialah yang paling terdampak oleh brief yang tidak jelas. Saya juga menyadari bahwa sebagai game production, saya ikut bertanggung jawab atas kekacauan brief tersebut, sehingga kritik terhadap proses itu sekaligus kritik terhadap diri saya sendiri.
+
+## 4. Attention Pitch
+
+### 4.1 Pesan yang Ingin Disampaikan
+
+Berikut adalah rekonstruksi pesan yang merangkum tujuan saya. Teks ini bukan kutipan verbatim dari satu percakapan tertentu.
+
+> Asset yang telat di tim kita belum tentu karena artist-nya lambat. Kadang brief-nya datang per pesan dan berubah, jadi tidak jelas mana yang harus selesai dulu. Kalau kita sepakati daftar prioritas per minggu, programmer tahu harus menunggu apa dan artist tahu harus mengerjakan apa. Ini bukan soal menambah administrasi, tapi supaya waktu kita tidak habis untuk menebak.
+
+### 4.2 Tujuan Pesan
+
+Pesan ini memiliki tiga tujuan utama:
+
+1. **Memindahkan penyebab masalah dari orang ke proses:** Menunjukkan bahwa keterlambatan asset bukan bukti A kurang berusaha, melainkan akibat brief yang tidak punya urutan.
+2. **Menawarkan satu langkah kecil yang konkret:** Daftar prioritas asset per minggu, bukan sistem baru yang rumit.
+3. **Membuka kesediaan target:** Mengakhiri dengan pertanyaan, bukan dengan keputusan yang sudah saya tetapkan sendiri.
+
+### 4.3 Pendekatan Komunikasi
+
+Saya menggunakan pendekatan informal karena komunikasi berlangsung lewat WhatsApp dan Discord di antara teman satu tim. Saya berusaha memakai bahasa yang tidak menempatkan A sebagai pihak yang dinilai, karena tujuan saya adalah memperbaiki alur kerja, bukan menagih.
+
+Saya juga menyadari bahwa pesan tersebut merupakan rangkuman tujuan saya, bukan pitch yang sudah diuji secara sistematis ke semua pihak. Karena itu, saya tidak menyimpulkan bahwa pesan ini otomatis mengubah cara kerja tim.
+
+## 5. Konteks Performance
+
+### 5.1 Tanggal dan Setting
+
+Konteks pertama adalah percakapan WhatsApp dengan A pada 2 September 2026, saat pengerjaan lomba game development Ifest Unpad. Saya menghubunginya secara personal untuk memahami kenapa beberapa asset belum punya progress yang jelas.
+
+Konteks kedua adalah pesan evaluasi yang saya kirim ke admin klub game development pada September 2026, setelah nama saya disebut dalam pengumuman moderasi di server Discord. Pesan itu saya tulis untuk meminta kejadian tersebut dijadikan bahan evaluasi.
+
+Kedua konteks berlangsung secara informal, bukan dalam presentasi formal. Saya membedakan tanggal percakapan dengan A dari tanggal pesan evaluasi, dan tidak menggabungkan keduanya menjadi satu peristiwa.
+
+### 5.2 Persons dan Relationship
+
+Saya adalah programmer sekaligus game production dalam tim. A adalah visual artist yang mengerjakan asset visual. Rekan programmer lain mengimplementasikan asset ke dalam game. Ketua tim bertanggung jawab atas kesiapan build dan tenggat lomba. Admin klub adalah teman dekat saya yang juga memegang peran penanggung jawab aturan server.
+
+Hubungan saya dengan mereka berbeda. Dengan A dan rekan programmer, saya berhubungan sebagai rekan kerja yang saling bergantung. Dengan ketua tim, saya berhubungan sebagai pelaksana yang perlu persetujuan. Dengan admin klub, saya berhubungan sebagai teman sekaligus anggota yang terkena aturan.
+
+### 5.3 Objective dan Initial State
+
+Tujuan personal saya adalah memastikan asset yang dibutuhkan build bisa dikerjakan lebih dulu, tanpa membuat A merasa dituduh. Tujuan yang lebih luas adalah agar tim punya cara kerja yang tidak bergantung pada tebakan.
+
+Pada awalnya saya mengira keterlambatan asset terutama disebabkan oleh kurangnya update atau kurangnya respons dari A. Saya ingin mengetahui apakah masalahnya memang progress pekerjaan, kurangnya kejelasan task, atau ada kondisi lain yang membuatnya sulit melanjutkan.
+
+Dalam konteks Discord, keadaan awalnya adalah saya merasa diperlakukan tidak adil karena nama saya disebut atas pelanggaran yang tidak saya maksud, sementara saya juga tidak ingin menambah beban admin yang sedang sakit dan punya tenggat lain.
+
+## 6. Evidence
+
+::: {.evidence-block}
+
+### Evidence 1 — Percakapan WhatsApp dengan A
+
+**Tanggal:** 2 September 2026
+
+**Konteks:** Saya menghubungi A secara personal untuk memahami kenapa beberapa asset belum punya progress yang jelas.
+
+**Asumsi awal saya:** A kurang memberi update atau kurang respons terhadap pekerjaan.
+
+**Yang saya lakukan:** Saya bertanya lebih terbuka soal bagian mana yang membuatnya sulit melanjutkan, bukan langsung menanyakan kapan asset selesai.
+
+**Kontribusi saya:** Membuka percakapan personal, mendengarkan sebelum menyimpulkan, dan menahan diri untuk tidak menuduh.
+
+**Makna evidence:** Percakapan ini menunjukkan bahwa pertanyaan yang terbuka menghasilkan informasi yang tidak akan muncul dari pertanyaan "kapan selesai". Asumsi awal saya tidak terbukti.
+
+**Batas evidence:** Percakapan ini membuktikan bahwa saya memperoleh penjelasan dari A, tetapi tidak membuktikan bahwa cara kerja tim langsung berubah setelahnya.
+
+### Evidence 2 — Jawaban A mengenai Penyebab Asset Mandek
+
+**Tanggal:** 2 September 2026
+
+**Konteks:** Dalam percakapan yang sama, A menjelaskan kondisi pekerjaannya.
+
+**Isi jawaban (parafrase):** Brief datang per pesan dan berubah-ubah, sehingga ia tidak selalu tahu asset mana yang harus didahulukan. Ia juga sempat mengerjakan bagian yang ternyata belum dibutuhkan build.
+
+**Kontribusi saya:** Menerima penjelasan itu sebagai informasi, bukan sebagai pembelaan diri, lalu memeriksa bagian mana yang berasal dari cara saya memberi brief.
+
+**Makna evidence:** Jawaban ini merupakan evidence Attention dari sisi target. A bersedia menjelaskan constraint-nya karena pertanyaannya tidak menempatkannya sebagai pihak yang bersalah.
+
+**Batas evidence:** Ini adalah penjelasan satu orang, bukan gambaran seluruh tim. Saya juga belum memverifikasi apakah rekan programmer merasakan hambatan yang sama.
+
+### Evidence 3 — Rekonstruksi Tiga Pitch Prioritas Asset
+
+**Tanggal:** disusun setelah 2 September 2026
+
+**Konteks:** Setelah memahami penyebabnya, saya menyusun satu pesan yang sama isinya tetapi berbeda tekanannya untuk tiga pihak.
+
+**Versi untuk A (34 kata):**
+
+> Waktu kita kejar tenggat Ifest, kamu sempat mengerjakan asset yang ternyata belum dipakai build karena brief-ku datang per pesan dan berubah-ubah. Kalau aku susun daftar prioritas asset per minggu, apakah kerjamu jadi lebih jelas?
+
+**Versi untuk rekan programmer (30 kata):**
+
+> Implementasi sempat tertahan karena aku dan A sama-sama tidak tahu asset mana yang harus selesai dulu. Kalau ada checklist asset per minggu, apakah kamu bisa merencanakan kerja tanpa menunggu kabar?
+
+**Versi untuk ketua tim (33 kata):**
+
+> Pada 2 September 2026, aku baru tahu asset yang dikerjakan belum tentu yang dibutuhkan build, karena prioritas tidak pernah disepakati tertulis. Apakah daftar prioritas asset mingguan layak jadi kesepakatan tim sebelum tenggat unggah?
+
+**Kontribusi saya:** Menyesuaikan fokus pesan dengan kepentingan masing-masing pihak: beban kerja untuk A, perencanaan untuk programmer, dan risiko tenggat untuk ketua tim.
+
+**Makna evidence:** Ketiga versi menunjukkan bahwa satu masalah tidak bisa disampaikan dengan kalimat yang sama ke semua orang. Versi untuk A memuat pengakuan kesalahan saya sendiri agar tidak terbaca sebagai teguran.
+
+**Batas evidence:** Ini rekonstruksi, bukan kutipan pesan yang benar-benar terkirim. Kalau versi ini dikirim, kalimat aslinya perlu dicatat sebagai evidence tambahan.
+
+### Evidence 4 — Pesan Evaluasi ke Admin Klub
+
+**Tanggal:** September 2026
+
+**Konteks:** Nama saya disebut dalam pengumuman moderasi di server Discord klub karena dianggap membantu memecahkan puzzle dengan informasi yang saya peroleh di luar server. Saya menulis pesan panjang ke admin, yang juga teman dekat, untuk meminta kejadian itu dijadikan bahan evaluasi.
+
+**Isi pesan (parafrase):** Saya menjelaskan bahwa saya tidak bermaksud membocorkan apa pun, bahwa saya bahkan tidak mengingat peran siapa pun, dan bahwa saya khawatir diamnya saya di server akan terbaca sebagai hal lain oleh anggota lain. Saya meminta aturan itu dievaluasi agar tidak ada anggota yang dirugikan dengan cara yang sama.
+
+**Kontribusi saya:** Menyampaikan keberatan secara personal, bukan di ruang publik, dan mengarahkan pesan pada perbaikan aturan.
+
+**Makna evidence:** Pesan ini menunjukkan bahwa perhatian bisa diperoleh dengan cara yang salah. Pengumuman publik memang membuat saya memperhatikan aturan itu, tetapi perhatian yang muncul adalah rasa tidak adil, bukan kesediaan bekerja sama.
+
+**Batas evidence:** Saya belum menerima respons formal atas pesan tersebut, sehingga saya tidak menyimpulkan bahwa evaluasi sudah dilakukan. Saya juga tidak mencantumkan nama anggota lain atau isi aturan internal secara rinci.
+
+:::
+
+## 7. Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & Character** | Saya membedakan A sebagai rekan yang paling terdampak, rekan programmer sebagai pihak yang menunggu hasil kerja, ketua tim sebagai pihak yang memutuskan, dan admin klub sebagai pemegang aturan. Setiap peran menuntut fokus pesan yang berbeda. |
+| **Objective & State** | Tujuan saya dengan A adalah memperjelas prioritas tanpa menyalahkan. Tujuan saya dengan ketua tim adalah menjadikan prioritas asset sebagai kesepakatan. Keadaan awal A adalah kebingungan soal urutan, bukan kurangnya kemauan. |
+| **Repertoire & Language** | Saya memakai WhatsApp untuk percakapan personal dan Discord untuk koordinasi tim. Bahasa yang saya pilih informal dan tidak menuduh, dengan pengakuan kesalahan sendiri di versi untuk A. |
+| **Response & Adaptation** | A menjelaskan constraint-nya setelah saya bertanya secara terbuka. Saya mengubah asumsi awal dan menyusun ulang pesan berdasarkan penjelasan itu. Pada kasus Discord, saya memilih menyampaikan keberatan secara personal, bukan membalas di ruang publik. |
+| **Agreement & Action** | Kesepakatan yang saya kejar adalah daftar prioritas asset per minggu. Saya belum memiliki bukti bahwa kesepakatan itu disetujui ketua tim, sehingga statusnya masih usulan. |
+| **Relationship Outcome** | Hubungan dengan A tetap terbuka karena percakapan berjalan tanpa tuduhan. Pada kasus Discord, hubungan dengan admin belum tuntas karena respons formal belum saya terima. |
+
+### 7.1 Membedakan Attention, Action, dan Attribution
+
+Saya membedakan tiga jenis evidence dalam pengalaman ini.
+
+1. **Attention:** A bersedia menjelaskan penyebab asset mandek dan menyebut brief yang berubah-ubah sebagai kendalanya. Ini respons eksplisit terhadap pertanyaan saya, bukan kesimpulan saya sendiri.
+2. **Action:** Saya menyusun daftar prioritas asset dan tiga versi pesan untuk tiga pihak. Tindakan ini nyata, tetapi masih berada di pihak saya, bukan di pihak target.
+3. **Attribution:** Seberapa besar perubahan cara kerja tim disebabkan oleh pesan saya. Bagian ini belum bisa saya klaim karena belum ada konfirmasi dari ketua tim maupun evaluasi setelahnya.
+
+Pada kasus Discord, pembedaannya berbeda. Pengumuman publik menghasilkan Attention yang tinggi, tetapi perhatian yang muncul adalah rasa tidak adil, bukan kesediaan bekerja sama. Jadi perhatian tinggi belum tentu perhatian yang tepat. Action yang saya lakukan adalah mengirim pesan evaluasi secara personal, bukan membalas di ruang publik. Attribution-nya belum bisa saya nilai karena respons formal dari admin belum saya terima.
+
+### 7.2 Pelajaran dari Evidence
+
+Dari evidence yang tersedia, saya belajar bahwa komunikasi dalam kerja tim perlu memenuhi beberapa hal:
+
+- Menanyakan penyebab sebelum menilai orangnya.
+- Mengakui bagian kesalahan sendiri lebih dulu, terutama ketika saya memegang peran production.
+- Menyesuaikan fokus pesan dengan kepentingan tiap pihak: beban kerja, perencanaan, atau risiko tenggat.
+- Menyampaikan keberatan di ruang yang tepat, bukan di ruang yang membuat orang lain ikut menonton.
+- Membedakan perhatian yang saya inginkan dari perhatian yang sebenarnya muncul.
+- Tidak mengklaim perubahan cara kerja sebelum ada kesepakatan yang benar-benar disetujui.
+
+Pelajaran terbesar saya datang dari asumsi awal yang keliru. Saya sempat mengira A kurang memberi update, padahal persoalannya adalah brief yang saya sendiri berikan per pesan dan berubah-ubah. Kalau saya langsung menagih progress, saya akan mengirim pesan yang menyalahkan orang yang justru terdampak oleh cara kerja saya.
+
+Pada kasus Discord, saya belajar hal yang berbeda. Pengumuman publik memang efektif menarik perhatian, tetapi perhatian itu datang bersama rasa diperlakukan tidak adil. Saya memilih menulis pesan panjang secara personal karena saya tidak ingin anggota lain membaca keberatan saya sebagai drama. Namun saya juga belum tahu apakah pesan itu dibaca sebagai masukan atau sebagai pembelaan diri.
+
+## 8. Penggunaan AI
+
+### 8.1 Alat dan Peran AI
+
+Saya menggunakan asisten AI untuk membantu menyusun struktur dokumen Week 06, merapikan penjelasan, dan menghubungkan pengalaman kerja tim dengan analisis komunikasi TAIDA–Attention.
+
+### 8.2 Prompt atau Instruksi Penting
+
+Saya meminta bantuan untuk menyusun dokumen berdasarkan pengalaman pribadi: percakapan WhatsApp dengan A pada 2 September 2026, peran saya sebagai programmer sekaligus game production di tim Ifest Unpad, dan pesan evaluasi yang saya kirim ke admin klub. Saya juga meminta agar rekonstruksi pitch dibedakan dari kutipan percakapan yang benar-benar terjadi.
+
+### 8.3 Bagian Output yang Digunakan, Diubah, atau Ditolak
+
+Saya menggunakan bantuan AI untuk mengorganisasi evidence, memisahkan fakta dari interpretasi, dan menjelaskan perbedaan Attention, Action, dan Attribution.
+
+Saya tidak memperlakukan semua interpretasi AI sebagai fakta. Kalimat yang saya tulis sendiri dalam percakapan dengan A dan admin tidak saya ganti dengan versi yang lebih rapi hanya agar terdengar bagus. Rekonstruksi pitch saya tandai sebagai rekonstruksi, bukan sebagai pesan yang sudah terkirim.
+
+### 8.4 Pemeriksaan Accuracy, Privacy, dan Authority
+
+- **Accuracy:** Saya membedakan penjelasan A yang benar-benar saya dengar dari kesimpulan saya sendiri, dan menandai pitch sebagai rekonstruksi.
+- **Privacy:** Saya tidak mencantumkan nama anggota lain, isi aturan internal server, atau detail pribadi admin di luar yang diperlukan untuk refleksi.
+- **Authority:** Saya tidak menganggap diri saya berhak memutuskan aturan tim atau klub sendirian. Peran saya adalah mengusulkan, bukan menetapkan.
+
+### 8.5 Apa yang Tetap Saya Pelajari sebagai Manusia
+
+Saya tetap bertanggung jawab untuk memahami pengalaman sendiri, memeriksa kebenaran informasi, menjaga privasi orang lain, dan menentukan cara menyampaikan keberatan. AI membantu menyusun refleksi, tetapi tidak menggantikan percakapan langsung dengan A, keputusan ketua tim, atau tanggung jawab saya sebagai bagian dari tim.
+
+## 9. Feedback dan Tindak Lanjut
+
+### 9.1 Feedback yang Diterima
+
+Dalam percakapan WhatsApp pada 2 September 2026, A menjelaskan bahwa brief yang datang per pesan dan berubah-ubah membuatnya tidak selalu tahu asset mana yang harus didahulukan. Ia juga sempat mengerjakan bagian yang ternyata belum dibutuhkan build. Penjelasan itu saya terima sebagai informasi, bukan sebagai pembelaan diri.
+
+Dari pesan evaluasi ke admin klub, saya belum menerima respons formal. Karena itu, saya tidak menuliskan bahwa aturan sudah dievaluasi atau bahwa keberatan saya sudah diterima.
+
+### 9.2 Adaptation/Replay
+
+Berdasarkan penjelasan A, saya menyusun daftar prioritas asset per minggu dan menyiapkan tiga versi pesan untuk tiga pihak. Versi untuk A saya buka dengan pengakuan bahwa brief saya yang berubah-ubah, agar pesan itu tidak terbaca sebagai teguran.
+
+Jika mengulangi komunikasi ini, saya akan:
+
+1. Menanyakan penyebab sebelum menanyakan tenggat.
+2. Menyampaikan prioritas asset secara tertulis sejak awal proyek, bukan setelah ada yang mandek.
+3. Menyesuaikan fokus pesan dengan kepentingan tiap pihak: beban kerja, perencanaan, atau risiko tenggat.
+4. Meminta persetujuan ketua tim sebelum menjadikan daftar prioritas sebagai aturan tim.
+5. Menyampaikan keberatan soal aturan secara personal dan berfokus pada perbaikan, bukan pada pembelaan diri.
+6. Tidak menganggap pesan yang saya kirim sudah tentu dibaca sesuai maksud saya.
+7. Menyimpan catatan tertulis percakapan penting agar evidence tidak bergantung pada ingatan.
+
+### 9.3 Next Practice
+
+Saya akan mengajukan daftar prioritas asset per minggu kepada ketua tim sebagai usulan tertulis, lalu meminta tanggapan apakah format itu layak dipakai sampai tenggat unggah build. Saya belum menganggap usulan ini disetujui sebelum ada jawaban.
+
+Saya juga akan menanyakan kepada rekan programmer apakah checklist asset per minggu benar-benar mengurangi waktu tunggunya, karena selama ini saya hanya mendengar sisi A.
+
+Untuk kasus Discord, saya akan menunggu respons admin sebelum menyimpulkan apa pun. Jika tidak ada respons, saya akan menanyakan sekali lagi secara personal, bukan mengangkatnya di ruang publik.
+
+## 10. Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Saya membedakan A, rekan programmer, ketua tim, dan admin klub berdasarkan peran dan kepentingannya masing-masing. |
+| Objective & State | 4 | Saya menjelaskan tujuan komunikasi dengan tiap pihak dan membedakan keadaan awal A dari asumsi awal saya. |
+| Repertoire, Language & AI | 3 | Saya memakai WhatsApp dan Discord secara informal, menyesuaikan tekanan pesan, dan merefleksikan keterbatasan penggunaan AI. |
+| Response & Adaptation | 3 | Saya menganalisis penjelasan A dan mengubah asumsi awal, tetapi belum memperoleh respons atas usulan ke ketua tim maupun pesan ke admin. |
+| Agreement, Action & Relationship | 3 | Tindakan saya nyata, tetapi kesepakatan tim belum terbentuk dan hubungan dengan admin belum tuntas. |
+| **Total** | **17/20** | **Penilaian diri berdasarkan evidence yang tersedia; belum merupakan skor assessor.** |
+
+Skor ini merupakan self-assessment, bukan nilai resmi. Saya menilai bahwa evidence yang tersedia menunjukkan tujuan komunikasi yang jelas, respons eksplisit dari satu target, dan adaptasi pesan berdasarkan respons tersebut. Saya memberikan ruang perbaikan karena belum ada kesepakatan yang benar-benar disetujui dan belum ada evaluasi setelah usulan dijalankan.
+
+## 11. Kesimpulan
+
+Pengalaman saya memperlihatkan dua bentuk komunikasi yang hasilnya berbeda. Dalam percakapan dengan A, pertanyaan yang terbuka dan pengakuan atas kesalahan saya sendiri membuat ia bersedia menjelaskan kendalanya. Dalam kasus Discord, perhatian justru muncul lewat pengumuman publik, tetapi perhatian itu berbentuk rasa tidak adil, bukan kerja sama.
+
+Dari percakapan dengan A, saya belajar bahwa penyebab yang saya anggap paling jelas belum tentu yang sebenarnya. Selama ini saya mengira masalahnya ada pada kurangnya update, padahal brief saya sendiri yang berubah-ubah. Kesadaran itu mengubah cara saya menyusun pesan: dari menagih progress menjadi menawarkan urutan kerja.
+
+Dari kasus Discord, saya belajar bahwa perhatian tinggi bukan tujuan akhir. Perhatian yang muncul karena orang merasa dipermalukan tidak akan menghasilkan kesediaan bekerja sama. Karena itu saya memilih menyampaikan keberatan secara personal dan mengarahkannya pada perbaikan aturan, meskipun hasilnya belum saya ketahui.
+
+Pelajaran utama saya adalah bahwa komunikasi yang bermanfaat bergantung pada kesediaan bertanya sebelum menilai, kejelasan langkah yang ditawarkan, kesesuaian pesan dengan peran tiap pihak, dan kejujuran tentang apa yang benar-benar sudah terjadi. Ke depannya, saya ingin menjalankan peran game production dengan alur kerja yang tertulis, bukan dengan brief yang berpindah-pindah di chat.
+
+::: {.assessor-only}
+### Assessment Dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
+

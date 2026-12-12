@@ -1,25 +1,372 @@
 ---
-title: "Action & Agreement Challenge"
+title: "Portfolio Minggu 10 — Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Barrier, authority, negosiasi brief dengan visual artist, trade-off, agreement, dan action evidence dalam pengembangan game sebagai side job di tim Ifest Unpad."
 categories: [TAIDA, Action]
 ---
 
-## Kompetensi target
+# Week 10 — Action & Agreement Challenge
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+## Kompetensi Target
 
-## Evidence wajib
+Mampu mengidentifikasi hambatan dalam mencapai tujuan, memahami kewenangan dan pilihan yang tersedia, mempertimbangkan trade-off, menyusun kesepakatan yang eksplisit, serta menentukan tindakan konkret yang dapat dievaluasi berdasarkan evidence.
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+## Evidence Wajib
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+- Percakapan WhatsApp dengan seorang teman pada 2 September 2026 mengenai kekhawatiran terhadap industri game dan prospek karier.
+- Percakapan dengan A, visual artist satu tim, mengenai brief asset yang datang terpisah-pisah dan berubah-ubah.
+- Identifikasi hambatan dan pilihan yang tersedia.
+- Pertimbangan trade-off dari setiap pilihan.
+- Agreement yang mencakup scope, owner, deadline, evidence, stop rule, dan review.
+- Pelaksanaan tindakan nyata beserta bukti hasilnya.
+- Refleksi dan self-assessment berdasarkan evidence yang tersedia.
+
+## 1. Desire–Action Gap
+
+### 1.1 Tujuan yang Ingin Dicapai
+
+Aku ingin tetap mengembangkan minat dan keterampilan dalam game development, tetapi tidak harus langsung bergantung pada industri game sebagai sumber penghasilan utama setelah lulus kuliah.
+
+Aku ingin menjadikan game development sebagai side job sambil membangun keterampilan, pengalaman, portofolio, dan jaringan. Dalam jangka panjang, aku ingin mendirikan game studio sendiri ketika sudah memiliki kemampuan, pengalaman, tim, dan sumber daya yang memadai.
+
+### 1.2 Kondisi Saat Ini
+
+Aku sudah mengikuti berbagai game jam di Indonesia, membuat banyak Game Design Document (GDD), dan menghasilkan game yang dapat dimainkan. Di tim game development Ifest Unpad, aku memegang peran sebagai programmer sekaligus game production — artinya aku yang menyusun brief asset dan mengirimkannya ke A, visual artist satu tim, lalu memeriksa apakah asset yang masuk benar-benar terpakai di build.
+
+Salah satu contoh konkretnya adalah *Garis Tepi*. Dalam proses pengembangannya, aku menemukan bahwa script untuk neutral ending belum disertakan dalam implementasi game. Aku kemudian memperbaiki masalah tersebut dengan menyertakan script yang sebelumnya terlewat, lalu menguji alurnya. Setelah perbaikan dilakukan, alur neutral ending berhasil dijalankan.
+
+Proyek: [Garis Tepi di itch.io](https://silinderpejal.itch.io/garis-tepi)
+
+Pengalaman tersebut menunjukkan bahwa aku sudah mengambil tindakan nyata dalam pengembangan game. Aku tidak memulai dari nol karena sudah memiliki pengalaman merancang, mengembangkan, dan menguji game.
+
+Di sisi lain, aku masih khawatir terhadap kondisi industri game dan prospek karier setelah lulus kuliah. Kekhawatiran itu tidak datang dari asumsiku sendiri: pada 2 September 2026, seorang teman mengungkapkannya lewat WhatsApp, dan percakapan itu membuatku mempertimbangkan ulang rencana karierku. Aku ingin tetap mengejar minat tanpa mengabaikan kebutuhan finansial dan keberlanjutan karier.
+
+### 1.3 Desire–Action Gap
+
+Kesenjangan utamaku bukan lagi antara memiliki keinginan dan mulai membuat game. Aku sudah mengikuti game jam, membuat GDD, menghasilkan game yang dapat dimainkan, serta memperbaiki dan menguji bug pada salah satu proyek.
+
+Ada dua kesenjangan yang ingin kuatasi sekarang. Pertama, mengubah pengalaman tersebut menjadi portofolio yang lebih matang dan berkelanjutan, sambil menentukan cara membagi waktu antara kuliah, pengembangan keterampilan, dan game development sebagai side job. Aku ingin menghindari kebiasaan terus memulai ide baru tanpa mengevaluasi potensi proyek yang sudah pernah kubuat.
+
+Kedua, kesenjangan di sisi produksi tim. Sebagai game production, aku memegang kendali atas brief, tetapi brief itu kusebar di banyak pesan WhatsApp dan berubah tanpa satu tempat rujukan. Akibatnya A mengerjakan asset tanpa urutan prioritas yang jelas, dan aku hampir menyimpulkan A lambat sebelum bertanya. Kesenjangan ini bukan soal niat, melainkan soal sistem kerja yang belum rapi.
+
+## 2. Barrier & Authority Map
+
+### 2.1 Hambatan yang Dihadapi
+
+| Barrier | Dampak terhadap Tujuan | Respons yang Dapat Dilakukan |
+|---|---|---|
+| Kekhawatiran terhadap industri game (dari percakapan WhatsApp 2 September 2026) | Membuatku ragu menjadikan game development sebagai karier utama | Menjadikan game development sebagai side job sambil mengevaluasi peluang |
+| Ketidakpastian penghasilan | Berisiko membuatku bergantung pada industri yang belum tentu memberikan pendapatan stabil | Menjaga sumber penghasilan dan pilihan karier lain tetap terbuka |
+| Banyaknya bug pada game terdahulu | Menghambat kualitas game untuk dijadikan portofolio | Memilih satu proyek dan memprioritaskan perbaikan bug |
+| Terlalu banyak ide atau GDD | Berpotensi membuat proyek baru terus dimulai tanpa ada proyek yang diselesaikan dengan lebih matang | Mengevaluasi proyek terdahulu sebelum memulai proyek baru |
+| Waktu kuliah yang terbatas | Dapat memperlambat pengembangan game dan meningkatkan risiko kelelahan | Membatasi lingkup proyek dan menetapkan target realistis |
+| Brief asset tersebar dan berubah-ubah | A mengerjakan asset tanpa prioritas jelas, dan sebagian pekerjaan berisiko terbuang | Memusatkan brief di satu dokumen dengan papan prioritas yang diperbarui berkala |
+| Keterbatasan keterampilan atau sumber daya | Membuat pengembangan proyek dan rencana studio menjadi lebih sulit | Mempelajari keterampilan sesuai kebutuhan proyek dan membangun jaringan secara bertahap |
+| Keterbatasan akses terhadap bukti teknis tim | Menghambat pembagian source code atau detail implementasi kepada pihak luar | Mendokumentasikan tindakan dan hasil pengujian tanpa membuka materi privat |
+
+### 2.2 Authority Map
+
+| Pihak | Relevansi | Kewenangan atau Peran |
+|---|---|---|
+| Aku sendiri | Menentukan tujuan, menyusun brief, dan menjalankan pengembangan | Mengatur waktu, memilih proyek, menentukan prioritas, memperbaiki bug, memperbarui papan prioritas, dan mengevaluasi kemajuan |
+| A (visual artist satu tim) | Mengerjakan asset berdasarkan brief yang kukirim | Menentukan tanggal selesai yang realistis, menandai asset mana yang wajib untuk build pertama, dan berhak menolak tenggat yang tidak masuk akal |
+| Ketua tim | Memutuskan lingkup tim dan tenggat pengumpulan | Menetapkan prioritas tim, memeriksa apakah asset yang masuk benar-benar terpakai |
+| Teman yang membahas prospek karier | Rekan diskusi mengenai kondisi industri game | Memberikan pandangan dan masukan, tanpa kewajiban ikut mengerjakan proyek |
+| Komunitas game development | Sumber masukan, pembelajaran, dan jaringan | Memberikan feedback dan membuka peluang kolaborasi |
+
+Aku memiliki kewenangan untuk memulai pengembangan game sebagai side job karena keputusan tersebut berada dalam kendaliku sendiri. Aku juga punya kewenangan penuh atas cara aku menyusun brief, karena itu bagian dari peranku sebagai game production.
+
+Namun aku tidak berwenang menentukan berapa lama A boleh mengerjakan sesuatu, atau menganggap A sudah setuju menjadi rekan kerja tetap. Tanggal dan prioritas asset harus ditulis A sendiri di dokumen, bukan kutetapkan sepihak. Mendirikan studio juga tidak sepenuhnya berada dalam kendaliku saat ini karena membutuhkan keterampilan, pengalaman, sumber daya, dan kerja sama dengan pihak lain.
+
+## 3. Options and Trade-offs
+
+### 3.1 Pilihan yang Tersedia
+
+| Opsi | Keuntungan | Risiko atau Trade-off |
+|---|---|---|
+| A. Langsung mengejar game development sebagai karier utama | Dapat memberikan fokus dan pengalaman lebih cepat di industri game | Ketidakpastian penghasilan dan peluang kerja lebih berisiko |
+| B. Menjadikan game development sebagai side job | Tetap dapat mengejar minat sambil menjaga pilihan karier dan kestabilan finansial | Kemajuan proyek mungkin lebih lambat karena waktu terbatas |
+| C. Fokus pada keterampilan IT atau software development sambil membuat game | Memberikan keterampilan yang dapat digunakan pada berbagai bidang dan mendukung pengembangan game | Perhatian terbagi sehingga perkembangan game bisa lebih lambat |
+| D. Langsung membangun game studio | Dapat mulai membangun identitas dan arah bisnis sendiri | Membutuhkan kesiapan tim, pengalaman produksi, sumber daya, dan kemampuan mengelola bisnis |
+
+### 3.2 Pilihan yang Diambil
+
+Aku memilih **opsi B, yaitu menjadikan game development sebagai side job sambil mengembangkan keterampilan IT dan membangun portofolio**.
+
+Pilihan ini bukan berarti aku menyerah pada tujuan menjadi game developer. Aku ingin tetap mengejar minat tersebut dengan mempertimbangkan kondisi industri dan kebutuhan finansial, termasuk kekhawatiran yang disampaikan temanku pada 2 September 2026.
+
+Aku juga tidak menganggap side job sebagai tujuan akhir. Ini merupakan pendekatan bertahap menuju tujuan jangka panjang, yaitu mendirikan game studio sendiri ketika sudah lebih siap.
+
+### 3.3 Alasan dan Trade-off
+
+Aku menerima bahwa pengembangan game mungkin berjalan lebih lambat dibandingkan jika aku menjadikannya satu-satunya fokus. Namun, pendekatan ini memberiku ruang untuk belajar, bereksperimen, dan memperbaiki kualitas game tanpa langsung bergantung pada penghasilan dari game development.
+
+Aku juga perlu menerima bahwa mendirikan studio tidak dapat dicapai hanya dengan kemampuan membuat game. Aku perlu mengembangkan kemampuan bekerja sama, mengelola proyek, memahami kebutuhan pemain, dan mempertimbangkan aspek finansial — dan pengalaman mengelola brief bersama A adalah latihan pertama untuk itu.
+
+Karena itu, prioritas saat ini bukan langsung mendirikan studio, melainkan memperkuat pengalaman dan kualitas proyek yang sudah kumiliki.
+
+## 4. Agreement Eksplisit
+
+Agreement ini merupakan komitmen pribadi yang menjadi dasar tindakan, sekaligus acuan ketika aku bekerja sama dengan A dan pihak lain di tim.
+
+### 4.1 Scope
+
+Aku berkomitmen untuk mengembangkan game development sebagai side job dengan memanfaatkan pengalaman game jam dan GDD yang sudah kumiliki.
+
+Fokus tindakan berikutnya ada dua. Pertama, mengevaluasi game terdahulu, memilih satu proyek yang paling layak dikembangkan, mengidentifikasi bug, dan membuat rencana perbaikan berdasarkan prioritas. Kedua, merapikan cara kerja produksi bersama A dengan satu dokumen brief terpusat dan papan prioritas, agar tidak ada lagi asset yang dikerjakan tanpa kejelasan status.
+
+Tujuan jangka panjangnya adalah membangun portofolio dan pengalaman yang dapat menjadi dasar untuk mendirikan game studio sendiri.
+
+### 4.2 Owner
+
+Aku bertanggung jawab atas pemilihan proyek, penentuan prioritas, pengaturan waktu, pelaksanaan perbaikan, pembaruan papan prioritas, dan evaluasi hasil.
+
+A bertanggung jawab menandai asset yang wajib selesai untuk build pertama dan menuliskan tanggal selesainya sendiri di dokumen. Aku tidak menetapkan tanggal itu untuknya. Ketua tim bertanggung jawab memeriksa apakah asset yang masuk benar-benar terpakai di build.
+
+Teman yang membahas prospek karier tidak memiliki tanggung jawab pengerjaan apa pun. Ia hanya berperan sebagai rekan diskusi, dan aku tidak menganggapnya sebagai anggota tim sebelum ada persetujuan yang jelas.
+
+### 4.3 Deadline
+
+Dalam tujuh hari sejak rencana ini mulai dijalankan, aku akan:
+
+1. Menyusun satu dokumen brief terpusat berisi seluruh asset yang pernah diminta, lengkap dengan status, tenggat, dan tanda wajib atau bisa menyusul (target: Jumat, 4 September 2026, pukul 20.00 WIB).
+2. Meninjau kembali game dan GDD yang pernah kubuat, lalu memilih satu game yang paling potensial untuk dikembangkan lebih lanjut.
+3. Membuat daftar bug dan masalah gameplay yang ditemukan pada proyek terpilih.
+4. Menentukan prioritas perbaikan berdasarkan dampak bug terhadap pengalaman bermain.
+5. Menyusun rencana pengerjaan bertahap yang sesuai dengan jadwal kuliah, lalu mengevaluasi cara kerja ini bersama A pada Sabtu, 12 September 2026.
+
+Deadline tujuh hari tersebut berlaku untuk pemilihan proyek, penyusunan rencana awal, dan perapian brief — bukan untuk menyelesaikan seluruh bug atau menghasilkan game final.
+
+### 4.4 Evidence
+
+Evidence yang dapat digunakan untuk mengevaluasi tindakan ini meliputi:
+
+- Game yang sudah pernah dibuat dan dapat dimainkan, termasuk *Garis Tepi* di itch.io.
+- GDD dari proyek-proyek terdahulu.
+- Daftar game jam yang pernah diikuti, jika tersedia.
+- Dokumen brief terpusat beserta papan prioritas yang diperbarui.
+- Alasan pemilihan proyek prioritas.
+- Daftar bug beserta tingkat prioritasnya.
+- Catatan tindakan perbaikan dan hasil pengujian, termasuk perbaikan script neutral ending.
+- Rencana pengembangan dan jadwal pengerjaan.
+- Catatan evaluasi mengenai perkembangan keterampilan dan kualitas portofolio.
+- Tangkapan layar percakapan WhatsApp 2 September 2026 dan catatan kesepakatan dengan A, termasuk scope, owner, deadline, evidence, dan review point.
+
+Aku akan membedakan evidence yang sudah tersedia dari hasil yang masih direncanakan. Game yang sudah dapat dimainkan dan tindakan perbaikan pada *Garis Tepi* merupakan pengalaman yang telah dilakukan. Pemilihan proyek prioritas berikutnya dan rencana pengembangannya belum dianggap selesai sebelum benar-benar dikerjakan.
+
+Bukti teknis yang bersifat privat tidak akan dibagikan tanpa izin tim. Jika memungkinkan, aku akan menggunakan dokumentasi yang telah disetujui untuk dibagikan, seperti catatan bug atau hasil pengujian yang tidak membuka source code.
+
+### 4.5 Stop Rule
+
+Game development akan tetap menjadi side job dan tidak boleh mengorbankan kewajiban kuliah, kebutuhan finansial, atau kesehatan.
+
+Jika jadwal kuliah sedang padat, aku akan mengurangi target pengerjaan, memperkecil lingkup fitur, atau menunda pekerjaan yang tidak mendesak. Aku tidak harus menyelesaikan seluruh proyek sekaligus untuk tetap bergerak menuju tujuan jangka panjang.
+
+Jika proyek yang dipilih ternyata terlalu besar atau tidak lagi realistis, aku akan mengevaluasi ulang lingkupnya sebelum memutuskan untuk melanjutkan, mengubah arah, atau memilih proyek lain.
+
+Jika perbaikan berpotensi merusak fitur lain atau membutuhkan perubahan di luar kewenanganku, aku akan menghentikan sementara perubahan tersebut dan melakukan peninjauan sebelum melanjutkan.
+
+Khusus untuk kerja sama dengan A: kalau papan prioritas justru menambah beban administrasi dan membuat A bekerja lebih lambat, cara kerja ini harus diubah atau dihentikan. Kesepakatan tidak boleh dipertahankan hanya karena aku yang mengusulkannya.
+
+### 4.6 Review
+
+Setelah menyelesaikan evaluasi awal dan melakukan perbaikan pada proyek prioritas, aku akan meninjau:
+
+1. Apakah proyek yang dipilih realistis untuk dikembangkan sebagai side job?
+2. Apakah perbaikan yang dilakukan meningkatkan stabilitas atau pengalaman bermain?
+3. Keterampilan teknis apa yang masih perlu dikembangkan?
+4. Apakah proyek tersebut layak dimasukkan ke portofolio?
+5. Apakah dokumen brief terpusat benar-benar mengurangi jumlah asset yang batal dikerjakan?
+6. Apa langkah berikutnya yang paling mendukung tujuan membangun game studio?
+
+Hasil review akan digunakan untuk menyesuaikan prioritas berikutnya, bukan sekadar menentukan apakah aku berhasil atau gagal.
+
+## 5. Action Evidence and Adaptation
+
+### 5.1 Evidence yang Sudah Dimiliki
+
+Aku sudah memiliki pengalaman mengikuti berbagai game jam di Indonesia, membuat banyak GDD, dan menghasilkan game yang dapat dimainkan. Pengalaman ini menunjukkan bahwa aku telah melewati tahap awal dalam proses pengembangan game.
+
+Salah satu tindakan konkret yang sudah dilakukan adalah memperbaiki bug pada *Garis Tepi*. Bug yang ditemukan adalah script untuk neutral ending yang belum disertakan dalam implementasi game.
+
+Aku menyertakan script yang sebelumnya terlewat dan kemudian menguji alur neutral ending. Pengujian tersebut berhasil. Dengan demikian, tindakan ini mencakup identifikasi masalah, perbaikan implementasi, dan pemeriksaan fungsi setelah perbaikan.
+
+Proyek: [Garis Tepi di itch.io](https://silinderpejal.itch.io/garis-tepi)
+
+### 5.2 Daftar Bug dan Hasil Perbaikan
+
+| Proyek | Bug yang Ditemukan | Tindakan Perbaikan | Hasil |
+|---|---|---|---|
+| Garis Tepi | Script untuk neutral ending belum disertakan dalam implementasi game. | Menyertakan script neutral ending yang sebelumnya terlewat. | Perbaikan dilakukan. |
+| Garis Tepi | Alur neutral ending perlu diperiksa setelah perbaikan. | Menguji alur neutral ending setelah script disertakan. | Berhasil diuji. |
+
+Catatan ini mendokumentasikan masalah konkret dan tindakan yang sudah dilakukan. Hasil pengujian dicantumkan berdasarkan pengerjaan yang telah dilakukan, bukan berdasarkan asumsi bahwa semua bug dalam game sudah selesai.
+
+### 5.3 Batasan Bukti Teknis
+
+Source code dan detail implementasi tidak dilampirkan karena merupakan bagian dari privasi tim pengembangan. Halaman itch.io menjadi referensi publik untuk proyek *Garis Tepi*, tetapi tidak membuktikan secara langsung perubahan script atau hasil pengujian.
+
+Daftar bug dalam portofolio ini mendokumentasikan masalah, tindakan perbaikan, dan hasil pengujian yang telah dilakukan. Namun, verifikasi eksternal terhadap perubahan teknis masih terbatas karena artefak implementasi tidak dapat dibagikan.
+
+Jika diizinkan oleh tim, bukti tambahan yang dapat digunakan adalah changelog yang telah disanitasi, catatan hasil pengujian, atau dokumentasi sebelum dan sesudah perbaikan yang tidak membuka source code privat.
+
+### 5.4 Adaptasi Setelah Tindakan
+
+Kasus neutral ending pada *Garis Tepi* menunjukkan bahwa masalah teknis perlu ditangani melalui urutan yang jelas: mengidentifikasi bug, melakukan perbaikan, lalu menguji fungsi terkait.
+
+Untuk proyek berikutnya, aku akan menggunakan pendekatan serupa. Jika bug terlalu banyak, aku akan memulai dari masalah yang paling berdampak terhadap gameplay inti. Jika proyek terlalu besar, aku akan membatasi fitur pada bagian yang diperlukan agar game dapat dimainkan dengan lebih stabil.
+
+Jika terdapat keterampilan yang belum dikuasai, aku akan mempelajarinya berdasarkan kebutuhan proyek, bukan mencoba mempelajari semua hal sekaligus. Jika jadwal kuliah padat, aku akan membagi pengerjaan menjadi sesi yang lebih kecil dan realistis.
+
+Aku juga akan membedakan status perbaikan dari status verifikasi. Sebuah bug dapat dicatat sebagai sudah diperbaiki, tetapi keberhasilan fungsinya tetap perlu diuji sebelum dinyatakan selesai.
+
+Adaptasi yang sama berlaku untuk kerja sama produksi. Setelah menyadari bahwa brief yang tersebar membuat A bekerja tanpa prioritas, aku tidak menuntut A bekerja lebih cepat. Aku mengubah sistem kerjaku sendiri lebih dulu: satu dokumen, satu papan prioritas, dan status yang diperbarui setiap Rabu dan Sabtu. Perubahan ini baru pada tahap rancangan dan belum terbukti mengurangi jumlah asset yang batal dikerjakan, sehingga hasilnya belum bisa kuklaim sebagai berhasil.
+
+### 5.5 Artefak Negosiasi dan Kesepakatan Kolaborasi
+
+Pemicu negosiasi ini adalah percakapan WhatsApp dengan A pada 2 September 2026, sekitar pukul 00.43 WIB. Sebelumnya aku merasa progress A mandek. Setelah kutanya langsung, jawabannya jelas: brief-ku memang datang per pesan dan berubah-ubah, sehingga A tidak punya urutan prioritas yang bisa dipegang. Aku menyampaikan permintaan maaf dan mengakui bahwa bagian terbesar masalah ini ada di caraku mengirim brief.
+
+Dari percakapan itu, kami menyepakati untuk mencoba satu dokumen brief terpusat dengan papan prioritas, dan setiap perubahan ditulis di dokumen tersebut, bukan dikirim sebagai pesan baru. Kesepakatan ini adalah persetujuan untuk mencoba, bukan bukti bahwa dokumennya sudah selesai dipakai.
+
+#### Ringkasan Percakapan Negosiasi
+
+| Pihak | Isi pembicaraan |
+|---|---|
+| Aku | Aku mau minta maaf soal brief kemarin. Setelah kupikir lagi, masalahnya bukan di kamu — aku yang mengirim brief terpisah-pisah dan beberapa kali berubah, jadi kamu nggak punya patokan mana yang harus dikerjakan dulu. |
+| A | Iya, itu yang bikin bingung. Aku nggak tahu mana yang harus didahulukan, dan kadang sudah mulai sesuatu tapi ternyata yang diminta duluan yang lain. |
+| Aku | Ke depannya aku mau kumpulkan semua brief di satu dokumen, ada papan prioritasnya. Setiap baris isinya nama asset, status, tenggat, dan tanda wajib atau bisa menyusul. Perubahan apa pun ditulis di situ, bukan lewat chat baru. |
+| A | A bersedia mencoba cara kerja ini, dengan catatan tanggal selesai asset diisi sendiri oleh A karena ia juga punya tugas lain di luar tim. |
+| Aku | Setuju, itu justru yang aku mau. Aku nggak akan menentukan tanggal buat kamu. Aku cuma menandai mana yang wajib ada di build pertama, sisanya kamu yang isi kapan realistisnya. |
+| A | Kalau ada yang berubah di tengah jalan, tulis di dokumen itu juga ya, jangan lewat chat. |
+| Aku | Iya, semua perubahan masuk ke dokumen. Nanti tautannya aku kirim ke kamu dan ketua tim, lalu kita cek lagi seminggu kemudian apakah cara ini beneran membantu atau malah nambah kerjaan. |
+| A | Boleh. Kalau ternyata ribet, kita ubah aja. |
+
+#### Kesepakatan yang Dicapai
+
+| Elemen | Kesepakatan |
+|---|---|
+| Scope | Satu dokumen brief terpusat dengan papan prioritas berisi nama asset, status, tenggat, dan tanda wajib atau bisa menyusul; belum mencakup perubahan alur kerja tim secara keseluruhan |
+| Owner | Aku menyusun dan memperbarui dokumen serta memasukkan asset ke build; A menandai asset wajib dan menuliskan tanggal selesainya sendiri; ketua tim memeriksa kelengkapan. Tanggal dari A belum ditetapkan saat kesepakatan dibuat |
+| Deadline | Target yang disepakati, bukan yang sudah terlaksana: dokumen versi pertama Jumat, 4 September 2026 pukul 20.00 WIB; penandaan oleh A Senin, 7 September 2026 pukul 20.00 WIB; pembaruan papan setiap Rabu dan Sabtu mulai 9 September 2026 |
+| Evidence | Dokumen brief terpusat, riwayat pembaruan status, build yang memuat asset, dan catatan jumlah asset yang batal dikerjakan |
+| Review point | Sabtu, 12 September 2026 pukul 20.00 WIB, untuk memutuskan cara kerja ini dilanjutkan atau diubah |
+| Batas komitmen | A tidak terikat pada tanggal apa pun sebelum ia menuliskannya sendiri; kalau cara ini menambah beban, A berhak menolak dan kesepakatan diubah |
+
+Status pelaksanaan per 12 Desember 2026: kesepakatan sudah dibuat dan A sudah menyatakan bersedia mencoba, tetapi tanggal selesai asset belum diisi A dan pembaruan papan belum berjalan rutin. Karena itu bagian ini kucatat sebagai kesepakatan yang sedang dijalankan, bukan sebagai tindakan yang sudah tuntas.
+
+#### Makna Negosiasi
+
+Kesepakatan ini mengubah keluhan yang masih umum menjadi kerja sama dengan scope terbatas, owner yang jelas, deadline realistis, evidence yang dapat ditinjau, dan review point. Yang paling penting, aku tidak memakai posisiku sebagai game production untuk menetapkan tenggat A. Tanggal dan prioritas asset akan ditulis A sendiri, dan persetujuannya untuk mencoba cara kerja ini tidak otomatis dianggap sebagai persetujuan untuk terikat pada proyek jangka panjang.
+
+Aku juga mencatat bahwa negosiasi ini tidak berjalan dari posisi setara sepenuhnya. Aku yang memegang brief, jadi lebih mudah bagiku untuk menganggap masalahnya ada di A. Percakapan 2 September 2026 membalik asumsi itu, dan bagian terbesar perbaikan justru harus datang dari sisiku.
+
+### 5.6 Arah Jangka Panjang
+
+Dalam jangka panjang, aku ingin mengembangkan game development sebagai side job sampai memiliki pengalaman dan portofolio yang lebih kuat.
+
+Setelah itu, aku ingin mengevaluasi kemungkinan mengembangkan proyek bersama orang lain, membangun proses produksi yang lebih terstruktur, dan mempelajari aspek pengelolaan studio. Pengalaman merapikan brief bersama A adalah langkah pertama ke arah itu: mengelola orang lain dimulai dari mengelola informasi yang aku berikan kepada mereka.
+
+Keputusan untuk mendirikan studio akan mempertimbangkan kesiapan keterampilan, pengalaman, tim, sumber daya, dan kondisi finansial. Dengan demikian, tujuan tersebut tetap menjadi arah jangka panjang tanpa memaksakan waktu pencapaian yang belum realistis.
+
+## 6. Refleksi
+
+Dari pengalaman mengikuti game jam dan membuat GDD, aku menyadari bahwa memiliki ide dan menghasilkan game yang dapat dimainkan merupakan langkah penting, tetapi bukan akhir dari proses pengembangan.
+
+Aku masih perlu belajar membawa proyek menuju kualitas yang lebih baik, termasuk memperbaiki bug, menguji gameplay, menentukan prioritas, dan menyelesaikan proyek secara bertahap.
+
+Kasus neutral ending pada *Garis Tepi* memberi contoh konkret mengenai proses tersebut. Script yang sebelumnya terlewat sudah disertakan dan alurnya berhasil diuji. Pengalaman ini menunjukkan bahwa perbaikan perlu diikuti pemeriksaan hasil agar tindakan tidak berhenti pada perubahan implementasi saja.
+
+Kekhawatiranku terhadap kondisi industri game tidak harus membuatku berhenti mengejar minat. Percakapan dengan teman pada 2 September 2026 membuat kekhawatiran itu terasa lebih nyata, tetapi juga lebih terukur: yang perlu kusiapkan bukan keberanian meninggalkan pilihan lain, melainkan keterampilan yang berguna di dalam maupun di luar industri game.
+
+Aku juga menyadari bahwa mendirikan studio sendiri membutuhkan lebih dari sekadar kemampuan membuat game. Aku perlu membangun pengalaman, portofolio, jaringan, dan kemampuan mengelola proyek — dan yang terakhir itu ternyata bisa dilatih sekarang, bahkan hanya dengan merapikan cara aku mengirim brief ke satu orang.
+
+Pelajaran yang paling tidak nyaman dari minggu ini adalah bahwa sebagian hambatan yang kusebut "keterbatasan" sebenarnya berasal dariku sendiri. Brief yang tersebar bukan kesalahan A, dan menyimpulkan A lambat sebelum bertanya adalah kesalahan penilaian, bukan sekadar salah komunikasi.
+
+## 7. Penggunaan AI
+
+AI dapat digunakan untuk membantu menyusun struktur evaluasi proyek, mengelompokkan bug berdasarkan dampak, dan membuat daftar pertanyaan untuk menilai kelayakan proyek sebagai portofolio.
+
+Pada minggu ini, aku juga memakai AI untuk merapikan kerangka dokumen kesepakatan dan memeriksa apakah setiap butir tindakan sudah bebas dari kata kabur. Keputusan tentang proyek mana yang dipilih, tanggal yang disepakati dengan A, dan isi permintaan maafku tetap kuambil sendiri, karena itu menyangkut penilaian atas pekerjaan orang lain dan tidak boleh diserahkan pada teks yang dihasilkan mesin.
+
+## 8. Feedback dan Tindak Lanjut
+
+Feedback dari pengalaman pengembangan sebelumnya adalah bahwa aku sudah berhasil menghasilkan game yang dapat dimainkan, tetapi masih perlu meningkatkan kualitas implementasi dan menangani bug.
+
+Tindakan konkret pada *Garis Tepi* menunjukkan bahwa aku telah memperbaiki satu masalah spesifik dan menguji fungsi yang terkait hingga berhasil. Pengalaman ini dapat menjadi dasar untuk menerapkan proses debugging dan evaluasi yang lebih konsisten pada proyek lain.
+
+Tindak lanjut berikutnya adalah memilih satu proyek prioritas dari game dan GDD yang sudah ada, menyusun daftar bug, dan menetapkan urutan perbaikan. Aku juga perlu menjaga agar dokumen brief terpusat benar-benar diperbarui setiap Rabu dan Sabtu, karena kalau papan itu berhenti diperbarui, A kembali bekerja tanpa prioritas dan kesepakatan ini kehilangan gunanya.
+
+Tindak lanjut sudah dilakukan dengan mengembangkan game yang buktinya dapat dilihat di halaman [luuuummiee.itch.io](https://luuuummiee.itch.io/) dan mengikuti beberapa game jam yang diadakan di Indonesia.
+
+## 9. Analisis Komunikasi dan Agreement
+
+| Dimensi | Analisis |
+|---|---|
+| Person & Character | Aku ingin mengejar minat dalam game development tanpa mengabaikan keberlanjutan karier dan kebutuhan finansial, dan aku cenderung menahan pertanyaan sampai muncul kesimpulan sendiri — kebiasaan yang minggu ini terbukti keliru. |
+| Objective & State | Kondisi saat ini mencakup pengalaman game jam, GDD, game yang dapat dimainkan, perbaikan bug pada *Garis Tepi*, serta peran sebagai programmer dan game production di tim Ifest Unpad. Tujuan berikutnya adalah meningkatkan kualitas proyek dan membangun portofolio. |
+| Repertoire, Language & AI | Pilihan dijelaskan melalui beberapa alternatif dan trade-off. AI digunakan secara proporsional untuk membantu evaluasi dan dokumentasi, bukan untuk mengambil keputusan relasional. |
+| Response & Adaptation | Hambatan direspons melalui pemilihan proyek, prioritas bug, pembatasan scope, dan penyesuaian jadwal. Hambatan komunikasi direspons dengan mengubah sistem brief, bukan menuntut orang lain bekerja lebih cepat. |
+| Agreement & Action | Negosiasi dengan A pada 2 September 2026 menghasilkan kesepakatan brief terpusat dengan scope, owner, deadline, evidence, review point, dan batas komitmen yang jelas, meskipun pelaksanaannya masih berjalan dan belum bisa dinilai hasilnya. |
+| Relationship Outcome | Relasi dengan A membaik setelah kesalahan diakui secara terbuka. A tidak dibebani tenggat yang bukan usulannya, dan ruang untuk menolak cara kerja ini tetap terbuka. |
+
+## 10. Self-Assessment
+
+Skor berikut merupakan self-assessment pribadi berdasarkan kelengkapan refleksi, perencanaan, dan tindakan yang dijelaskan. Skor ini bukan nilai resmi assessor.
+
+| Kategori | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4/4 | Tujuan pribadi, kekhawatiran dari percakapan 2 September 2026, dan komitmen jangka panjang telah dijelaskan, termasuk kebiasaan menilai orang lain sebelum bertanya. |
+| Objective & State | 4/4 | Kondisi awal, kesenjangan tindakan, dan tujuan berikutnya telah dibedakan, baik untuk proyek pribadi maupun untuk peran produksi di tim. |
+| Repertoire, Language & AI | 3/4 | Pilihan dan trade-off telah dianalisis, tetapi evidence eksternal mengenai kondisi industri game belum menjadi dasar utama keputusan. |
+| Response & Adaptation | 4/4 | Hambatan, alternatif respons, stop rule, dan rencana adaptasi telah dijelaskan, termasuk adaptasi sistem brief setelah masukan A. |
+| Agreement, Action & Relationship | 4/4 | Agreement pribadi telah dirumuskan dan satu tindakan konkret telah diperbaiki serta diuji. Kesepakatan dengan A dicatat eksplisit, dengan batas komitmen yang menghormati kewenangan A. |
+| **Total** | **19/20** | **Target self-assessment, bukan nilai resmi assessor.** |
+
+Catatan: skor ini mencerminkan penilaian pribadi terhadap pemahaman, perencanaan, dan tindakan yang sudah dilakukan. Skor akhir tetap bergantung pada rubrik assessor dan kelengkapan evidence. Butir yang masih berjalan — pembaruan papan prioritas dan evaluasi 12 September 2026 — belum bisa dinilai sebagai selesai.
+
+## 11. Ringkasan Action
+
+| Elemen | Keputusan atau Status |
+|---|---|
+| Tujuan | Mengembangkan game development sebagai side job hingga siap membangun studio sendiri |
+| Kondisi awal | Sudah mengikuti game jam, membuat GDD, dan menghasilkan game yang dapat dimainkan; menjabat sebagai programmer dan game production di tim Ifest Unpad |
+| Hambatan utama | Kekhawatiran industri, banyaknya bug, keterbatasan waktu, kebutuhan finansial, dan brief yang tersebar |
+| Pilihan | Melanjutkan game development sebagai side job |
+| Tindakan konkret yang sudah dilakukan | Memperbaiki script neutral ending pada *Garis Tepi* yang sebelumnya terlewat, dan menyusun dokumen brief terpusat bersama A |
+| Hasil tindakan | Alur neutral ending berhasil diuji; A bersedia mencoba cara kerja baru, sedangkan tanggal selesai asset akan diisi A sendiri dan belum ditetapkan |
+| Action berikutnya | Mengevaluasi proyek terdahulu, memilih satu game, dan memperbarui papan prioritas setiap Rabu dan Sabtu |
+| Deadline awal | Tujuh hari sejak rencana mulai dijalankan; dokumen brief 4 September 2026, evaluasi bersama 12 September 2026 |
+| Evidence berikutnya | Proyek terpilih, daftar bug, prioritas perbaikan, riwayat pembaruan papan, dan jumlah asset yang batal dikerjakan |
+| Stop rule | Menjaga keseimbangan dengan kuliah, kebutuhan finansial, dan kesehatan; menghentikan cara kerja baru bila A merasa terbebani |
+| Review | Mengevaluasi kualitas game, kelayakan portofolio, keterampilan yang masih dibutuhkan, dan efektivitas dokumen brief |
+| Bukti negosiasi | Tangkapan layar percakapan WhatsApp 2 September 2026 dengan A dan dengan teman soal prospek karier, beserta kesepakatan scope, owner, deadline, evidence, dan review point |
+| Batasan evidence | Source code dan detail implementasi tidak dilampirkan karena privasi tim pengembangan |
+
+## 12. Kesimpulan
+
+Aku tidak harus memilih antara meninggalkan game development dan langsung menjadikannya karier utama. Aku dapat mengejar minat tersebut secara bertahap melalui side job sambil memperkuat keterampilan IT, menjaga pilihan karier tetap terbuka, dan membangun portofolio.
+
+Tindakan pada *Garis Tepi* menunjukkan bahwa aku sudah melakukan lebih dari sekadar merencanakan perbaikan. Aku mengidentifikasi bug pada script neutral ending, menyertakan script yang sebelumnya terlewat, dan menguji alurnya hingga berhasil.
+
+Tindakan pada minggu ini juga menunjukkan hal yang lebih sulit kuakui: hambatan terbesar dalam kerja sama tim bukan berasal dari orang lain, melainkan dari caraku mengirim brief. Setelah percakapan 2 September 2026, aku mengakui kesalahanku kepada A dan menyusun kesepakatan yang tidak menempatkan A sebagai pihak yang harus mengejar tenggat sepihak. Perbaikan sistem kerjaku sendiri masih berjalan dan belum selesai, jadi yang bisa kunilai baru kualitas kesepakatannya, bukan hasilnya.
+
+Langkah berikutnya adalah mengevaluasi game yang sudah pernah kubuat, memilih satu proyek prioritas, dan menyusun daftar perbaikan berdasarkan dampaknya terhadap gameplay. Keberhasilan langkah tersebut akan dinilai berdasarkan tindakan dan evidence yang benar-benar tersedia, bukan hanya niat atau rencana.
+
+Dengan pendekatan ini, aku dapat mengembangkan kemampuan secara lebih terarah sambil mempertimbangkan tujuan jangka panjang untuk mendirikan game studio sendiri.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+
 :::
-
-{{< include ../includes/evidence-template.md >}}

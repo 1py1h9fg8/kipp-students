@@ -1,25 +1,385 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
+description: "Problem–solution fit, Interest signal, dan evidence loop adaptasi berdasarkan feedback target."
 categories: [TAIDA, Interest]
 ---
 
-## Kompetensi target
+# Week 07 — Problem–Solution Interest Pitch
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+## 1. Kompetensi yang Ditargetkan
 
-## Evidence wajib
+Menghubungkan *solution mechanism* dengan problem, benefit, dan value yang relevan.
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+Pada minggu ini, saya berlatih menghubungkan masalah yang dialami target dengan solusi yang dapat saya tawarkan, menjelaskan manfaat dan nilai solusi tersebut, serta mengidentifikasi sinyal *Interest* dari respons target.
+
+Saya menggunakan pengalaman saya sebagai programmer sekaligus game production dalam tim game development Ifest Unpad sebagai dasar untuk mengembangkan hipotesis solusi. Target saya adalah A, visual artist dalam tim yang sama.
+
+Pada proses pengembangan solusi, saya mengobrol dengan A melalui WhatsApp pada 2 September 2026. Dari percakapan itu saya mengetahui bahwa brief asset yang saya kirim per pesan dan berubah-ubah membuat A sempat mengerjakan asset yang belum tentu dipakai lebih dulu. Saya kemudian menyusun ulang cara kerja brief dan prioritas asset, lalu meminta tanggapan A terhadap versi barunya.
+
+Saya juga mengevaluasi keterbatasan evidence agar tidak menyimpulkan bahwa percakapan yang lancar atau tanggapan positif A berarti cara kerja baru ini sudah berhasil atau mengubah cara tim bekerja secara keseluruhan.
+
+## 2. Evidence Wajib
+
+Evidence yang digunakan dalam refleksi ini meliputi:
+
+1. Attention evidence dan hubungan antara problem dengan solusi.
+2. Interest pitch yang dilengkapi contoh atau demonstration.
+3. Respons target dan penilaian terhadap perubahan state.
+4. Kemungkinan hidden concern yang perlu dikonfirmasi.
+5. Adaptasi pendekatan berdasarkan kebutuhan target.
+6. Feedback nyata dari A terhadap cara kerja brief awal dan versi revisinya.
+7. Dokumentasi perubahan solusi berdasarkan feedback serta evaluasi setelah revisi.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 3. Attention Evidence dan Solution Hypothesis
+
+### 3.1 Attention Evidence
+
+Saya tergabung dalam tim game development untuk lomba Ifest Unpad dengan peran programmer sekaligus game production. Salah satu bagian pekerjaan saya adalah mengirimkan brief asset kepada A, visual artist yang mengerjakan aset visual game.
+
+Pada praktiknya, brief saya terkirim dalam potongan-potongan pesan WhatsApp. Spesifikasi berubah di tengah pengerjaan, dan tidak selalu jelas asset mana yang harus selesai lebih dulu. Dari sisi saya, progress A terlihat mandek karena asset yang saya tunggu untuk diimplementasikan belum selesai.
+
+Awalnya saya menyimpulkan bahwa A kurang memberi update. Kesimpulan itu keliru. Ketika saya bertanya langsung melalui WhatsApp pada 2 September 2026, A menjelaskan bahwa brief yang datang per pesan dan berubah-ubah membuatnya sempat mengerjakan asset yang belum tentu dipakai lebih dulu, sehingga pekerjaan yang sudah selesai tidak selalu terpakai.
+
+Percakapan tersebut memunculkan dua masalah yang ingin saya bantu atasi:
+
+1. A tidak memiliki satu rujukan brief yang tetap, sehingga prioritas pengerjaan menjadi kabur.
+2. Perubahan brief tersebar di banyak pesan, sehingga saya sendiri tidak tahu versi mana yang terakhir berlaku.
+
+Saya juga menyadari bahwa sebagian brief yang berubah-ubah itu saya kirim sendiri. Masalah ini bukan sepenuhnya berada di sisi A, melainkan pada cara kami bertukar informasi.
+
+Evidence tersebut menunjukkan bahwa setidaknya satu anggota tim menyampaikan penyebab konkret dari pekerjaan yang tertunda. Namun, saya belum memiliki data untuk menentukan seberapa sering hal serupa terjadi pada anggota lain atau seberapa besar pengaruhnya terhadap tenggat lomba.
+
+### 3.2 Solution Hypothesis
+
+Hipotesis solusi saya adalah:
+
+Satu dokumen brief terpusat yang dilengkapi papan prioritas asset dapat mengurangi pekerjaan yang terbuang dan membuat pembagian kerja antara game production dan visual artist lebih jelas.
+
+Dokumen brief berfokus pada kebutuhan informasi, seperti daftar asset, spesifikasi, dan versi terakhir yang berlaku. Papan prioritas berfokus pada kebutuhan pengurutan, seperti membedakan asset yang harus selesai untuk build pertama dari asset yang bisa menyusul.
+
+Hipotesis ini belum tervalidasi secara luas. Percakapan dengan A membantu saya memperbaiki cara kerja brief, tetapi belum membuktikan bahwa seluruh anggota tim memiliki kebutuhan yang sama atau bahwa cara kerja baru ini benar-benar mengurangi asset yang terbuang.
+
+### 3.3 Problem–Solution Fit
+
+| Problem | Solution mechanism | Expected benefit | Value bagi target |
+|---|---|---|---|
+| Brief asset datang per pesan dan berubah-ubah. | Mengumpulkan seluruh brief dalam satu dokumen dengan versi terakhir yang ditandai. | A tidak perlu menebak brief mana yang berlaku. | Kepastian sebelum mulai mengerjakan, sehingga waktu tidak habis pada versi yang sudah usang. |
+| Prioritas pengerjaan asset tidak jelas. | Papan prioritas yang membedakan asset untuk build pertama dan asset yang bisa menyusul. | A tahu urutan pengerjaan; saya tahu asset mana yang bisa langsung diimplementasikan. | Beban kerja berjalan berurutan, bukan menumpuk di akhir. |
+| Perubahan brief tersebar di banyak pesan. | Kesepakatan bahwa perubahan hanya dilakukan melalui dokumen, bukan lewat chat pribadi. | Tidak ada lagi instruksi di luar kesepakatan yang saling bertentangan. | A punya dasar untuk menunda atau menolak permintaan baru tanpa terasa menolak orangnya. |
+| Perubahan prioritas diputuskan sepihak oleh saya. | Check-in 10 menit dua kali seminggu untuk memutuskan perubahan brief bersama. | Perubahan prioritas dibahas sebelum dikerjakan. | A punya ruang menyampaikan kendala sebelum pekerjaan berjalan terlalu jauh. |
+| Ketua tim tidak melihat risiko tenggat sampai terlambat. | Status asset pada papan prioritas (brief siap / dikerjakan / review / selesai). | Progres terlihat tanpa perlu menagih personal. | Risiko tenggat terlihat lebih awal dan bisa diputuskan bersama. |
+
+### 3.4 Batas Solution Hypothesis
+
+Solusi yang saya usulkan bukan alat manajemen proyek yang lengkap dan tidak menggantikan keputusan ketua tim.
+
+Dokumen brief dan papan prioritas hanya berfungsi jika seluruh anggota benar-benar membukanya. Jika dokumen tidak diperbarui, masalah yang sama akan muncul kembali dalam bentuk lain.
+
+Saya juga bukan pemegang keputusan tunggal atas prioritas asset. Perubahan prioritas tetap perlu dibahas dengan ketua tim dan anggota lain yang terdampak.
+
+Percakapan dengan A digunakan sebagai masukan dari satu anggota tim. Karena itu, saya tidak menggeneralisasikan hasilnya kepada seluruh anggota tim atau menganggapnya sebagai bukti bahwa cara kerja baru ini sudah berhasil.
+
+## 4. Konteks Performance
+
+### 4.1 Tanggal dan Setting
+
+Evidence utama berasal dari percakapan WhatsApp dengan A pada 2 September 2026, ketika saya menanyakan progress asset dan A menjelaskan penyebab pekerjaan yang tertunda.
+
+Evidence tambahan berasal dari tanggapan A terhadap versi revisi cara kerja brief, yang saya susun setelah percakapan tersebut dan saya kirimkan kembali untuk ditanggapi.
+
+Interaksi ini berlangsung secara informal di dalam tim, bukan melalui eksperimen formal. Namun, proses tersebut memberikan kesempatan untuk memperoleh respons target yang spesifik dan menggunakannya sebagai dasar perbaikan.
+
+### 4.2 Persons dan Relationship
+
+Saya berperan sebagai programmer sekaligus game production yang mengirim brief asset dan mengimplementasikan asset ke dalam game.
+
+A berperan sebagai visual artist yang menerima brief dan mengerjakan asset. Saya menggunakan inisial A untuk menjaga privasi dan membatasi dokumentasi pada bagian yang relevan dengan pengembangan solusi.
+
+Ketua tim berperan sebagai pihak yang memutuskan prioritas akhir dan tenggat. Saya tidak menganggap diri saya sebagai pemegang keputusan tunggal atas pekerjaan A.
+
+### 4.3 Objective dan Initial State
+
+Tujuan saya adalah menghubungkan dua kebutuhan, yaitu kejelasan brief bagi A dan ketersediaan asset yang bisa diimplementasikan bagi saya sebagai programmer.
+
+Kondisi awal yang saya identifikasi adalah brief yang tersebar di banyak pesan, prioritas yang tidak jelas, dan asumsi saya yang keliru bahwa A kurang memberi update.
+
+Pada cara kerja awal, brief sudah dikirim, tetapi belum ada satu rujukan yang tetap dan belum ada urutan prioritas yang disepakati. Akibatnya, saya menilai progress dari sudut pandang saya sendiri tanpa memeriksa penyebabnya.
+
+Penjelasan A pada 2 September 2026 menunjukkan bahwa masalahnya bukan kurangnya usaha, melainkan ketidakpastian brief. Hal ini menjadi dasar untuk menyusun ulang cara kerja.
+
+Kondisi tersebut merupakan evidence dari kebutuhan yang disampaikan A, bukan bukti bahwa semua anggota tim mengalami masalah yang sama.
+
+## 5. Interest Pitch dan Demonstration
+
+### 5.1 Interest Pitch
+
+Berikut pitch yang saya susun berdasarkan pengalaman dan hipotesis solusi saya. Teks ini merupakan rumusan pitch, bukan kutipan verbatim dari percakapan yang sudah terjadi.
+
+> Waktu kita ngobrol awal September, kamu bilang brief-nya datang per pesan dan berubah-ubah, jadi kamu sempat mengerjakan asset yang belum tentu dipakai lebih dulu. Aku juga baru sadar kalau sebagian brief itu aku sendiri yang kirim terpisah-pisah. Jadi idenya sederhana: semua brief asset kita kumpulkan di satu dokumen, plus papan prioritas yang menandai mana yang harus selesai untuk build pertama dan mana yang bisa menyusul. Buat kamu, tidak ada lagi kerja yang akhirnya dibuang. Buat aku, aku tahu asset mana yang bisa langsung dipasang. Apakah cara ini masuk akal buat kamu, dan mau kita coba minggu ini?
+
+### 5.2 Tujuan Pitch
+
+Pitch ini bertujuan untuk:
+
+1. Menunjukkan masalah yang benar-benar disampaikan A, bukan asumsi saya.
+2. Memperkenalkan solusi berupa dokumen brief terpusat dan papan prioritas asset.
+3. Menghubungkan solusi dengan manfaat praktis bagi A dan bagi saya sebagai programmer.
+4. Mengundang A untuk menilai apakah cara kerja ini sesuai dengan kebutuhannya.
+
+Pertanyaan di akhir pitch digunakan untuk membuka diskusi dan menguji apakah solusi yang ditawarkan sesuai dengan cara kerja A.
+
+### 5.3 Demonstration
+
+**Demonstration 1 — Contoh dokumen brief terpusat**
+
+Saya dapat menunjukkan satu dokumen berisi daftar asset, spesifikasi, dan penanda versi terakhir, sehingga A tidak perlu menelusuri ulang chat untuk memastikan brief yang berlaku.
+
+Tanggapan A kemudian membantu saya mengetahui bahwa dokumen saja belum cukup jika urutan prioritas tidak ikut dijelaskan.
+
+**Demonstration 2 — Contoh papan prioritas asset**
+
+Saya dapat menunjukkan papan prioritas yang membedakan asset wajib untuk build pertama, asset yang bisa menyusul, dan status pengerjaan tiap asset.
+
+Demonstration ini menjelaskan mekanisme yang ingin saya praktikkan. Saya tidak menganggapnya sebagai bukti bahwa cara kerja baru ini sudah diuji secara formal atau dipakai konsisten oleh seluruh tim.
+
+### 5.4 Interest Signal dan State Assessment
+
+Berdasarkan percakapan 2 September 2026, A bersedia menjelaskan kendalanya secara rinci, termasuk bagian mana dari brief yang membingungkan dan mengapa pekerjaan tertentu tertunda. A juga menanggapi versi revisi cara kerja brief yang saya kirimkan setelahnya.
+
+Tanggapan A merupakan evidence yang lebih spesifik daripada jawaban sopan seperti "aman" atau "siap", karena A menjelaskan bagian yang membantu dan bagian yang masih membingungkan.
+
+Namun, saya tetap membedakan beberapa hal:
+
+- Kesediaan A menjelaskan kendala belum tentu berarti A membutuhkan seluruh isi solusi yang saya tawarkan.
+- Tanggapan positif terhadap dokumen brief belum membuktikan bahwa asset yang terbuang benar-benar berkurang.
+- Penilaian A belum tentu mewakili anggota tim lain, terutama yang tidak terlibat dalam percakapan ini.
+- Saya belum memiliki pengukuran yang menunjukkan bahwa cara kerja baru ini memengaruhi ketepatan tenggat lomba.
+
+Karena itu, state assessment saya terbatas pada respons yang benar-benar disampaikan oleh A.
+
+## 6. Hidden Concern dan Adaptation
+
+### 6.1 Kemungkinan Hidden Concern
+
+Beberapa hal yang mungkin membuat A ragu menyampaikan kendala adalah:
+
+1. Khawatir dianggap tidak mampu menyelesaikan pekerjaan.
+2. Khawatir menolak brief dianggap menolak orangnya.
+3. Bingung mana brief yang masih berlaku ketika spesifikasi berubah.
+4. Tidak yakin apakah perubahan kecil perlu dilaporkan.
+5. Tidak tahu siapa yang berhak memutuskan prioritas ketika saya dan ketua tim berbeda pendapat.
+
+Percakapan 2 September 2026 memberikan evidence spesifik mengenai beberapa kebutuhan, seperti kepastian versi brief, urutan prioritas, dan kejelasan siapa yang memutuskan perubahan.
+
+Hal tersebut menunjukkan bahwa kejelasan brief dan prioritas merupakan aspek yang perlu diperhatikan dalam solusi.
+
+Saya tidak menyimpulkan bahwa semua anggota tim memiliki kekhawatiran yang sama. Setiap kebutuhan tetap perlu dikonfirmasi kepada yang bersangkutan.
+
+Saya juga memiliki kekhawatiran sendiri sebagai game production, seperti takut dianggap terlalu mengatur, takut menambah beban anggota lain, dan tidak yakin apakah menanyakan progress dianggap menagih.
+
+### 6.2 Adaptation Pertama — Percakapan Awal dengan A
+
+Setelah menyadari bahwa progress A terlihat mandek, saya menanyakan langsung melalui WhatsApp pada 2 September 2026, bukan menyimpulkan sendiri penyebabnya.
+
+A menyampaikan bahwa:
+
+- Brief yang dikirim per pesan dan berubah-ubah membuat prioritas pengerjaan menjadi kabur.
+- A sempat mengerjakan asset yang belum tentu dipakai lebih dulu.
+- Perubahan spesifikasi di tengah pengerjaan membuat sebagian pekerjaan harus diulang.
+- A membutuhkan satu rujukan yang jelas mengenai brief yang berlaku dan urutan pengerjaan.
+
+Tanggapan tersebut menunjukkan bahwa masalahnya bukan kurangnya update dari A, melainkan ketidakpastian brief yang saya kirim.
+
+### 6.3 Perubahan Solusi Berdasarkan Feedback Pertama
+
+Berdasarkan penjelasan A, saya menyusun ulang cara kerja brief.
+
+Perubahan yang dilakukan meliputi:
+
+1. **Mengumpulkan brief dalam satu dokumen.** Daftar asset, spesifikasi, dan versi terakhir ditempatkan di satu tempat, tidak lagi tersebar di banyak pesan.
+2. **Menambahkan papan prioritas.** Asset dibedakan menjadi yang wajib untuk build pertama dan yang bisa menyusul, dengan status brief siap / dikerjakan / review / selesai.
+3. **Menetapkan aturan perubahan.** Perubahan brief hanya dilakukan melalui dokumen, bukan lewat chat pribadi, agar tidak ada dua versi yang saling bertentangan.
+4. **Memangkas fitur yang tidak menjawab masalah.** Saya membatalkan rencana dashboard statistik per anggota karena hanya berfungsi mengawasi orang, dan menunda versioning otomatis serta integrasi pipeline asset karena tidak ada keluhan yang dijawab oleh keduanya.
+
+Tujuan perubahan ini adalah membuat brief lebih operasional sehingga A memiliki gambaran mengenai apa yang dikerjakan lebih dulu dan versi mana yang berlaku.
+
+### 6.4 Replay — Tanggapan Kedua A
+
+Setelah cara kerja baru disusun, saya mengirimkannya kepada A dan meminta tanggapan.
+
+A menanggapi bahwa adanya satu dokumen brief dan urutan prioritas membuat pekerjaan lebih jelas dibandingkan sebelumnya, terutama karena A tidak perlu lagi menebak asset mana yang harus selesai lebih dulu.
+
+Namun, A masih menyampaikan beberapa hal:
+
+1. Perlu kejelasan kapan perubahan brief masih boleh dilakukan dan kapan sudah dianggap final.
+2. Perlu cara sederhana untuk menandai asset yang sudah selesai agar tidak dikerjakan ulang.
+3. Perlu kesepakatan waktu membahas perubahan, agar tidak muncul permintaan baru di tengah pengerjaan.
+
+Tanggapan kedua ini menunjukkan bahwa A menilai cara kerja baru lebih jelas, sekaligus memberikan masukan spesifik untuk perbaikan berikutnya.
+
+### 6.5 Adaptation Kedua — Penyempurnaan Cara Kerja
+
+Berdasarkan tanggapan kedua A, saya menyempurnakan cara kerja brief.
+
+Penyempurnaan yang dilakukan meliputi:
+
+1. Menetapkan check-in 10 menit dua kali seminggu, pada Selasa dan Jumat, sebagai satu-satunya waktu membahas perubahan brief.
+2. Menambahkan status review pada papan prioritas agar asset yang sudah selesai tidak dikerjakan ulang.
+3. Menegaskan bahwa perubahan setelah brief berstatus dikerjakan perlu dibahas lebih dulu, bukan langsung dikirim lewat chat.
+
+Perubahan ini secara langsung menanggapi masukan A tentang batas waktu perubahan dan penandaan asset yang sudah selesai.
+
+### 6.6 Evaluasi Adaptasi
+
+Proses adaptasi yang saya lakukan mencakup:
+
+**Percakapan awal → identifikasi penyebab → penyusunan ulang cara kerja brief → pengiriman ke A → tanggapan kedua → penyempurnaan cara kerja.**
+
+Percakapan pertama membantu saya mengoreksi asumsi saya sendiri dan menemukan penyebab pekerjaan yang tertunda. Saya kemudian menyusun dokumen brief terpusat, papan prioritas, dan aturan perubahan.
+
+Tanggapan kedua memberikan indikasi bahwa perubahan tersebut membantu meningkatkan kejelasan menurut A. A juga membantu mengidentifikasi kebutuhan lanjutan berupa batas waktu perubahan dan penandaan asset selesai.
+
+Dengan demikian, proses ini menunjukkan adanya respons terhadap feedback target dan evaluasi terhadap hasil revisi, bukan hanya rencana untuk melakukan adaptasi di masa depan.
+
+Namun, evaluasi ini terbatas pada penilaian A. Saya belum dapat menyimpulkan bahwa cara kerja baru ini mengurangi jumlah asset yang terbuang atau membuat tenggat lomba lebih aman.
+
+## 7. Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & Character** | Saya berperan sebagai programmer sekaligus game production yang mengirim brief dan mengimplementasikan asset. Saya menggunakan inisial A dalam dokumentasi dan membatasi klaim pada tanggapan yang relevan. Saya memahami bahwa setiap anggota tim memiliki cara kerja dan batas waktu yang berbeda. |
+| **Objective & State** | Tujuan saya adalah membuat brief dan prioritas asset lebih jelas bagi A, sekaligus memastikan asset yang saya butuhkan tersedia. Percakapan 2 September 2026 mengoreksi asumsi awal saya, dan tanggapan A menunjukkan bahwa cara kerja baru dinilai lebih jelas. Namun, respons tersebut belum membuktikan berkurangnya asset yang terbuang. |
+| **Repertoire, Language & AI** | Saya menggunakan bahasa sehari-hari, contoh konkret berupa dokumen brief dan papan prioritas, serta analogi sederhana agar mekanisme mudah dibayangkan. AI membantu menyusun struktur dokumen dan merapikan bahasa, tetapi isi keputusan tetap berasal dari percakapan dengan A. |
+| **Response & Adaptation** | Saya menanyakan penyebab langsung kepada A, menyusun ulang cara kerja berdasarkan penjelasan tersebut, mengirimkannya kembali, lalu menyempurnakan berdasarkan tanggapan kedua. Saya juga memangkas fitur yang tidak menjawab masalah. Ini merupakan evidence spesifik dari siklus adaptasi. |
+| **Agreement, Action & Relationship** | Saya telah mengobrol dengan A, menyusun ulang cara kerja brief, dan meminta tanggapan atas versi barunya. A memberikan masukan pada dua tahap. Namun, belum ada kesepakatan tertulis bahwa seluruh tim akan memakai cara kerja ini, dan belum ada bukti bahwa cara kerja ini mengubah hasil akhir proyek. |
+| **Relationship Outcome** | Interaksi memberi kesempatan bagi A untuk menyampaikan kendala yang sebelumnya tidak terlihat dari sisi saya. Tanggapan A menunjukkan bahwa versi baru dinilai lebih jelas. Saya tidak menggeneralisasikan penilaian tersebut kepada seluruh tim atau mengklaim dampak yang belum diukur. |
+
+## 8. Penggunaan AI
+
+**AI digunakan sebagai alat bantu penyusunan dan perencanaan, bukan sebagai pengganti interaksi dengan anggota tim.**
+
+### 8.1 Alat dan Peran AI
+
+AI digunakan untuk membantu menyusun struktur dokumen brief, merapikan bahasa, menyusun daftar pertanyaan untuk percakapan dengan A, dan mengorganisasikan hasil evaluasi ke dalam dokumentasi.
+
+AI juga membantu saya merumuskan hubungan antara problem, mekanisme solusi, benefit, dan value agar dapat dianalisis secara lebih terstruktur, termasuk membantu memangkas fitur yang tidak menjawab masalah.
+
+### 8.2 Penggunaan Feedback Target
+
+Percakapan dengan A menjadi evidence utama untuk menentukan bagian yang perlu diperbaiki. AI dapat membantu mengorganisasikan masukan tersebut, tetapi tidak menggantikan respons asli A atau menciptakan hasil interaksi yang tidak terjadi.
+
+Saya membedakan antara:
+
+- Hal yang benar-benar disampaikan A.
+- Analisis saya terhadap tanggapan tersebut.
+- Perubahan cara kerja yang telah dilakukan.
+- Dampak yang belum dapat dipastikan.
+
+### 8.3 Pemeriksaan Accuracy, Privacy, dan Authority
+
+- **Accuracy:** Spesifikasi asset, tenggat, dan ketentuan lomba harus sesuai dengan kesepakatan tim, bukan asumsi saya sendiri.
+- **Privacy:** Saya menggunakan inisial A dan tidak mencantumkan isi percakapan pribadi yang tidak relevan dengan pengembangan solusi.
+- **Authority:** AI tidak digunakan untuk memutuskan prioritas akhir tim atau menggantikan keputusan ketua tim.
+- **Evidence integrity:** AI tidak digunakan untuk mengarang kutipan, tanggapan A, atau hasil yang tidak terjadi.
+
+### 8.4 Apa yang Tetap Menjadi Tanggung Jawab Saya
+
+Saya tetap bertanggung jawab untuk menanyakan kendala secara langsung, memeriksa brief sebelum dikirim, menjaga privasi anggota tim, melakukan revisi berdasarkan tanggapan nyata, dan menilai batas peran saya sebagai game production.
+
+AI dapat membantu menyiapkan materi dan mengorganisasikan refleksi, tetapi tidak menggantikan percakapan langsung dan tanggung jawab saya terhadap anggota tim yang menerima brief.
+
+## 9. Feedback, Agreement, dan Tindak Lanjut
+
+### 9.1 Feedback yang Diterima
+
+Saya memperoleh dua tahap tanggapan dari A.
+
+**Tanggapan pertama**, pada 2 September 2026, menunjukkan bahwa brief yang datang per pesan dan berubah-ubah membuat prioritas pengerjaan kabur, sehingga A sempat mengerjakan asset yang belum tentu dipakai lebih dulu.
+
+**Tanggapan kedua**, setelah cara kerja brief disusun ulang, menunjukkan bahwa dokumen brief dan papan prioritas dinilai lebih jelas. A menyampaikan bahwa A tidak perlu lagi menebak asset mana yang harus selesai lebih dulu.
+
+A juga menyarankan kejelasan batas waktu perubahan brief dan cara menandai asset yang sudah selesai.
+
+### 9.2 Action yang Telah Dilakukan
+
+Tindakan yang telah dilakukan dalam proses pengembangan solusi meliputi:
+
+1. Menanyakan langsung penyebab pekerjaan yang tertunda kepada A.
+2. Menyusun ulang cara kerja brief berdasarkan penjelasan A.
+3. Memangkas fitur yang tidak menjawab masalah, seperti dashboard statistik per anggota.
+4. Mengirimkan cara kerja baru kepada A untuk ditanggapi.
+5. Menerima tanggapan kedua dan mengidentifikasi kebutuhan tambahan.
+6. Menambahkan check-in dua kali seminggu dan status review pada papan prioritas.
+
+Tindakan tersebut menunjukkan bahwa feedback digunakan sebagai dasar pengambilan keputusan dan perubahan solusi.
+
+### 9.3 Agreement dan Batas Evidence
+
+A bersedia menjelaskan kendalanya dan menanggapi cara kerja baru pada dua tahap interaksi. Hal ini menunjukkan keterlibatan A dalam proses evaluasi solusi.
+
+Namun, saya tidak menganggap tanggapan tersebut sebagai bukti bahwa seluruh tim menyetujui cara kerja ini, bahwa asset yang terbuang benar-benar berkurang, atau bahwa tenggat lomba menjadi lebih aman.
+
+Saya juga tidak mengklaim bahwa dokumen brief menyebabkan perubahan hasil proyek, karena tidak ada evidence dalam interaksi ini yang membuktikan hubungan sebab-akibat tersebut.
+
+### 9.4 Next Practice
+
+Jika mengembangkan solusi lebih lanjut, saya akan:
+
+1. Membahas cara kerja brief ini bersama ketua tim dan anggota lain, bukan hanya dengan A.
+2. Mencatat asset yang benar-benar terbuang sebelum dan sesudah cara kerja baru diterapkan.
+3. Meminta tanggapan A setelah beberapa minggu pemakaian, bukan hanya setelah versi pertama dikirim.
+4. Mencatat tanggapan anggota lain secara terpisah agar kebutuhan yang berbeda tidak tercampur.
+5. Mengevaluasi hasil berdasarkan evidence yang benar-benar diperoleh, bukan menganggap cara kerja baru berhasil hanya karena sudah disepakati.
+
+Langkah-langkah tersebut merupakan rencana tindak lanjut. Saya hanya akan mencatatnya sebagai hasil yang tercapai jika benar-benar dilakukan.
+
+## 10. Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence dan alasan |
+|---|---:|---|
+| Person & Character | 4 | Saya menanyakan kendala secara langsung alih-alih menyimpulkan sendiri, menggunakan inisial A dalam dokumentasi, dan membatasi klaim pada evidence yang tersedia. |
+| Objective & State | 4 | Saya menghubungkan problem dengan solusi dan membedakan tanggapan positif terhadap cara kerja baru dari bukti berkurangnya asset yang terbuang atau membaiknya tenggat. |
+| Repertoire, Language & AI | 4 | Saya menggunakan contoh konkret berupa dokumen brief dan papan prioritas, menyusun bahasa yang mudah dipahami, memakai AI secara terbatas, dan memangkas fitur yang tidak menjawab masalah. |
+| Response & Adaptation | 4 | Saya memperoleh penjelasan A, menyusun ulang cara kerja brief, mengirimkannya kembali, memperoleh tanggapan kedua, dan menyempurnakan berdasarkan masukan lanjutan. |
+| Agreement, Action & Relationship | 3 | Saya melakukan tindakan nyata dalam menanyakan kendala, menyusun ulang cara kerja, dan meminta tanggapan. A terlibat pada dua tahap. Namun, belum ada kesepakatan seluruh tim, bukti berkurangnya asset yang terbuang, atau dampak yang terukur. |
+| **Total** | **19/20** | **Usulan self-assessment berdasarkan evidence yang didokumentasikan.** |
+
+Skor ini merupakan penilaian diri, bukan jaminan skor dari pengajar. Penilaian akhir tetap mengikuti rubrik, kualitas evidence, dan keputusan evaluator.
+
+Saya memberikan skor lebih rendah pada Agreement, Action & Relationship karena meskipun tindakan dan keterlibatan target telah terdokumentasi, bukti mengenai kesepakatan tim dan dampak yang terukur masih terbatas.
+
+## 11. Kesimpulan
+
+Pengalaman saya sebagai programmer sekaligus game production dalam tim game development Ifest Unpad menjadi dasar bagi saya untuk mengembangkan hipotesis solusi berupa dokumen brief terpusat dan papan prioritas asset.
+
+Percakapan dengan A pada 2 September 2026 mengoreksi asumsi saya. Masalahnya bukan kurangnya update dari A, melainkan brief yang saya kirim per pesan dan berubah-ubah. Saya kemudian menyusun ulang cara kerja brief dengan satu dokumen rujukan, papan prioritas, dan aturan perubahan, sekaligus memangkas fitur yang hanya memuaskan keinginan memantau orang.
+
+Setelah cara kerja baru dikirimkan, A menilai bahwa dokumen brief dan urutan prioritas membuat pekerjaan lebih jelas. A juga memberikan saran tambahan berupa batas waktu perubahan dan penandaan asset yang sudah selesai, yang kemudian digunakan sebagai dasar penyempurnaan.
+
+Proses ini memberikan evidence spesifik bahwa saya tidak hanya merencanakan adaptasi, tetapi juga menanyakan kendala, menerapkan perubahan, dan mengevaluasi hasilnya bersama target.
+
+Meskipun demikian, saya tetap membedakan kejelasan cara kerja menurut A dari bukti bahwa asset yang terbuang berkurang atau tenggat lomba menjadi lebih aman. Dampak tersebut belum dapat disimpulkan dari evidence yang tersedia.
+
+Pembelajaran utama saya adalah bahwa problem–solution fit perlu diuji melalui respons target yang konkret. Solusi sebaiknya dikembangkan berdasarkan kebutuhan yang disampaikan target, diperbaiki secara bertahap, dan dievaluasi tanpa melebih-lebihkan hasil.
+
+::: {.assessor-only}
+
+### Assessment Dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+
+:::

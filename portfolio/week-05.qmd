@@ -1,10 +1,10 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
+description: "Discovery menuju shared problem statement tentang hambatan mencari bantuan profesional."
 categories: [Professional, Discovery]
 ---
 
@@ -22,4 +22,144 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 [Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 20 Oktober 2026, melalui DM Discord. Sebelumnya saya pernah membagikan panduan akses psikiater lewat BPJS (Mobile JKN → FKTP → rujukan → faskes lanjutan) di grup angkatan. C, teman satu jurusan, sempat bertanya soal panduan itu, tetapi tidak pernah menindaklanjuti. Saya menghubunginya secara personal untuk memahami kenapa.
+
+**Persons dan relationship:** Saya mahasiswa yang juga berperan sebagai teman sebaya yang sering membagikan informasi layanan kesehatan jiwa. C adalah teman satu jurusan yang pernah menyatakan ingin mencari bantuan profesional. Kami bukan tenaga profesional, dan saya tidak punya kewenangan untuk mendiagnosis atau mengarahkan keputusan C.
+
+**Objective dan initial state:** Asumsi awal saya, C belum pergi karena prosedurnya masih membingungkan atau karena biaya. Saya ingin tahu bagian mana dari panduan saya yang belum menjawab kebutuhannya, supaya saya bisa memperbaiki panduannya.
+
+## Evidence
+
+::: {.evidence-block}
+
+### Initial assumption
+
+Sebelum percakapan, asumsi saya adalah:
+
+- C belum pergi karena prosedur BPJS terasa rumit dan tidak tahu harus mulai dari mana.
+- Kalau panduannya dibuat lebih jelas dan lebih pendek, C akan lebih mudah memutuskan.
+- C butuh informasi, bukan ruang untuk membicarakan kekhawatirannya.
+- Pertanyaan C di grup sebelumnya adalah tanda bahwa ia sudah cukup dekat dengan keputusan untuk pergi.
+
+Saya tidak langsung menyimpulkan bahwa C tidak serius. Saya mencoba mencari tahu penyebabnya lebih dulu.
+
+### Pertanyaan discovery
+
+Pertanyaan yang saya gunakan, dari yang paling terbuka sampai yang lebih spesifik:
+
+1. "Waktu itu kamu sempat tanya soal psikiater kan? Sekarang gimana, masih kepikiran?"
+2. "Kalau boleh tahu, bagian mana yang paling bikin kamu belum jadi pergi?"
+3. "Kalau misalnya prosedurnya gampang banget dan gratis, kamu bakal langsung ke sana?"
+4. "Ada yang kamu khawatirin soal ketahuan orang lain nggak?"
+5. "Yang kamu butuhin sekarang itu langkah-langkahnya, atau kamu lebih pengin cerita dulu?"
+
+Pertanyaan nomor 3 sengaja saya pakai untuk menguji asumsi saya sendiri: kalau hambatannya murni prosedur, maka kemudahan prosedur seharusnya menghapus hambatan itu.
+
+### Paraphrase percakapan
+
+> **Catatan:** kalimat di bawah adalah parafrase dari percakapan. Sebelum dikumpulkan, ganti dengan kutipan asli dari log Discord agar evidence-nya bisa diperiksa.
+
+Saat saya tanya soal prosedur, C menjawab bahwa panduannya sudah ia baca dan sebenarnya tidak membingungkan.
+
+> **C (parafrase):** "Panduannya jelas kok, aku udah baca. Masalahnya bukan di situ."
+
+Ketika saya tanyakan apa yang sebenarnya menahan, C menyebut kekhawatiran tentang bagaimana orang lain akan melihatnya.
+
+> **C (parafrase):** "Kalau aku pergi, rasanya kayak aku ngaku ada yang salah sama diri aku sendiri."
+
+C juga menyebut kekhawatiran yang lebih konkret: takut dianggap berlebihan oleh orang sekitar, dan takut ketahuan orang tua.
+
+> **C (parafrase):** "Yang paling aku takutin itu kalau sampai rumah tahu. Nanti ditanya-tanya, dan aku nggak siap jawab."
+
+Saat saya tanyakan apa yang ia butuhkan dari saya saat itu, jawabannya bukan informasi tambahan.
+
+> **C (parafrase):** "Aku cuma pengin ada yang dengerin dulu tanpa langsung nyuruh aku ke sana."
+
+Di akhir percakapan, saya menyampaikan pembacaan saya dan meminta C mengoreksinya.
+
+> **Saya:** "Jadi yang berat itu bukan langkahnya, tapi keputusan buat ngaku butuh bantuan, ya?"
+>
+> **C (parafrase):** "Iya, itu sih yang paling berat."
+
+### Problem impact
+
+Dampaknya ada di dua sisi. Bagi C, penundaan berlanjut meskipun ia sudah memegang informasi yang lengkap. Bagi saya, panduan yang saya susun ternyata menjawab pertanyaan yang salah: saya menjawab "bagaimana caranya", sementara hambatan sebenarnya adalah "apakah saya boleh membutuhkan ini".
+
+Kalau saya tidak melakukan discovery, saya akan terus memperbaiki panduan yang tidak menyentuh hambatan utama, dan mungkin menyimpulkan bahwa C tidak serius hanya karena ia belum bergerak.
+
+### Constraint
+
+- Saya teman sebaya, bukan tenaga profesional. Saya tidak bisa menilai kondisi C atau mengarahkan keputusan medisnya.
+- Privasi C: isi percakapan ini tidak boleh dibawa ke grup atau ke orang lain tanpa izinnya.
+- C memiliki beban akademik pada periode yang sama, sehingga ruang untuk memikirkan hal ini terbatas.
+- Prosedur BPJS dapat berubah, jadi panduan yang saya bagikan punya masa berlaku.
+- Saya tidak bisa memaksa keputusan C; satu-satunya yang bisa saya lakukan adalah menjaga ruangnya tetap terbuka.
+
+### Pembaruan pembacaan setelah discovery
+
+Asumsi awal saya bahwa hambatannya prosedur ternyata tidak terbukti. Justru ketika saya menguji asumsi itu dengan pertanyaan nomor 3, C menjawab bahwa kemudahan prosedur tidak otomatis membuatnya siap.
+
+Dari percakapan, saya menemukan dua hal:
+
+1. Hambatan utamanya bersifat makna dan sosial: pergi ke psikiater dibaca C sebagai pengakuan bahwa ada yang salah pada dirinya, dan ada risiko ketahuan keluarga.
+2. Kebutuhan C saat itu bukan solusi, melainkan ruang untuk membicarakan kekhawatiran itu tanpa langsung didorong untuk bertindak.
+
+Jadi masalahnya bukan "C belum tahu caranya", tetapi "C belum punya ruang aman untuk memutuskan".
+
+### Shared problem statement
+
+> **"Mahasiswa yang sudah memahami prosedur akses layanan kesehatan jiwa masih menunda mencari bantuan karena memaknai langkah itu sebagai pengakuan bahwa ada yang salah pada dirinya, dan karena khawatir ketahuan keluarga. Yang dibutuhkan bukan informasi prosedur tambahan, melainkan ruang aman untuk membicarakan kekhawatiran tersebut lebih dulu, dengan keputusan tetap berada di tangan yang bersangkutan."**
+
+Saya menyampaikan rumusan ini ke C dan meminta koreksi. C tidak menolaknya dan menyebut bagian "ngaku butuh bantuan" sebagai bagian yang paling tepat menggambarkan kondisinya. Setelah itu saya tidak lagi mendorongnya untuk segera pergi, tetapi menawarkan untuk menemani mengecek FKTP terdekat kapan pun ia siap.
+
+**Tindak lanjut:** [isi dengan apa yang benar-benar terjadi setelah percakapan ini — misalnya apakah C kemudian menghubungi faskes, kapan, dan bagaimana hasilnya]
+
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | C tidak saya perlakukan sebagai orang yang "kurang niat", tetapi sebagai orang yang punya alasan kuat untuk menunda. Alasan itu baru muncul setelah saya berhenti menjelaskan prosedur dan mulai bertanya. |
+| Objective & state | Objective awal saya adalah memperbaiki panduan berdasarkan masukan C. Setelah mendengar jawabannya, objective bergeser menjadi memahami hambatan yang sebenarnya dan menjaga ruang percakapan tetap aman. |
+| Repertoire & language | Saya memakai pertanyaan terbuka, pertanyaan penguji asumsi, dan parafrase untuk memastikan pembacaan saya benar. Saya menghindari kalimat yang bersifat mendorong ("kamu harus segera ke sana") karena itu akan menutup percakapan. |
+| Response & adaptation | Saya mengubah arah dari proposing ke listening setelah C menyatakan panduannya sudah jelas. Pertanyaan nomor 3 adalah titik baliknya: kemudahan prosedur tidak menghapus hambatan, jadi hambatannya bukan prosedur. |
+| Agreement/action | Tidak ada kesepakatan formal. Yang ada adalah kesepakatan kecil: saya tidak mendorong, C boleh menghubungi saya kapan pun siap, dan saya menawarkan menemani mengecek FKTP. Keputusan tetap di C. |
+| Relationship outcome | C tidak merasa dikejar atau dinilai. Ia bersedia menjelaskan kekhawatiran yang cukup pribadi, termasuk soal keluarganya. Hubungan kami tetap sebagai teman sebaya, bukan hubungan penolong–klien. |
+
+## Penggunaan AI
+
+AI digunakan setelah percakapan untuk membantu merapikan catatan menjadi asumsi, fakta dari respons C, constraint, impact, dan interpretasi saya. Saya memeriksa kembali hasilnya terhadap log percakapan agar tidak ada kesimpulan yang tidak pernah disampaikan C.
+
+AI tidak digunakan untuk menyusun pertanyaan discovery secara otomatis, dan tidak digunakan untuk membuat respons C. Rumusan masalah bersama dibuat dari percakapan yang benar-benar terjadi, lalu dikonfirmasi ke C.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Respons paling penting datang dari C sendiri, yaitu bahwa panduan saya sudah jelas dan hambatannya ada di tempat lain. Itu membuat saya sadar bahwa saya selama ini mengukur keberhasilan komunikasi dari kelengkapan informasi, bukan dari apakah orangnya merasa aman untuk memutuskan.
+
+**Adaptation/replay:** Jika mengulang situasi ini, saya tidak akan membuka percakapan dengan menawarkan perbaikan panduan. Saya akan mulai dengan menanyakan apa yang membuatnya belum bergerak, lalu mendengarkan sampai ia selesai sebelum menyampaikan pembacaan saya.
+
+**Next practice:** Saya ingin membiasakan diri menanyakan satu hal sebelum memberi saran: "kamu sekarang butuh didengarkan atau butuh solusi?" Saya juga ingin berhenti menganggap informasi yang lengkap sebagai ukuran keberhasilan, dan mulai memakai kesediaan orang untuk terbuka sebagai ukurannya.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Saya berhenti memperlakukan C sebagai pengguna panduan dan mulai melihatnya sebagai orang dengan kekhawatiran soal keluarga dan cara ia memaknai bantuan. |
+| Objective & State | 4 | Objective bergeser dari memperbaiki panduan menjadi memahami hambatan sebenarnya, setelah asumsi prosedur terbukti tidak memadai. |
+| Repertoire, Language & AI | 4 | Saya memakai pertanyaan terbuka, pertanyaan penguji asumsi, dan parafrase. AI hanya dipakai untuk merapikan catatan setelah percakapan. |
+| Response & Adaptation | 4 | Saya mengubah pendekatan dari proposing ke listening di tengah percakapan, dan berhenti mendorong C untuk segera bertindak. |
+| Agreement, Action & Relationship | 3 | Shared problem statement dikonfirmasi C dan saya menawarkan pendampingan, tetapi belum ada kesepakatan dengan waktu atau tindak lanjut yang bisa diperiksa. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

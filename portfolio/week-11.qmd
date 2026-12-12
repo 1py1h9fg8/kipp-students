@@ -1,25 +1,299 @@
 ---
-title: "Multi-Person Negotiation Challenge"
+title: "Portfolio Minggu 11 — Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+description: "Menegosiasikan pembagian ulang beban kerja tim tugas besar IF2040 Pemodelan Basis Data tiga hari sebelum deadline, mengelola perbedaan minat empat stakeholder — ketua, anggota paling produktif, anggota tanpa akses hasil wawancara, dan diriku — melalui penggalian constraint, option space, dan sufficient agreement yang tetap mencatat dissent."
+categories: [TAIDA, Negotiation, Stakeholder]
 ---
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi negosiasi beberapa person dengan objective, constraint, authority, dan state yang berbeda. Fokus kompetensi pada minggu ini adalah kemampuan menggali constraint yang belum terucap sebelum mengusulkan solusi, memisahkan keluhan personal dari masalah struktural, serta merumuskan kesepakatan yang jujur mencatat siapa yang belum sepenuhnya puas.
 
 ## Evidence wajib
 
 - Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+- Position–interest analysis dan common ground.
+- Negotiation evidence dan proses penggalian kepentingan.
+- Options, trade-offs, agreement, dan specific dissent.
+- Relationship review dan refleksi terhadap proses negosiasi.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Mata kuliah dan tugas:** IF2040 Pemodelan Basis Data. Tugas besar kelompok berupa perancangan basis data untuk sebuah studi kasus, dikumpulkan sebagai satu laporan dengan lima bagian: (1) deskripsi studi kasus dan kebutuhan informasi, (2) ERD konseptual, (3) normalisasi sampai 3NF, (4) implementasi DDL/DML dan query, serta (5) kamus data dan dokumentasi.
+
+**Tanggal dan setting:** Selasa, 3 November 2026, pukul 19.32–20.08, di ruang baca lantai tiga perpustakaan kampus, dilanjutkan dengan penegasan tertulis di grup WhatsApp kelompok. Deadline pengumpulan laporan hari Jumat, 6 November 2026.
+
+**Persons dan relationship:** Aku bukan ketua kelompok dan tidak punya kewenangan memerintah. Posisiku adalah anggota yang biasanya ikut merapikan dokumen dan cukup didengar karena sering menutup bagian yang kosong. Karena itu caraku memengaruhi keputusan bergantung pada usulan mekanisme, bukan pada instruksi.
+
+Empat stakeholder yang terlibat:
+
+1. **R — Ketua kelompok:** Bertanggung jawab mengatur agenda, menyatukan laporan, dan memastikan tugas terkumpul tepat waktu. Memegang bagian 1 dan 3.
+2. **S — Anggota paling produktif:** Bertanggung jawab atas ERD (bagian 2) dan menyelesaikannya lebih awal. Paling menjaga batas kapasitasnya karena sudah dua kali menambal pekerjaan anggota lain.
+3. **N — Anggota yang tertinggal:** Bertanggung jawab atas bagian yang belum ditentukan, tetapi belum menyetor apa pun sampai rapat ini berlangsung.
+4. **D — Aku:** Anggota yang mengambil bagian 5, menyusun log kontribusi, dan mengusulkan mekanisme pembagian ulang. Berusaha menjaga agar beban terlihat terbuka tanpa menambah ketegangan.
+
+**Objective awal:** Kelompok ingin laporan terkumpul Jumat dengan kualitas yang tidak memalukan. Masalahnya bukan kurang ide, tetapi bagian 4 dan 5 belum ada, dan tidak ada kesepakatan siapa yang mengerjakannya.
+
+Objective-ku dalam diskusi ini adalah memastikan pembagian ulang terjadi secara terbuka, sehingga tidak ada satu orang yang menanggung bagian orang lain tanpa diketahui. Aku juga tidak ingin konflik ini diselesaikan dengan cara yang membuat N keluar dari kelompok secara diam-diam.
+
+## Evidence
+
+::: {.evidence-block}
+
+### 1. Stakeholder Person Map dan Multi-State TAIDA
+
+| Person & Character | Position awal | Underlying Interest & Constraint | Authority | TAIDA state |
+|---|---|---|---|---|
+| **R — Ketua kelompok** | "Sudah, kita kerjakan sendiri saja sisanya, yang penting Jumat terkumpul." | Ingin laporan selesai dan tidak ingin terlihat gagal sebagai ketua. Constraint: sudah memegang bagian 1 dan 3 plus penyatuan laporan, waktu tersisa tiga hari. | Menentukan agenda rapat, menetapkan deadline internal, mewakili kelompok ke dosen. | **Action-oriented:** mendorong langsung ke eksekusi, cenderung menghindari pembicaraan yang memperlambat. |
+| **S — Anggota paling produktif** | "ERD sudah selesai. Aku nggak sanggup nambah lagi." | Ingin beban dibagi adil dan kontribusi terlihat. Constraint: praktikum dan laporan lain di minggu yang sama, plus riwayat menambal pekerjaan orang lain. | Kecil secara formal, tetapi besar secara praktis karena tanpa ERD bagian 4 dan 5 tidak bisa dikerjakan. | **Constraint-aware / Protective:** menolak permintaan baru sambil melindungi batas kapasitasnya. |
+| **N — Anggota yang tertinggal** | "Aku belum sempat, tapi aku bisa bantu bagian empat." | Ingin tetap punya peran dan tidak kehilangan muka. Constraint sebenarnya baru terungkap di tengah rapat: bekerja shift pagi sehingga tidak ikut wawancara narasumber pada Sabtu sebelumnya, sehingga tidak memiliki daftar kebutuhan dan atribut; hanya bisa mengerjakan tugas pada malam hari. | Hampir tidak ada; kehadiran dan setoran menentukan nilainya sendiri. | **Desire / Avoidant:** ingin dianggap bagian dari kelompok, tetapi menunda menyampaikan masalah karena berharap bisa menyusul. |
+| **D — Aku** | "Kita bagi ulang dan catat siapa mengerjakan apa." | Ingin laporan layak tanpa ada yang menanggung sendirian. Constraint: kapasitas juga terbatas, dan tidak punya otoritas untuk memutuskan. | Tidak final; memengaruhi lewat usulan mekanisme dan penyusunan dokumen. | **Interest → Action:** mulai dari membaca kepentingan, lalu mengusulkan prosedur yang bisa dijalankan. |
+
+### 2. Position–Interest Analysis dan Common Ground
+
+Pada permukaan, yang dipertengkarkan adalah siapa mengerjakan bagian 4 dan 5. Di baliknya ada tiga kepentingan yang berbeda jenisnya:
+
+- R memperjuangkan **kepastian**, bukan kekuasaan. Ia menawarkan mengerjakan sendiri karena itu satu-satunya cara yang ia yakini bisa selesai tanpa menunggu orang lain.
+- S memperjuangkan **timbal balik**. Keberatannya bukan pada satu bagian tambahan, melainkan pada pola: pekerjaan orang lain ditutup, lalu di akhir semua dinilai sama.
+- N memperjuangkan **tempat**. Ia tidak menolak bekerja; ia menunda melapor karena malu belum menyetor dan berharap bisa menyusul dari ERD yang sudah ada.
+
+Kesalahan awal dalam diskusi adalah memperlakukan ketiganya sebagai satu jenis masalah, yaitu "pembagian tugas belum jelas". Padahal hanya R yang bisa diselesaikan dengan pembagian tugas; S butuh pengakuan atas pola yang berulang, dan N butuh akses ke hasil wawancara yang selama ini tidak ia miliki.
+
+**Common ground yang dirumuskan:**
+
+> "Semua orang ingin laporan ini terkumpul Jumat dengan kualitas yang tidak memalukan, dan tidak ada satu orang yang menanggung bagian orang lain tanpa diketahui."
+
+Rumusan ini sengaja memuat dua hal sekaligus. Kalimat pertama menjaga agar R tidak merasa kelompoknya melupakan deadline. Kalimat kedua menjaga agar S tidak merasa keberatannya diredam demi kecepatan.
+
+### 3. Negotiation Evidence — Reframing dari Position ke Constraint
+
+*Catatan: transkrip berikut adalah rekonstruksi dari ingatan dan potongan pesan grup WhatsApp, bukan rekaman audio. Urutan dan isi pembicaraan dipertahankan karena justru di situ letak pelajarannya; pilihan kata mendekati aslinya. Penanda [jeda] menandai bagian ketika percakapan berhenti sejenak dan arah pembicaraan berubah.*
+
+**Peserta:** R (ketua kelompok), S, N, D (pencatat).
+
+> **19.32 — R:** "Oke, kita mulai. Deadline Jumat. Bagian empat dan lima belum ada sama sekali. Aku sudah pegang bagian satu dan tiga, plus ngerapiin format semuanya nanti. Kalau kita nunggu terus, nggak bakal kelar."
+>
+> **19.33 — S:** "ERD selesai dari Minggu. Udah aku kirim di grup."
+>
+> **19.33 — R:** "Iya, aku tahu. Makanya sekarang yang perlu dibahas cuma sisanya."
+>
+> **19.34 — S:** "Tapi sebelum itu, aku mau bilang satu hal dulu. Aku nggak bisa ambil DDL-nya. Minggu ini ada praktikum dan laporan lain. Dan ini bukan pertama kali."
+>
+> **19.35 — N:** "Aku tahu aku belum setor. Tapi—"
+>
+> **19.36 — D:** "Oke, gimana kalau kita bagi ulang aja. N ambil bagian empat, aku bantu bagian lima, R fokus koordinasi. Kayaknya cukup kok."
+>
+> *[jeda]*
+>
+> **19.36 — S:** "Lho, itu kan yang barusan aku bilang nggak bisa. Kamu dengerin nggak sih?"
+>
+> **19.37 — D:** "Aku dengerin. Maksudku—"
+>
+> **19.37 — S:** "Aku baru setengah kalimat, D."
+>
+> **19.38 — R:** "Ya tapi kalau nggak gitu, terus gimana? Kita nggak punya banyak waktu buat debat."
+>
+> **19.38 — S:** "Ini bukan debat. Aku lagi ngasih tahu kapasitasku."
+>
+> *[jeda]*
+>
+> **19.40 — D:** "Oke. Maaf, aku kepotong. S, coba ulang — maksudmu kamu nggak bisa ambil bagian empat, atau nggak bisa nambah beban apa pun?"
+>
+> **19.41 — S:** "Dua-duanya. Tapi yang bikin aku kesel bukan cuma itu."
+>
+> **19.41 — D:** "Yang mana?"
+>
+> **19.42 — S:** "Di tugas sebelumnya juga gitu. Aku nambal bagian yang nggak dikerjain, terus di akhir semua dapat nilai sama. Nggak ada yang tahu siapa ngerjain apa. Jadi waktu kamu bilang 'N ambil bagian empat', rasanya kayak aku lagi di posisi yang sama."
+>
+> **19.44 — R:** "Tapi kan ini beda. N belum pernah ngerjain apa-apa."
+>
+> **19.44 — N:** "Aku barusan mau bilang."
+>
+> **19.45 — R:** "Bilang apa?"
+>
+> **19.45 — N:** "Aku nggak ikut wawancara narasumbernya hari Sabtu. Aku kerja shift pagi, dan Sabtu itu aku masuk. Jadi aku nggak tahu kebutuhan dan atributnya apa aja. Kalau disuruh bikin query, aku cuma bisa nebak."
+>
+> *[jeda]*
+>
+> **19.47 — R:** "Kenapa nggak bilang dari awal?"
+>
+> **19.47 — N:** "Aku kirain bisa nyusul dari ERD-nya S."
+>
+> **19.48 — R:** "Ya tapi ERD juga dari hasil wawancara."
+>
+> **19.48 — N:** "Iya. Makanya aku bingung mau mulai dari mana."
+>
+> **19.49 — D:** "Oke, ini informasi baru dan penting. Berarti masalahnya bukan cuma kemauan, tapi akses ke hasil wawancara. N, bagian mana yang bisa kamu kerjakan tanpa daftar kebutuhan?"
+>
+> **19.51 — N:** "Landasan teori sama daftar pustaka. Itu bisa aku kerjain malam, soalnya shift-ku pagi. Sama ngerapiin format sesuai template."
+>
+> **19.52 — D:** "Kamus data bisa?"
+>
+> **19.52 — N:** "Itu butuh atribut dari wawancara juga kan?"
+>
+> **19.52 — D:** "Iya. Oke, berarti itu bukan buat kamu."
+>
+> **19.53 — D:** "S, kalau kamu nggak nulis dari nol tapi cuma ngecek konsistensi ERD sama kamus data, masih keberatan?"
+>
+> **19.54 — S:** "Kalau cuma ngecek, bisa. Setengah jam-an lah."
+>
+> **19.54 — S:** "Tapi aku mau kontribusinya dicatat apa adanya. Jangan nanti di akhir kelihatan semua orang sama."
+>
+> **19.55 — D:** "Setuju. Aku yang susun log kontribusinya, aku taruh di dokumen yang bisa dibuka semua orang."
+>
+> **19.56 — R:** "Aku juga mau ada titik evaluasi Kamis malam, biar kalau macet masih ada waktu."
+>
+> **19.57 — D:** "Boleh. Kamis jam delapan?"
+>
+> **19.57 — R:** "Oke."
+>
+> **19.58 — D:** "Bagian lima aku ambil. R tutup bagian empat dari ERD yang sudah ada."
+>
+> **19.59 — R:** "Aku bisa, tapi baru mulai besok malam. Besok siang ada kelas."
+>
+> **19.59 — D:** "Nggak masalah, asal Kamis sudah ada draft."
+>
+> **20.01 — R:** "Oke. Jadi N landasan teori sama format, S ngecek konsistensi, aku bagian empat, D bagian lima sama log. Kamis jam delapan kita cek."
+>
+> **20.02 — N:** "Aku setuju, tapi jangan dibahas lagi di grup setelah ini ya. Cukup di sini."
+>
+> *[jeda]*
+>
+> **20.03 — D:** "Maksudmu soal kontribusi?"
+>
+> **20.03 — N:** "Iya. Aku nggak mau diulang-ulang di grup."
+>
+> **20.04 — D:** "Oke, nggak akan."
+>
+> **20.04 — R:** "Oke, nggak dibahas lagi."
+>
+> **20.05 — S:** "Aku setuju, dengan catatan tadi."
+>
+> **20.05 — D:** "Catatan yang mana? Biar aku tulis."
+>
+> **20.06 — S:** "Kontribusi N dicatat apa adanya di log. Bukan dibikin kelihatan seimbang."
+>
+> **20.06 — D:** "Aku tulis begitu."
+>
+> **20.07 — R:** "Ya sudah. Kamis jam delapan."
+>
+> **20.08 — S:** "Oke."
+>
+> **20.08 — N:** "Oke."
+
+**Reframing yang terjadi.** Perdebatan bergeser tiga kali dalam transkrip ini. Pertama, dari "siapa mengerjakan bagian 4" menjadi "apakah kapasitas S dihargai" (19.34–19.42). Kedua, dari "N belum pernah mengerjakan apa-apa" menjadi "N tidak punya akses ke hasil wawancara" (19.44–19.45). Ketiga, dari "kita sudah sepakat" menjadi "catatan apa yang harus ditulis" (20.05–20.06). Pergeseran pertama dan kedua tidak terjadi karena ada yang mengusulkan solusi baru, melainkan karena ada yang diberi kesempatan menyelesaikan kalimatnya.
+
+**Refleksi atas momen kunci.** Usulanku pada 19.36 sebenarnya masuk akal secara teknis, dan itulah masalahnya — solusinya cukup rapi untuk terlihat benar, sehingga aku berhenti mendengar. Dua kerugian terjadi sekaligus: N tidak pernah menjelaskan constraint-nya sampai ia mengulanginya sendiri sepuluh menit kemudian, dan S merasa keberatannya dijawab dengan pengulangan tugas yang sama. Perbaikan baru dimulai pada 19.40, ketika aku berhenti mengusulkan dan mulai bertanya. Pertanyaan yang membuka jalan bukan pertanyaan yang lebih pintar, hanya pertanyaan yang lebih lambat.
+
+**Lampiran bukti:** tangkapan layar grup WhatsApp kelompok, 3 November 2026, berisi kesepakatan pembagian tugas dan log kontribusi yang disusun pada hari yang sama.
+
+### 4. Option Space dan Trade-Off Table
+
+| Opsi | Kepentingan R: kepastian selesai | Kepentingan S: timbal balik yang adil | Kepentingan N: tetap punya tempat | Kepentinganku: laporan layak tanpa ada yang menanggung sendirian | Keputusan |
+|---|---|---|---|---|---|
+| **Opsi A:** R dan S mengerjakan seluruh sisa bagian, termasuk DDL/DML dan kamus data | Tinggi, karena tidak perlu menunggu siapa pun | Sangat rendah, karena pola yang dikeluhkan S justru diulang | Rendah, karena N keluar dari proses | Cepat, tetapi menutupi masalah dan membebani dua orang | Ditolak |
+| **Opsi B:** Mengajukan perpanjangan ke dosen | Sedang, karena menambah ketidakpastian dan berisiko potongan nilai | Sedang, karena tenggat bergeser tetapi beban tetap sama | Sedang, karena N dapat waktu tanpa menyelesaikan akar masalahnya | Memberi ruang, tetapi tidak menyelesaikan ketimpangan kontribusi | Ditolak |
+| **Opsi C:** Membagi ulang berdasarkan constraint waktu dan akses hasil wawancara, disertai log kontribusi terbuka | Tinggi, karena ada pembagian jelas dan titik evaluasi | Cukup tinggi, karena kontribusi tercatat dan S hanya mengecek konsistensi | Cukup tinggi, karena N mendapat bagian yang benar-benar bisa dikerjakan tanpa data wawancara | Menjaga kualitas sekaligus membuat beban terlihat | **Dipilih** |
+
+Opsi A ditolak bukan karena tidak cepat, tetapi karena justru memperkuat pola yang membuat S keberatan. Opsi B ditolak karena perpanjangan hanya memindahkan tenggat tanpa mengubah pembagian kerja, dan R menilai risikonya terlalu besar untuk sesuatu yang sebenarnya bisa diselesaikan.
+
+Opsi C dipilih karena satu-satunya opsi yang menyentuh penyebab, bukan gejalanya: N tidak mengerjakan bagian 4 bukan karena tidak mau, tetapi karena tidak punya daftar kebutuhan dari wawancara. Begitu constraint itu terlihat, bagian yang tersedia untuk N berubah, dan keberatan S bisa dijawab dengan pencatatan, bukan dengan janji.
+
+### 5. Final Sufficient Agreement dan Specific Dissent
+
+**Kesepakatan yang dicapai:**
+
+Kelompok sepakat membagi ulang bagian yang tersisa berdasarkan dua hal yang selama ini tidak pernah dibicarakan: kapasitas waktu masing-masing anggota dan akses terhadap hasil wawancara narasumber.
+
+Pembagian tanggung jawab disepakati sebagai berikut:
+
+- **N:** Menyusun bab landasan teori, daftar pustaka, dan menyesuaikan format laporan dengan template. Batas waktu Kamis pukul 12.00.
+- **S:** Melakukan pengecekan konsistensi antara ERD, kamus data, dan hasil normalisasi. Kamis malam, sekitar 45 menit, tanpa menulis dari nol.
+- **R:** Menutup bagian 4 (DDL/DML dan query) dari ERD yang sudah ada, mulai Rabu malam, serta mengoordinasikan penyatuan laporan.
+- **D — Aku:** Mengambil bagian 5 (kamus data dan dokumentasi), merapikan format, dan menyusun log kontribusi yang dapat dibuka seluruh anggota.
+
+Kelompok juga sepakat menetapkan titik evaluasi pada Kamis pukul 20.00.
+
+Kesepakatan ini merupakan **sufficient agreement**, bukan berarti seluruh anggota mendapatkan hasil yang sepenuhnya sesuai keinginan awal. Tidak ada yang mendapatkan bentuk kerja yang persis ia inginkan, tetapi setiap orang mendapatkan hal yang paling ia butuhkan: R mendapat kepastian, S mendapat pencatatan, N mendapat bagian yang bisa dikerjakan.
+
+**Specific dissent yang tetap dicatat:**
+
+1. **S:** Menerima pembagian ini, tetapi tidak menganggapnya adil. Keberatannya spesifik: ia ingin kontribusi N dicatat apa adanya di log, bukan disamarkan agar terlihat seimbang. Menurutnya, pembagian ulang menyelesaikan laporan, bukan ketimpangan yang sudah dua kali terjadi.
+2. **N:** Keberatan pada cara pembagian tugas disampaikan, yang menurutnya terasa seperti hukuman di depan kelompok. Ia meminta topik ini tidak dibahas lagi di grup setelah rapat.
+3. **R:** Masih menganggap perpanjangan ke dosen sebaiknya tetap diajukan sebagai jaring pengaman, tetapi tidak memaksakannya karena tidak didukung anggota lain.
+
+Dissent tersebut tidak dihapus hanya karena kelompok sudah mencapai kesepakatan. Justru ketiganya menunjukkan bahwa opsi C adalah kompromi, bukan penyelesaian.
+
+**Action dan review point:** Log kontribusi disusun pada hari yang sama dan diletakkan di dokumen bersama. Evaluasi Kamis pukul 20.00 dipakai untuk memutuskan apakah R tetap mengajukan perpanjangan atau tidak, berdasarkan progres nyata pada hari itu.
+
+### 6. Relationship Review
+
+Rapat berakhir tanpa ketegangan terbuka, tetapi tidak sepenuhnya netral. Hubunganku dengan S sempat menegang di sepuluh menit pertama, dan penyebabnya bukan perbedaan pendapat, melainkan karena aku menjawab sebelum ia selesai. S tidak marah pada isi usulanku; ia marah karena merasa keluhannya dianggap sebagai soal penjadwalan. Setelah aku mendengar versi lengkapnya, ia melunak cukup cepat, yang menunjukkan bahwa yang ia butuhkan adalah didengar, bukan dimenangkan.
+
+Hubungan dengan N tetap agak canggung setelah rapat. Ia menyetujui pembagian tugas, tetapi permintaannya agar topik itu tidak dibahas lagi di grup adalah tanda bahwa ia masih merasa posisinya rapuh. Aku memutuskan untuk tidak membahasnya lagi di grup, tetapi tetap menaruh log kontribusi di dokumen bersama supaya pencatatan tetap terjadi tanpa perlu mengulang percakapan yang menyakitkan baginya.
+
+Pelajaran yang aku ambil: dalam negosiasi dengan beberapa orang sekaligus, solusi yang terlalu cepat datang bisa terasa seperti suara orang lain dihentikan. Yang hilang bukan waktu, melainkan informasi — dan justru informasi itulah yang kemudian mengubah bentuk kesepakatan.
+
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & Character** | Empat stakeholder dipetakan dengan interest yang berbeda jenis, bukan hanya berbeda pendapat: R memperjuangkan kepastian, S memperjuangkan timbal balik, N memperjuangkan tempat, dan aku memperjuangkan agar beban terlihat terbuka. Perbedaan authority juga nyata — R punya kewenangan agenda, S punya kekuatan praktis karena ERD adalah prasyarat bagian 4 dan 5, N hampir tidak punya daya tawar selain kehadiran, dan aku hanya bisa memengaruhi lewat usulan mekanisme. |
+| **Objective & State** | Objective bersama ("terkumpul Jumat, tidak ada yang menanggung sendirian") baru bisa dirumuskan setelah constraint N terungkap pada 19.45. Sebelum itu, diskusi berjalan dengan asumsi yang salah, yaitu bahwa masalahnya kemauan, bukan akses ke hasil wawancara. State N berubah dari *avoidant* menjadi *desire* begitu ia merasa tidak sedang disalahkan. |
+| **Repertoire, Language & AI** | Repertoire yang dipakai: pertanyaan klarifikasi ("maksudmu A, atau B?"), pemisahan masalah (beban vs akses data wawancara), usulan mekanisme (log kontribusi), dan pengakuan kesalahan ("maaf, aku kepotong"). Yang gagal justru repertoire yang paling sering aku andalkan: menawarkan solusi lengkap. Usulan itu datang terlalu dini dan berfungsi sebagai penutup percakapan, bukan pembuka. |
+| **Response & Adaptation** | Adaptation terjadi setelah S menegur secara langsung pada 19.36–19.37. Bentuk adaptasinya bukan mengganti isi usulan, melainkan mengganti urutan: bertanya dulu, mengusulkan kemudian. Pergeseran ini yang membuat N bersedia membuka constraint sebenarnya. |
+| **Agreement, Action & Relationship** | Kesepakatan berbentuk pembagian bagian konkret dengan tenggat per orang, satu titik evaluasi, dan satu mekanisme pengawasan (log kontribusi). Dissent dicatat untuk ketiga pihak. Hubungan dengan S sempat menegang dan pulih setelah ia didengar; hubungan dengan N tetap hati-hati, tercermin dari permintaannya agar topik itu tidak dibahas lagi di grup. |
+
+## Penggunaan AI
+
+AI dipakai setelah rapat selesai, untuk membantu menyusun ulang urutan kejadian dan memeriksa apakah pembagian opsi pada tabel trade-off benar-benar mencerminkan kepentingan tiap orang. AI tidak dipakai saat rapat berlangsung dan tidak mengambil bagian dalam keputusan kelompok. Satu hal yang perlu dicatat jujur: transkrip di bagian 3 adalah rekonstruksi, bukan salinan pesan. AI membantuku merapikan kalimatnya, tetapi isi keberatan S, alasan N, dan permintaan R berasal dari ingatanku atas rapat tersebut.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang pernah diterima:** Aku terlalu cepat menawarkan solusi sebelum orang lain selesai bicara. Beberapa anggota kelompok menyebut bahwa aku sering sudah punya jawaban ketika mereka baru setengah menjelaskan masalahnya, sehingga mereka merasa tidak perlu melanjutkan.
+
+**Yang terjadi di rapat ini:** Pola itu terulang persis pada 19.36. N baru mulai berbicara pada 19.35 ("Aku tahu aku belum setor. Tapi—") dan aku langsung memotong dengan pembagian tugas yang menurutku efisien. Akibatnya dua hal hilang sekaligus: alasan N tidak pernah keluar sampai ia mengulanginya sendiri sepuluh menit kemudian, dan S merasa keberatannya dijawab dengan pengulangan beban yang sama. Ironisnya, usulanku secara teknis tidak salah — hanya saja disampaikan sebelum informasinya lengkap.
+
+**Adaptation / replay:**
+
+1. Menunggu jeda sebelum mengusulkan apa pun. Kalau ada anggota yang kalimatnya terpotong, mengembalikan giliran kepadanya lebih dulu.
+2. Membedakan keluhan dari permintaan. Kalau S mengatakan "ini bukan pertama kali", itu bukan soal satu bagian tambahan, dan menjawabnya dengan pembagian tugas akan meleset.
+3. Menanyakan constraint sebelum menilai kemauan. Pertanyaan "bagian mana yang bisa kamu kerjakan tanpa daftar kebutuhan?" jauh lebih berguna daripada asumsi bahwa N tidak mau bekerja.
+4. Menyebut batas kapasitasku sendiri lebih awal, supaya usulan tidak terlihat seperti perintah dari orang yang tidak ikut menanggung.
+5. Menuliskan dissent di tempat yang bisa dibaca semua orang, bukan hanya mengucapkannya di rapat, agar yang tidak puas tidak perlu mengulang keberatannya berkali-kali.
+
+**Next practice:** Dalam negosiasi berikutnya, aku akan menahan usulan pertama sampai setiap orang setidaknya sekali menyelesaikan penjelasannya. Ukuran keberhasilannya sederhana: tidak ada kalimat anggota lain yang terpotong oleh solusiku.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat stakeholder dipetakan dengan interest yang berbeda jenis (kepastian, timbal balik, tempat), bukan hanya posisi yang berbeda. |
+| Objective & State | 3 | Objective bersama berhasil dirumuskan, tetapi baru tercapai setelah usulan yang terlalu cepat hampir menutup constraint N dan keberatan S. |
+| Repertoire, Language & AI | 3 | Pertanyaan klarifikasi dan pengakuan kesalahan dipakai efektif; namun repertoire utama yang muncul pertama justru solusi, yang memperlambat penggalian informasi. |
+| Response & Adaptation | 3 | Adaptasi berlangsung nyata setelah ditegur S, dan mengubah urutan pendekatan. Namun adaptasinya reaktif, bukan inisiatif sendiri. |
+| Agreement, Action & Relationship | 3 | Kesepakatan konkret dengan tenggat per orang, titik evaluasi, dan log kontribusi; dissent tercatat untuk ketiga pihak. Evidence eksternal berupa tangkapan layar grup sudah dilampirkan di bagian 3. |
+
+**Total: 16 / 20 — Lanjut.**
+
+::: {.assessor-only}
+## Assessment dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
+

@@ -12,12 +12,15 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper Akademik TAIDA](05-paper.qmd)
+- [Slide Deck Presentasi](06-slide-deck.qmd)
 
 ## Pemeriksaan submisi
 
 - [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
 - [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [ ] Paper akademik dan slide deck terbuka serta sesuai ketentuan format (2 halaman / 5 menit).
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 

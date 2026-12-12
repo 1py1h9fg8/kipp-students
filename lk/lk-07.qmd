@@ -2,22 +2,22 @@
 title: "Lembar Kerja Bab 07"
 ---
 
-# Lembar Kerja Praktis: Panduan Detoks Fitur
+**# Lembar Kerja Praktis: Panduan Detoks Fitur**
 **Materi Pendamping Kuliah 7 (Bab 7: TAIDA II – Menumbuhkan Minat)**
 
 ---
 
-## 📌 Pendahuluan: Menembus Perangkap "Pembuangan Fitur"
+**## 📌 Pendahuluan: Menembus Perangkap "Pembuangan Fitur"**
 Sebagai pencipta gagasan, pembuat program, atau pengembang teknologi, kita sangat mudah jatuh cinta pada solusi yang kita bangun. Kita berasumsi bahwa kecanggihan teknis dan panjangnya daftar fitur otomatis akan membuat orang lain tertarik. Namun, buku ajar kita mengingatkan sebuah kebenaran krusial:
 > **"Orang jarang tertarik pada kecanggihan solusi sebelum melihat hubungannya dengan persoalan yang sungguh mereka alami."** (Bab 7.1)
 
-Kesalahan komunikasi terbesar dalam tahap penumbuhan minat (*Interest*) adalah **Pembuangan Fitur (*Feature Dumping*)**—yaitu menumpuk daftar kemampuan teknis tanpa menghubungkannya dengan masalah yang telah diakui oleh sasaran komunikasi kita (Bab 7.12). 
+Kesalahan komunikasi terbesar dalam tahap penumbuhan minat (*Interest*) adalah **Pembuangan Fitur (*Feature Dumping*)**—yaitu menumpuk daftar kemampuan teknis tanpa menghubungkannya dengan masalah yang telah diakui oleh sasaran komunikasi kita (Bab 7.12).
 
-Lembar kerja ini dirancang untuk membantu Anda melakukan **Detoks Fitur** (Bab 7.14): membuang fitur-fitur yang tidak relevan, menyederhanakan bahasa komunikasi, dan menerjemahkan kemampuan teknis menjadi **Nilai Rihat** yang dapat dipahami secara instan oleh peran penerima yang berbeda.
+Lembar kerja ini dirancang untuk membantu Anda melakukan **Detoks Fitur** (Bab 7.14): membuang fitur-fitur yang tidak relevan, menyederhanakan bahasa komunikasi, dan menerjemahkan kemampuan teknis menjadi **Nilai Riil** yang dapat dipahami secara instan oleh peran penerima yang berbeda.
 
 ---
 
-## 🧠 Konsep Utama: Fitur vs. Manfaat vs. Nilai
+**## 🧠 Konsep Utama: Fitur vs. Manfaat vs. Nilai**
 Sebelum memulai detoks, Anda harus mampu membedakan tiga lapisan pesan ini secara jernih (Bab 7.7.1):
 1. **Fitur (*Feature*)**: Apa yang dimiliki, dilakukan, atau kemampuan teknis dari solusi/teknologi Anda.
 2. **Manfaat (*Benefit*)**: Perubahan atau kemudahan langsung yang dimungkinkan oleh fitur tersebut.
@@ -25,32 +25,33 @@ Sebelum memulai detoks, Anda harus mampu membedakan tiga lapisan pesan ini secar
 
 ---
 
-## 🛠️ Langkah-Langkah Melakukan Detoks Fitur
+**## 🛠️ Langkah-Langkah Melakukan Detoks Fitur**
 
-### **Fase 1: Konteks Masalah Terkonfirmasi**
+**### Fase 1: Konteks Masalah Terkonfirmasi**
 Sebelum membedah solusi, tuliskan kembali **Pernyataan Masalah Pelanggan (*Customer Problem Statement*)** yang telah Anda konfirmasikan pada Bab 5. Solusi Anda harus "menempel" secara tepat pada masalah ini (Bab 7.6).
 
-*   **Siapa perannya?** (Contoh: Ibu-ibu pengelola kantin kampus)
-*   **Masalah konkret apa yang dialami?** (Contoh: Kewalahan mencatat pesanan sekaligus menjawab pertanyaan mahasiswa tentang status makanan saat jam sibuk)
-*   **Apa dampaknya?** (Contoh: Antrean menumpuk, kasir stres, mahasiswa terlambat masuk kelas karena ketidakpastian)
-*   **Kendala nyata apa yang harus dipertimbangkan?** (Contoh: Kasir tidak paham teknologi rumit, pemilik kantin sensitif terhadap biaya tambahan)
+- **Siapa perannya?** A, visual artist dalam tim game development Ifest Unpad, dengan saya sebagai programmer sekaligus game production.
+- **Masalah konkret apa yang dialami?** Brief asset dikirim per pesan WhatsApp dan berubah-ubah, sehingga A sempat mengerjakan asset yang belum tentu dipakai lebih dulu dan progress-nya terlihat mandek dari sisi saya.
+- **Apa dampaknya?** Waktu pengerjaan A terpakai pada asset yang bukan prioritas, saya tidak tahu asset mana yang bisa langsung diimplementasikan, dan risiko tenggat lomba ikut naik.
+- **Kendala nyata apa yang harus dipertimbangkan?** Tenggat lomba, waktu anggota tim yang terbatas, dan fakta bahwa saya bukan pemegang keputusan tunggal atas prioritas. Asumsi awal saya (A kurang memberi update) terbukti keliru setelah percakapan 2 September 2026.
 
 ---
 
-### **Fase 2: Matriks Analisis Detoks Fitur**
+**### Fase 2: Matriks Analisis Detoks Fitur**
 Tuliskan semua fitur yang ada pada rancangan solusi Anda, lalu bedah menggunakan matriks di bawah ini. Jika sebuah fitur **tidak terhubung langsung** dengan masalah yang telah disepakati di atas, fitur tersebut **wajib didelegasikan ke daftar arsip (DIPANGKAS)** agar tidak membebani bahasa komunikasi Anda (Bab 7.14).
 
 | No | Fitur Teknis | Manfaat Langsung | Nilai Relasional (Bagi Peran Tertentu) | Bukti yang Diperlukan | Keputusan (Pertahankan / Pangkas) |
 |:--:|:---|:---|:---|:---|:---|
-| *Contoh* | *Estimasi waktu tunggu dinamis pada layar antrean.* | *Pengguna mengetahui kapan pesanan mereka akan selesai dimasak.* | * **Bagi Mahasiswa:** Kepastian waktu agar bisa makan tanpa terlambat masuk kuliah.<br>* **Bagi Kasir:** Mengurangi interupsi pertanyaan berulang dari antrean mahasiswa. | *Hasil uji coba pada 5 transaksi di jam sibuk.* | **PERTAHANKAN** (Sangat menempel pada masalah antrean dan interupsi kasir). |
-| *Contoh* | *Login akun menggunakan autentikasi multi-faktor media sosial.* | *Memudahkan pengguna masuk ke sistem dengan aman.* | *Tidak memberikan nilai langsung bagi kasir kantin maupun mahasiswa yang sedang terburu-buru.* | *Belum ada bukti relevansi bagi transaksi mikro kantin.* | **PANGKAS** (Beban bahasa yang tidak relevan bagi masalah utama). |
-| **1** | | | | | |
-| **2** | | | | | |
-| **3** | | | | | |
+| **1** | Satu dokumen brief terpusat berisi daftar asset, spesifikasi, dan versi terakhir | A tidak perlu lagi menebak brief mana yang berlaku; revisi tercatat di satu tempat | **Bagi A:** kepastian brief terbaru; **bagi rekan programmer:** spesifikasi final jelas sebelum asset diimplementasikan | Percakapan WhatsApp 2 September 2026 (brief datang per pesan dan berubah-ubah). Belum ada bukti dokumen terpusat mengurangi asset mandek — perlu dicoba dulu | **PERTAHANKAN** — langsung menjawab penyebab yang dikonfirmasi A |
+| **2** | Papan prioritas asset (must-have untuk build pertama vs nice-to-have) dengan status brief siap / dikerjakan / review / selesai | Tim tahu urutan pengerjaan asset; saya tahu apa yang bisa diimplementasikan lebih dulu | **Bagi A:** beban kerja jadi berurutan, tidak menumpuk; **bagi ketua tim:** risiko tenggat terlihat tanpa perlu menagih personal | Rekonstruksi pesan prioritas asset yang saya susun setelah percakapan 2 September 2026. Belum dipakai konsisten oleh tim | **PERTAHANKAN** — menempel pada masalah prioritas yang tidak jelas |
+| **3** | Aturan bahwa perubahan brief hanya lewat dokumen, bukan lewat chat pribadi | Perubahan tidak lagi tersebar di banyak pesan yang saling bertentangan | **Bagi A:** tidak ada instruksi "liar" di luar kesepakatan; **bagi saya:** tidak ada lagi brief setengah jadi yang saya kirim sendiri | Pengakuan saya sendiri bahwa brief saya berubah-ubah per pesan | **PERTAHANKAN** — ini akar masalahnya, bukan tambahan |
+| **4** | Check-in 10 menit dua kali seminggu (Selasa dan Jumat) untuk memutuskan perubahan brief | Perubahan prioritas diputuskan bersama, bukan sepihak | **Bagi A:** punya ruang menunda atau menolak tanpa terasa menolak orangnya; **bagi ketua tim:** progres terlihat rutin | Belum ada. Ini rencana, bukan hasil yang sudah terjadi | **PERTAHANKAN** — murah dan menjaga brief tetap hidup |
+| **5** | Dashboard statistik progress per anggota (jumlah asset selesai, jam kerja) | Angka progress terlihat rapi | **Bagi A:** tidak ada nilainya, justru terasa diawasi; **bagi saya:** memuaskan keinginan memantau orang | Tidak ada permintaan dari tim; tidak ada keluhan yang dijawab fitur ini | **PANGKAS** — mengawasi orang, bukan membantu pekerjaan |
+| **6** | Versioning otomatis dan integrasi pipeline asset ke repo game (penamaan file otomatis) | Menghemat beberapa menit penamaan file | **Bagi A:** kecil sekali; **bagi saya:** nyaman, tetapi bukan masalah yang dikonfirmasi | Tidak ada keluhan soal penamaan file dari siapa pun | **PANGKAS** — memuaskan ego teknis programmer, tidak menjawab masalah prioritas |
 
 ---
 
-### **Fase 3: Menyusun Pitch Masalah-Solusi 60 Detik**
+**### Fase 3: Menyusun Pitch Masalah-Solusi 60 Detik**
 Gunakan hasil detoks di atas untuk merajut **Pitch Minat** menggunakan **Komunikasi Berlapis** (Bab 7.9). Sampaikan pesan secara bertahap: mulailah dari kalimat kemungkinan yang memikat, mekanisme ringkas yang masuk akal, demonstrasi/analogi visual, lalu baru rincian teknis jika ditanyakan.
 
 Gunakan **5 Langkah Pitch Minat** berikut (Bab 7.7.2):
@@ -62,40 +63,39 @@ Gunakan **5 Langkah Pitch Minat** berikut (Bab 7.7.2):
 
 ---
 
-## 📝 Lembar Kerja Latihan Mandiri
+**## 📝 Lembar Kerja Latihan Mandiri**
 
-### **Bagian 1: Pernyataan Masalah Sasaran**
+**### Bagian 1: Pernyataan Masalah Sasaran**
 > *Tuliskan Pernyataan Masalah Pelanggan (CPS) secara presisi berdasarkan formula Bab 5:*
-> 
+>
 > **[Pribadi/Peran]** mengalami **[Keadaan yang teramati]** ketika **[Konteks]**, sehingga **[Dampak]**. Ia membutuhkan **[Hasil/Kemampuan]**, dengan mempertimbangkan **[Kendala]**.
-> 
+>
 > **Tulis jawaban Anda di sini:**
-> 
-> 
-> 
+>
+> A, visual artist dalam tim game development Ifest Unpad, mengalami ketidakpastian prioritas karena brief asset dikirim per pesan dan berubah-ubah ketika pengerjaan asset sedang berjalan, sehingga waktu pengerjaannya terpakai pada asset yang belum tentu dipakai lebih dulu dan progress-nya terlihat mandek dari sisi programmer. Ia membutuhkan satu rujukan brief yang tetap dan urutan prioritas asset yang jelas, dengan mempertimbangkan tenggat lomba, waktu anggota tim yang terbatas, dan posisi saya sebagai programmer yang juga membutuhkan asset untuk implementasi.
 
-### **Bagian 2: Matriks Detoks Fitur Anda**
+**### Bagian 2: Matriks Detoks Fitur Anda**
 > *Gunakan tabel ini untuk memotong fitur-fitur yang hanya memuaskan ego pembuat tetapi tidak melayani kebutuhan pendengar.*
 
 | Nama Fitur | Manfaat Langsung | Nilai Relasional (Sebutkan Perannya) | Bukti yang Anda Miliki/Perlukan | Keputusan Anda (Pertahankan / Pangkas) |
 |:---|:---|:---|:---|:---|
-| **Fitur A:** | | | | |
-| **Fitur B:** | | | | |
-| **Fitur C:** | | | | |
+| **Fitur A: Dokumen brief terpusat** | A tidak perlu menebak brief mana yang berlaku | **Bagi A:** kepastian brief terbaru; **bagi rekan programmer:** spesifikasi final sebelum implementasi | Percakapan 2 September 2026; efektivitasnya belum diuji | **PERTAHANKAN** — menjawab penyebab yang dikonfirmasi |
+| **Fitur B: Papan prioritas asset** | Urutan pengerjaan asset jelas bagi seluruh tim | **Bagi A:** beban kerja berurutan; **bagi ketua tim:** risiko tenggat terlihat lebih awal | Rekonstruksi pesan prioritas asset; belum dipakai konsisten | **PERTAHANKAN** — menjawab masalah prioritas |
+| **Fitur C: Perubahan brief hanya lewat dokumen** | Perubahan tidak tersebar di banyak pesan | **Bagi A:** tidak ada instruksi di luar kesepakatan; **bagi saya:** brief tidak lagi setengah jadi | Pengakuan saya sendiri bahwa brief saya berubah-ubah | **PERTAHANKAN** — ini akar masalahnya |
+| **Fitur D: Check-in 10 menit dua kali seminggu** | Perubahan prioritas diputuskan bersama | **Bagi A:** ruang menunda tanpa terasa menolak orangnya; **bagi ketua tim:** progres terlihat rutin | Belum ada; masih rencana | **PERTAHANKAN** — murah dan menjaga brief tetap hidup |
+| **Fitur E: Dashboard statistik per anggota** | Angka progress terlihat rapi | **Bagi A:** tidak ada nilainya, terasa diawasi; **bagi saya:** memuaskan keinginan memantau | Tidak ada permintaan dari tim | **PANGKAS** — mengawasi orang, bukan membantu pekerjaan |
+| **Fitur F: Versioning otomatis dan integrasi pipeline ke repo** | Menghemat beberapa menit penamaan file | **Bagi A:** kecil sekali; **bagi saya:** nyaman, tapi bukan masalah yang dikonfirmasi | Tidak ada keluhan soal penamaan file | **PANGKAS** — memuaskan ego teknis, tidak menjawab masalah prioritas |
 
-*Catatan Etis: Menyembunyikan risiko atau keterbatasan solusi demi terlihat menarik adalah pelanggaran integritas profesional. Jika solusi Anda memiliki keterbatasan (misalnya: tidak berjalan lancar tanpa jaringan internet), sampaikan hal itu secara jujur. Kejujuran terhadap batas justru meningkatkan kredibilitas Anda (Bab 7.8, 9.8).*
+*Catatan Etis: Menyembunyikan risiko atau keterbatasan solusi demi terlihat menarik adalah pelanggaran integritas profesional. Jika solusi Anda memiliki keterbatasan (misalnya: dokumen terpusat hanya berfungsi kalau semua anggota benar-benar membukanya), sampaikan hal itu secara jujur. Kejujuran terhadap batas justru meningkatkan kredibilitas Anda (Bab 7.8, 9.8).*
 
-### **Bagian 3: Draf Pitch Minat 60 Detik**
+**### Bagian 3: Draf Pitch Minat 60 Detik**
 > *Tuliskan draf lisan Anda (maksimal 120 kata) berdasarkan 5 langkah Pitch Minat Bab 7:*
-> 
-> 
-> 
-> 
-> 
+
+Waktu kita ngobrol awal September, kamu bilang brief-nya datang per pesan dan berubah-ubah, jadi kamu sempat mengerjakan asset yang belum tentu dipakai lebih dulu. Aku juga baru sadar kalau sebagian brief itu aku sendiri yang kirim terpisah-pisah. Jadi idenya sederhana: semua brief asset kita kumpulkan di satu dokumen, plus papan prioritas yang menandai mana yang harus selesai untuk build pertama dan mana yang bisa menyusul. Cara kerjanya mirip daftar belanja: satu daftar, urutannya jelas, dan kalau ada perubahan kita ubah di daftar itu, bukan lewat chat baru. Buat kamu, tidak ada lagi kerja yang akhirnya dibuang. Buat aku, aku tahu asset mana yang bisa langsung dipasang. Apakah cara ini masuk akal buat kamu, dan mau kita coba minggu ini?
 
 ---
 
-## 📊 Rubrik Evaluasi Mandiri (*Self-Assessment*)
+**## 📊 Rubrik Evaluasi Mandiri (*Self-Assessment*)**
 Setelah menyelesaikan lembar kerja ini, ujilah draf pitch Anda bersama rekan sejawat. Mintalah mereka memberikan skor berdasarkan rubrik berikut (Bab 7.15):
 
 | Kriteria | Skor 1 (Awal) | Skor 2 (Berkembang) | Skor 3 (Cakap) | Skor 4 (Unggul) |
@@ -105,5 +105,16 @@ Setelah menyelesaikan lembar kerja ini, ujilah draf pitch Anda bersama rekan sej
 | **Penerjemahan Nilai** | Manfaat/nilai dianggap sama saja bagi semua peran yang terlibat. | Mulai menyebutkan manfaat, tetapi belum membedakan nilai spesifik tiap peran. | Mampu menerjemahkan fitur menjadi nilai fungsional yang berbeda bagi tiap peran. | Nilai relasional disampaikan secara presisi dan bermakna bagi tanggung jawab spesifik sasaran. |
 | **Kejujuran & Batas** | Mengklaim solusi sempurna tanpa cela (janji berlebihan / *overpromise*). | Mengakui adanya batas kemampuan solusi tetapi hanya jika ditanya. | Menyatakan batas kemampuan dan risiko solusi secara terbuka dan realistis sejak awal. | Menunjukkan batas solusi secara ksatria serta menawarkan rencana mitigasi atau bukti pendukung. |
 
----
+### Hasil Self-Assessment
+
+| Kriteria | Skor | Evidence singkat |
+|:---|:---:|:---|
+| **Kecocokan (*Fit*)** | 4 | Solusi menempel pada penyebab yang benar-benar dikonfirmasi A pada 2 September 2026, yaitu brief yang datang per pesan dan berubah-ubah, bukan pada asumsi awal saya bahwa A kurang memberi update. Dokumen brief terpusat dan papan prioritas menjawab langsung masalah urutan kerja dan spesifikasi final, sementara dashboard statistik dan versioning otomatis saya pangkas karena tidak menjawab masalah itu. |
+| **Kejelasan Mekanisme** | 4 | Mekanisme dijelaskan lewat dua benda konkret yang mudah dibayangkan, yaitu satu dokumen brief dan satu papan prioritas, ditambah analogi daftar belanja untuk menjelaskan cara perubahan brief dilakukan. Tidak ada istilah teknis yang perlu dijelaskan lebih dulu kepada A. |
+| **Penerjemahan Nilai** | 4 | Nilai dibedakan per peran: bagi A, tidak ada lagi pekerjaan yang akhirnya dibuang karena brief bergeser; bagi saya sebagai programmer, jelas asset mana yang bisa langsung diimplementasikan; bagi ketua tim, risiko tenggat terlihat lebih awal tanpa perlu menagih personal. |
+| **Kejujuran & Batas** | 4 | Saya mengakui bahwa sebagian brief yang berubah-ubah itu saya kirim sendiri, bukan hanya masalah di sisi A. Saya juga menyatakan bahwa dokumen terpusat belum diuji, hanya berfungsi kalau semua anggota benar-benar membukanya, dan check-in dua kali seminggu masih berupa rencana, bukan hasil yang sudah terbukti. |
+
+**Total: 16/16 — Unggul (Target Self-Assessment).**
+
 *Komunikasi yang berpusat pada manusia tidak menuntut Anda membawa solusi yang sempurna tanpa cela. Ia hanya meminta Anda jujur terhadap apa yang dapat dilakukan oleh solusi Anda hari ini demi membangun relasi kepercayaan yang langgeng.* (Bab 7.18)
+
