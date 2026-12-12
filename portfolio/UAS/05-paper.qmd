@@ -1,39 +1,32 @@
 ---
-title: "Social Debugging Colorism: Promosi Artefak Diskriminasi Warna Kulit dalam Bermasyarakat melalui Kerangka TAIDA"
-status: "Siap dinilai"
-assessor_score: "—"
+title: "Social Debugging Colorism"
+subtitle: "Promosi Artefak Artikel \"Diskriminasi Warna Kulit dalam Bermasyarakat\" melalui Kerangka TAIDA"
+author: "Tirta Wening Putri Harsono - 18225095"
+lang: id
+status: "Selesai"
+format:
+  html:
+    toc: false
+    number-sections: false
 ---
 
 ## Abstrak
 
-Artefak dalam tugas ini adalah artikel populer "Diskriminasi Warna Kulit dalam Bermasyarakat" yang dipublikasikan di Medium.
-Artikel tersebut membahas colorism sebagai konstruksi sosial yang berakar pada warisan kolonial dan terus direproduksi oleh 
-media serta industri kecantikan. Tulisan ini mempromosikan artefak tersebut melalui kerangka TAIDA (Target, Audience, Intent, Design, Action) 
-sebagai alat perencanaan komunikasi, dilengkapi rencana pelaksanaan, indikator evaluasi, dan antisipasi risiko, agar artikel tidak berhenti sebagai 
-tugas akademik melainkan menjadi instrumen kampanye kesadaran yang terarah dan dapat dilanjutkan.
+Colorism atau diskriminasi berbasis warna kulit masih dianggap sebagai olokan yang wajar dalam percakapan sehari-hari, sementara produk perawatan kulit di Indonesia lebih sering menjual klaim "memutihkan" daripada "menyehatkan". Makalah ini mempromosikan artefak berupa artikel populer berjudul "Diskriminasi Warna Kulit dalam Bermasyarakat" yang dipublikasikan di Medium, dengan menempatkan colorism sebagai konstruksi sosial yang berakar pada hierarki rasial warisan kolonial dan terus direproduksi oleh media serta industri kecantikan. Perancangan promosi menggunakan kerangka TAIDA (Target, Audience, Intent, Design, Action) untuk menjelaskan sasaran perubahan, penerima pesan, tujuan, bentuk artefak, serta strategi distribusinya, dilengkapi indikator evaluasi dan antisipasi risiko. Artefak diarahkan agar tidak berhenti sebagai tugas akademik, melainkan menjadi instrumen kampanye kesadaran yang terarah dan dapat dilanjutkan. Keterbatasan yang diakui adalah jangkauan yang masih sempit dan ketiadaan data primer, sehingga langkah lanjutan diarahkan pada penguatan bukti, penambahan visual, dan kolaborasi dengan komunitas kampus.
 
-**Kata kunci:** colorism, TAIDA, literasi digital, media sosial, artefak
+**Kata kunci:** colorism, TAIDA, literasi digital, media sosial, artefak.
 
-## 1. Pendahuluan
+## Pendahuluan
 
-Artefak yang saya kembangkan berupa artikel populer di Medium berjudul "Diskriminasi Warna Kulit dalam Bermasyarakat" (Angela, 2025). 
-Artikel ini berangkat dari pengamatan bahwa olokan terhadap warna kulit gelap masih dianggap wajar dalam percakapan sehari-hari, 
-sementara produk perawatan kulit di Indonesia lebih sering menjual klaim "memutihkan" daripada "menyehatkan". Fenomena tersebut ditempatkan sebagai colorism, 
-yaitu diskriminasi berbasis warna kulit yang dapat terjadi bahkan di antara orang dari ras atau etnis yang sama, lalu ditelusuri akarnya pada hierarki rasial 
-warisan kolonial yang terus diperkuat media dan iklan (Haryadi, 2021). Bahwa persoalan ini nyata dan berdampak, tampak dari laporan cercaan rasis yang dialami sejumlah mahasiswi Papua,
- yang menunjukkan bahwa warna kulit masih dipakai untuk menilai kelayakan seseorang (Nurdin, 2020).
+Artefak yang saya kembangkan berupa artikel populer di Medium berjudul "Diskriminasi Warna Kulit dalam Bermasyarakat" (Angela, 2025). Artikel ini berangkat dari pengamatan bahwa olokan terhadap warna kulit gelap masih dianggap wajar dalam percakapan sehari-hari, sementara produk perawatan kulit di Indonesia lebih sering menjual klaim "memutihkan" daripada "menyehatkan". Kelaziman tersebut tercermin dari maraknya pembahasan colorism di ruang publik, termasuk sorotan bahwa praktik ini telah lama dianggap normal di Indonesia (BINUS University, 2023) dan bahwa kulit gelap kerap dilekatkan pada status sosial yang lebih rendah dibanding kulit terang (Chelsa, 2024). Fenomena itu ditempatkan sebagai colorism, yaitu diskriminasi berbasis warna kulit yang dapat terjadi bahkan di antara orang dari ras atau etnis yang sama, lalu ditelusuri akarnya pada hierarki rasial warisan kolonial yang terus diperkuat media dan iklan (Haryadi, 2021).
 
-Secara struktural, artikel bergerak dari fenomena menuju akar masalah, lalu berhenti pada langkah kecil yang realistis. 
-Bagian pertama menampilkan gejala colorism dalam kehidupan sehari-hari; bagian kedua menjelaskan dampaknya terhadap kesehatan mental, 
-relasi sosial, dan keputusan konsumsi; bagian ketiga menelusuri akar historisnya; bagian keempat memetakan siklus yang saling memperkuat
-antara warisan kolonial, media, konsumen, dan industri; bagian kelima menawarkan respons dari posisi penulis sebagai mahasiswa STI. 
-Struktur ini sengaja dipilih agar pembaca tidak berhenti pada rasa bersalah, tetapi sampai pada tindakan yang mungkin dilakukan.
+Dampak persoalan ini bukan spekulasi: laporan cercaan rasis yang dialami sejumlah mahasiswi Papua menunjukkan bahwa warna kulit masih dipakai untuk menilai kelayakan seseorang (Nurdin, 2020). Secara struktural, artikel bergerak dari fenomena menuju akar masalah, lalu berhenti pada langkah kecil yang realistis. Bagian pertama menampilkan gejala colorism dalam kehidupan sehari-hari; bagian kedua menjelaskan dampaknya terhadap kesehatan mental, relasi sosial, dan keputusan konsumsi; bagian ketiga menelusuri akar historisnya; bagian keempat memetakan siklus yang saling memperkuat antara warisan kolonial, media, konsumen, dan industri; bagian kelima menawarkan respons dari posisi penulis sebagai mahasiswa STI. Struktur ini sengaja dipilih agar pembaca tidak berhenti pada rasa bersalah, tetapi sampai pada tindakan yang mungkin dilakukan.
 
-Namun artefak tidak otomatis berdampak hanya karena telah dipublikasikan. Sebuah tautan yang dibagikan tanpa perencanaan cenderung tenggelam di antara konten lain, 
-sedangkan pesan yang tidak disesuaikan dengan pembacanya berisiko ditolak sebelum dibaca. Karena itu, promosi artefak ini dirancang menggunakan kerangka TAIDA — 
-Target, Audience, Intent, Design, dan Action — agar setiap keputusan komunikasi memiliki alasan yang dapat dipertanggungjawabkan dan hasilnya dapat dievaluasi.
+Namun artefak tidak otomatis berdampak hanya karena telah dipublikasikan. Sebuah tautan yang dibagikan tanpa perencanaan cenderung tenggelam di antara konten lain, sedangkan pesan yang tidak disesuaikan dengan pembacanya berisiko ditolak sebelum dibaca. Karena itu, promosi artefak ini dirancang menggunakan kerangka TAIDA agar setiap keputusan komunikasi memiliki alasan yang dapat dipertanggungjawabkan dan hasilnya dapat dievaluasi.
 
-## 2. Kerangka TAIDA dalam Promosi Artefak
+## Perancangan Artefak dengan Kerangka TAIDA
+
+Kerangka TAIDA dipakai sebagai alat perencanaan, bukan sekadar daftar istilah. Tabel berikut merangkum keputusan komunikasi yang kemudian dijelaskan pada setiap subbagian.
 
 | Elemen | Pertanyaan kunci | Keputusan dalam promosi artefak |
 | --- | --- | --- |
@@ -43,42 +36,39 @@ Target, Audience, Intent, Design, dan Action — agar setiap keputusan komunikas
 | Design | Bagaimana pesan dikemas? | Artikel Medium dengan alur masalah–akar–solusi dan bahasa tidak menghakimi |
 | Action | Langkah nyata apa yang menyusul? | Distribusi bertahap, diskusi kampus, infografis, dan evaluasi |
 
-### 2.1 Target
+### Target
 
-Targetnya bukan sekadar jumlah pembaca, melainkan tiga perubahan berjenjang. Pertama, pembaca mengenali colorism sebagai persoalan 
-struktural dan bukan sekadar sensitivitas berlebihan. Kedua, pembaca berhenti menganggap candaan tentang warna kulit sebagai hal netral. 
-Ketiga, pembaca menjadi lebih kritis terhadap klaim pemasaran produk pemutih. Ketiganya dipilih karena masih berada dalam jangkauan sebuah artikel opini,
-dapat diamati melalui respons pembaca, dan saling menopang: kesadaran tanpa perubahan sikap mudah menguap, sedangkan perubahan sikap tanpa kesadaran struktural mudah kembali pada kebiasaan lama.
+Target artefak adalah tiga perubahan berjenjang, bukan sekadar jumlah pembaca. Pertama, pembaca mengenali colorism sebagai persoalan struktural dan bukan sensitivitas berlebihan. Kedua, pembaca berhenti menganggap candaan tentang warna kulit sebagai hal netral. Ketiga, pembaca menjadi lebih kritis terhadap klaim pemasaran produk pemutih. Ketiganya dipilih karena masih berada dalam jangkauan sebuah artikel opini, dapat diamati melalui respons pembaca, dan saling menopang: kesadaran tanpa perubahan sikap mudah menguap, sedangkan perubahan sikap tanpa kesadaran struktural mudah kembali pada kebiasaan lama.
 
-### 2.2 Audience
+### Audience
 
-Audience utama adalah teman sebaya di kampus, khususnya mahasiswa tahun pertama, serta pengguna media sosial berusia 18–24 tahun yang aktif 
-mengonsumsi konten kecantikan. Kelompok ini dipilih karena berada pada tahap pembentukan identitas dan paling terpapar standar kecantikan digital, 
-sehingga pesan yang masuk pada fase ini berpeluang lebih lama bertahan. Audience sekunder adalah pembaca Medium yang lebih luas serta organisasi kemahasiswaan 
-yang dapat meneruskan pesan lebih jauh. Konsekuensinya, bahasa artikel harus argumentatif tetapi tidak menghakimi, sebab audience yang merasa disalahkan cenderung 
-berhenti membaca sebelum sampai pada bagian solusi.
+Artefak ditujukan kepada teman sebaya di kampus, khususnya mahasiswa tahun pertama, serta pengguna media sosial berusia 18–24 tahun yang aktif mengonsumsi konten kecantikan. Kelompok ini dipilih karena berada pada tahap pembentukan identitas dan paling terpapar standar kecantikan digital, sehingga pesan yang masuk pada fase ini berpeluang lebih lama bertahan. Audience sekunder adalah pembaca Medium yang lebih luas serta organisasi kemahasiswaan yang dapat meneruskan pesan lebih jauh. Konsekuensinya, bahasa artikel harus argumentatif tetapi tidak menghakimi, sebab audience yang merasa disalahkan cenderung berhenti membaca sebelum sampai pada bagian solusi.
 
-### 2.3 Intent
+### Intent
 
-Artikel ini tidak bertujuan menuduh individu tertentu, melainkan mengajak pembaca melihat rantai sebab-akibat: warisan kolonial membentuk 
-standar kecantikan, media memperkuat standar itu, konsumen merespons dengan membeli produk pemutih, dan industri mereproduksi narasi yang sama. 
-Dengan menyajikan persoalan sebagai siklus yang saling memperkuat, fokus bergeser dari kesalahan pribadi ke tanggung jawab bersama. 
-Pesan intinya dapat dirumuskan dalam satu kalimat: warna kulit tidak pernah menjadi ukuran nilai seseorang, dan sikap kita sehari-hari ikut menentukan apakah anggapan sebaliknya terus bertahan.
+Tujuan artefak adalah mengajak pembaca melihat rantai sebab-akibat, bukan menuduh individu tertentu: warisan kolonial membentuk standar kecantikan, media memperkuat standar itu, konsumen merespons dengan membeli produk pemutih, dan industri mereproduksi narasi yang sama. Dengan menyajikan persoalan sebagai siklus yang saling memperkuat, fokus bergeser dari kesalahan pribadi ke tanggung jawab bersama. Pesan utama yang ingin disampaikan adalah: **"Warna kulit tidak pernah menjadi ukuran nilai seseorang, dan cara kita berbicara sehari-hari ikut menentukan apakah anggapan sebaliknya terus bertahan."**
 
-### 2.4 Design
+### Design
 
-Medium dipilih karena mendukung tulisan panjang, mudah dibagikan melalui tautan, dan menjangkau pembaca di luar lingkaran akademik tanpa memerlukan biaya. 
-Judul dibuat spesifik dan emosional agar muncul di hasil pencarian sekaligus mengundang rasa penasaran. Artikel juga memanfaatkan posisi penulis sebagai mahasiswa STI untuk menjelaskan 
-bahwa teknologi tidak netral, karena algoritma dan iklan digital turut membentuk persepsi tentang kecantikan. Kelemahan desain yang saya sadari adalah belum adanya visual, data primer, 
-dan ajakan bertindak yang eksplisit; ketiganya menjadi prioritas perbaikan pada tahap berikutnya.
+Artefak dirancang sebagai artikel panjang di Medium karena platform tersebut mendukung tulisan naratif, mudah dibagikan melalui tautan, dan menjangkau pembaca di luar lingkaran akademik tanpa biaya. Judul dibuat spesifik dan emosional agar muncul di hasil pencarian sekaligus mengundang rasa penasaran, sementara alurnya disusun dari gejala menuju akar lalu solusi agar pembaca bertahan sampai akhir. Artikel juga memanfaatkan posisi penulis sebagai mahasiswa STI untuk menjelaskan bahwa teknologi tidak netral, karena algoritma dan iklan digital turut membentuk persepsi tentang kecantikan. Kelemahan desain yang saya sadari adalah belum adanya visual, data primer, dan ajakan bertindak yang eksplisit; ketiganya menjadi prioritas perbaikan pada tahap berikutnya.
 
-### 2.5 Action
+### Action
 
-Langkah yang telah dan akan dilakukan meliputi membagikan tautan artikel ke media sosial pribadi dan grup kelas, membuka diskusi dengan teman sebaya, 
-serta mengajak organisasi kemahasiswaan menjadikannya bahan diskusi. Rencana lanjutannya adalah membuat infografis ringkas dari isi artikel, menyusun versi utas pendek untuk media sosial, 
-dan mengevaluasi hasilnya melalui jumlah pembaca serta masukan dari diskusi. Ukuran keberhasilan tidak diletakkan pada viralitas, melainkan pada terbukanya percakapan yang lebih sadar di lingkungan terdekat.
+Penerapan artefak diusulkan melalui tiga langkah. Pertama, membagikan tautan artikel ke media sosial pribadi dan grup kelas, lalu membuka diskusi dengan teman sebaya. Kedua, mengajak organisasi kemahasiswaan menjadikannya bahan diskusi dan menyusun versi utas pendek serta infografis ringkas dari isi artikel. Ketiga, mengevaluasi hasil melalui jumlah pembaca, kolom komentar, dan masukan dari diskusi, kemudian memperbaiki bagian artikel yang paling sering disalahpahami. Ukuran keberhasilan tidak diletakkan pada viralitas, melainkan pada terbukanya percakapan yang lebih sadar di lingkungan terdekat.
 
-## 3. Evaluasi dan Antisipasi Risiko
+## Promosi Artefak
+
+Artikel "Diskriminasi Warna Kulit dalam Bermasyarakat" ditawarkan sebagai cara membaca ulang pengalaman yang sering dianggap remeh: olokan tentang warna kulit, pilihan produk perawatan, dan rasa tidak percaya diri di depan cermin. Berbeda dari imbauan moral yang berhenti pada ajakan "jangan rasis", artikel ini menempatkan colorism sebagai siklus yang memiliki sejarah, pelaku pasar, dan konsumen, sehingga pembaca dapat melihat posisinya sendiri di dalam siklus itu tanpa harus merasa dituduh.
+
+Keunggulan artefak ini terletak pada keterjangkauannya. Artikel ditulis dalam bahasa sehari-hari, dipublikasikan di platform terbuka tanpa biaya, dan dapat dibaca dalam satu kali duduk, sehingga tidak menuntut pembaca yang sudah peduli terlebih dahulu. Posisi penulis sebagai mahasiswa STI memberi sudut yang jarang dipakai: colorism tidak hanya dibaca sebagai persoalan budaya, tetapi juga sebagai persoalan desain teknologi. Algoritma rekomendasi dan iklan bertarget bekerja dengan mengumpulkan preferensi yang sudah ada, termasuk preferensi yang dibentuk standar kecantikan lama, lalu mengembalikannya kepada pengguna sebagai konten yang terasa wajar. Pembaca yang menyadari mekanisme ini memiliki alasan konkret untuk bersikap kritis, bukan hanya alasan moral.
+
+Dengan demikian, artefak ini tidak menawarkan solusi teknis, melainkan menyediakan bahasa untuk mengenali persoalan. Bahasa itu penting karena colorism sering bertahan justru karena tidak punya nama: ia muncul sebagai candaan, pujian, atau saran perawatan yang diberikan dengan niat baik. Ketika pembaca memiliki istilah dan penjelasan akarnya, ia dapat menolak praktik tersebut tanpa harus menuduh orang terdekatnya berniat jahat.
+
+## Pembahasan dan Kesimpulan
+
+Artikel Medium yang menjadi artefak ini menghubungkan pengalaman pribadi dengan penjelasan struktural, sehingga pembaca tidak berhenti pada rasa bersalah. Kerangka TAIDA membantu memastikan bahwa promosinya memiliki sasaran yang dapat diamati, bukan sekadar harapan agar tulisan banyak dibaca. Target menentukan perubahan yang ingin dicapai; Audience menjelaskan siapa yang paling perlu membaca; Intent merumuskan pesan utama; Design menerjemahkannya menjadi pilihan platform, judul, dan alur; sedangkan Action menjabarkan tahapan distribusi serta evaluasinya.
+
+Karena hasil promosi belum dapat disimpulkan sebelum dijalankan, keberhasilannya perlu diukur secara sederhana dan jujur. Indikator berikut dipilih karena dapat diamati tanpa alat tambahan dan tidak menuntut jangkauan besar.
 
 | Aspek | Indikator | Cara mengukur |
 | --- | --- | --- |
@@ -87,18 +77,11 @@ dan mengevaluasi hasilnya melalui jumlah pembaca serta masukan dari diskusi. Uku
 | Pemahaman | Pembaca menyebut istilah colorism dengan tepat | Kutipan komentar dan catatan diskusi |
 | Tindak lanjut | Kesediaan teman atau organisasi ikut menyebarkan | Konfirmasi lisan dan ajakan kolaborasi |
 
-Risiko utama yang perlu diantisipasi adalah pesan yang dianggap menyerang penampilan pembaca tertentu, sehingga artikel perlu dijaga tetap berfokus pada sistem dan bukan pada orang. 
-Risiko kedua adalah keterbatasan jangkauan karena penulis belum memiliki audiens tetap; hal ini diatasi dengan melibatkan organisasi kemahasiswaan sebagai penyebar. Risiko ketiga adalah klaim yang terlalu luas 
-tanpa data primer, sehingga artikel perlu menyebut sumbernya secara terbuka dan menghindari generalisasi yang tidak didukung.
+Risiko utama yang perlu diantisipasi adalah pesan yang dianggap menyerang penampilan pembaca tertentu, sehingga artikel perlu dijaga tetap berfokus pada sistem dan bukan pada orang. Risiko kedua adalah keterbatasan jangkauan karena penulis belum memiliki audiens tetap; hal ini diatasi dengan melibatkan organisasi kemahasiswaan sebagai penyebar. Risiko ketiga adalah klaim yang terlalu luas tanpa data primer, sehingga artikel perlu menyebut sumbernya secara terbuka dan menghindari generalisasi yang tidak didukung.
 
-## 4. Penutup
+Keterbatasan artefak ini adalah jangkauan yang masih sempit dan ketiadaan data primer, sehingga langkah lanjutan perlu diarahkan pada penguatan bukti, penambahan visual, serta kolaborasi dengan komunitas kampus. Meski demikian, kerangka TAIDA memperlihatkan bahwa artikel Medium bukan produk akhir, melainkan awal dari sebuah proses komunikasi. Sebuah tulisan yang disertai sasaran, penerima yang jelas, pesan yang terjaga, dan langkah lanjutan berpeluang lebih lama bertahan daripada tautan yang dibagikan sekali lalu dilupakan.
 
-Kerangka TAIDA membantu saya melihat artikel Medium bukan sebagai produk akhir, melainkan sebagai awal dari sebuah proses komunikasi.
-Target yang jelas mencegah tulisan menjadi sekadar curahan pendapat, audience yang spesifik menentukan pilihan bahasa, intent menjaga pesan tetap konstruktif, design memastikan isi dapat diakses, dan action 
-memastikan artefak bergerak dari halaman publikasi ke percakapan nyata. Keterbatasan artefak ini adalah jangkauan yang masih sempit dan ketiadaan data primer, sehingga langkah lanjutan perlu diarahkan pada penguatan bukti, 
-penambahan visual, serta kolaborasi dengan komunitas kampus.
-
-## Daftar Pustaka
+## Daftar Pustaka {.unnumbered}
 
 Angela, E. C. (2025). *Diskriminasi warna kulit dalam bermasyarakat*. Medium. https://medium.com/@SilinderPejal/diskriminasi-warna-kulit-dalam-bermasyarakat-cb8bc29d6a15
 

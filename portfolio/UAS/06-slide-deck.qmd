@@ -1,53 +1,132 @@
 ---
-title: 'Social Debugging Colorism'
-subtitle: 'Promosi Artefak Diskriminasi Warna Kulit dalam Bermasyarakat melalui Kerangka TAIDA'
-author: 'Tirta Wening Putri Harsono · 18225095'
+title: "Social Debugging Colorism"
+subtitle: "Promosi Artefak Artikel Diskriminasi Warna Kulit dalam Bermasyarakat melalui Kerangka TAIDA"
+author: "Tirta Wening Putri Harsono — 18225095"
 format:
   revealjs:
-    theme: simple
+    theme: white
     slide-number: true
-    progress: true
-    transition: slide
-    incremental: false
+    center: false
+    transition: none
     width: 1280
     height: 720
-    margin: 0.12
-    footer: 'Social Debugging · 5 menit'
+    margin: 0.08
+    css: |
+      .reveal {
+        font-family: "Times New Roman", Times, serif;
+        color: #000;
+        background: #fff;
+      }
+
+      .reveal .slides {
+        text-align: left;
+      }
+
+      .reveal h1,
+      .reveal h2,
+      .reveal h3 {
+        font-family: "Times New Roman", Times, serif;
+        color: #000;
+        font-weight: bold;
+        text-transform: none;
+      }
+
+      .reveal h1 {
+        font-size: 1.8em;
+      }
+
+      .reveal h2 {
+        font-size: 1.35em;
+        border-bottom: 2px solid #000;
+        padding-bottom: 0.15em;
+      }
+
+      .reveal h3 {
+        font-size: 1.05em;
+      }
+
+      .reveal p,
+      .reveal li {
+        font-size: 0.78em;
+        line-height: 1.35;
+      }
+
+      .reveal ul,
+      .reveal ol {
+        margin-top: 0.3em;
+      }
+
+      .reveal .subtitle {
+        font-size: 0.8em;
+      }
+
+      .reveal .small {
+        font-size: 0.58em;
+      }
+
+      .reveal .center-content {
+        text-align: center;
+      }
+
+      .reveal .columns {
+        align-items: start;
+      }
+
+      .reveal .slide-number {
+        color: #000;
+      }
 ---
 
-## Alur Presentasi
+## Social Debugging Colorism
 
-- **Masalah** — colorism di sekitar kita
-- **Akar** — siklus kolonialisme, media, dan industri
-- **Artefak** — artikel Medium "Diskriminasi Warna Kulit dalam Bermasyarakat"
-- **TAIDA** — Target, Audience, Intent, Design, Action
-- **Evaluasi** — indikator, risiko, dan tindak lanjut
+### Promosi Artefak Artikel Diskriminasi Warna Kulit dalam Bermasyarakat melalui Kerangka TAIDA
 
-::: {.notes}
-Deck ini mempromosikan artefak, bukan merangkum ulang isinya. Alurnya sengaja dibuat: masalah dulu supaya audiens butuh solusinya.
-:::
+<br>
 
-# Masalah
+**Tirta Wening Putri Harsono**  
+18225095
 
-## Apa Itu Colorism?
+<br><br>
 
-Diskriminasi berbasis **warna kulit** — bahkan di antara orang dari ras atau etnis yang sama.
+*Presentasi Proyek UAS*
 
-. . .
+---
 
-Bukan sekadar soal selera. Colorism menentukan:
+## Abstrak
 
-- siapa yang dianggap layak tampil di iklan
-- siapa yang jadi bahan candaan
-- produk apa yang rela dibeli demi "kulit yang lebih ideal"
+Colorism atau diskriminasi berbasis warna kulit masih dianggap sebagai olokan yang wajar dalam percakapan sehari-hari, sementara produk perawatan kulit di Indonesia lebih sering menjual klaim "memutihkan" daripada "menyehatkan".
 
-## Gejala di Sekitar Kita
+Artefak yang dipromosikan adalah artikel populer di Medium berjudul *Diskriminasi Warna Kulit dalam Bermasyarakat*, yang menempatkan colorism sebagai konstruksi sosial berakar pada hierarki rasial warisan kolonial.
 
-- Olokan warna kulit gelap masih dianggap **wajar**, bukan pelanggaran
-- Produk perawatan kulit lebih sering menjual klaim **"memutihkan"** daripada "menyehatkan"
-- Sebagian orang memakai produk yang **belum terjamin keamanannya** demi warna kulit tertentu
+Perancangan promosi menggunakan kerangka TAIDA (Target, Audience, Intent, Design, Action) untuk menjelaskan sasaran perubahan, penerima pesan, tujuan, bentuk artefak, serta strategi penerapannya.
 
-## Mengapa Ini Penting
+**Hasil yang diharapkan:** artikel tidak berhenti sebagai tugas akademik, melainkan menjadi instrumen kampanye kesadaran yang terarah dan dapat dilanjutkan.
+
+---
+
+## Akar Masalah
+
+### Colorism sebagai siklus yang saling memperkuat
+
+1. **Warisan kolonial** — hierarki rasial menempatkan kulit terang pada posisi lebih tinggi.
+2. **Standar kecantikan** — kulit putih dilekatkan pada status sosial dan kelayakan.
+3. **Representasi media dan iklan** — standar tersebut diperkuat setiap hari.
+4. **Perilaku konsumen** — pembelian produk pemutih memberi sinyal pasar.
+5. **Industri** — narasi yang sama direproduksi, lalu kembali ke poin pertama.
+
+**Fokus:** bukan kesalahan satu orang, melainkan sistem yang berputar.
+
+---
+
+## Target
+
+### Permasalahan yang ingin diselesaikan
+
+- Olokan terhadap warna kulit gelap masih dianggap wajar, bukan pelanggaran.
+- Produk perawatan kulit lebih sering menjual klaim "memutihkan" daripada "menyehatkan".
+- Sebagian orang memakai produk yang belum terjamin keamanannya demi warna kulit tertentu.
+
+### Dampak yang perlu dikenali
 
 | Dimensi | Dampak |
 | --- | --- |
@@ -55,153 +134,127 @@ Bukan sekadar soal selera. Colorism menentukan:
 | Relasi sosial | Ejekan dan perlakuan diskriminatif dinormalisasi |
 | Konsumsi | Permintaan pasar terhadap produk pemutih terus tumbuh |
 
-::: {.notes}
-Contoh konkret: laporan BBC tentang cercaan rasis yang dialami mahasiswi Papua. Bisa disebut lisan, tidak perlu di slide.
-:::
+**Target utama:** kesadaran bahwa colorism bersifat struktural, bukan sensitivitas berlebihan.
 
-## Akar Masalah: Siklus yang Saling Memperkuat
-
-```{mermaid}
-flowchart LR
-  A[Warisan kolonial<br/>hierarki rasial] --> B[Standar kecantikan<br/>kulit putih = status]
-  B --> C[Representasi media<br/>dan iklan]
-  C --> D[Perilaku konsumen<br/>beli produk pemutih]
-  D --> E[Industri mereproduksi<br/>narasi yang sama]
-  E --> B
-```
-
-Bukan kesalahan satu orang — ini **sistem** yang berputar.
-
-# Artefak
-
-## Artefak yang Dikembangkan
-
-**Artikel populer di Medium:** "Diskriminasi Warna Kulit dalam Bermasyarakat"
-
-- Medium dipilih: mendukung tulisan panjang, mudah dibagikan, tanpa biaya
-- Menempatkan colorism sebagai **konstruksi sosial**, bukan karakter biologis
-- Menutup dengan langkah kecil yang realistis dari posisi mahasiswa STI
-
-::: {.notes}
-Tautan artikel ditampilkan lisan atau di slide terakhir. Jangan buka artikelnya di tengah presentasi — cukup tunjukkan judulnya.
-:::
-
-## Struktur Artikel
-
-1. **Fenomena** — olokan dan iklan pemutih
-2. **Dampak** — mental, sosial, konsumsi
-3. **Akar historis** — kolonialisme
-4. **Siklus** — media memperkuat standar
-5. **Respons** — langkah dari mahasiswa STI
-
-Alur *masalah → akar → solusi*, agar pembaca tidak berhenti di rasa bersalah.
-
-# TAIDA
-
-## Peta Lima Elemen
-
-| Elemen | Pertanyaan kunci | Keputusan |
-| --- | --- | --- |
-| **Target** | Perubahan apa yang dicapai? | Kesadaran bahwa colorism bersifat struktural |
-| **Audience** | Siapa yang perlu membaca? | Mahasiswa tahun pertama, usia 18–24 |
-| **Intent** | Pesan inti apa? | Colorism adalah siklus, bukan kesalahan individu |
-| **Design** | Bagaimana dikemas? | Artikel Medium, alur masalah–akar–solusi |
-| **Action** | Langkah nyata apa? | Distribusi, diskusi kampus, infografis, evaluasi |
-
-## Target
-
-Bukan jumlah pembaca — tapi tiga perubahan berjenjang:
-
-1. Mengenali colorism sebagai **persoalan struktural**
-2. Berhenti menganggap candaan warna kulit sebagai **hal netral**
-3. Lebih **kritis** terhadap klaim pemasaran produk pemutih
-
-Ketiganya saling menopang: kesadaran tanpa perubahan sikap mudah menguap.
+---
 
 ## Audience
 
-**Primer:** teman sebaya di kampus, mahasiswa tahun pertama, pengguna media sosial 18–24 tahun
+### Penerima pesan dan perannya
 
-**Sekunder:** pembaca Medium yang lebih luas, organisasi kemahasiswaan
+::: {.columns}
 
-. . .
+::: {.column width="50%"}
 
-**Konsekuensi gaya bahasa:** argumentatif tapi **tidak menghakimi** — audiens yang merasa disalahkan berhenti membaca sebelum sampai solusi.
+**1. Primer**
+
+- Mahasiswa tahun pertama di lingkungan kampus.
+- Pengguna media sosial usia 18–24 tahun yang aktif mengonsumsi konten kecantikan.
+- Berada pada tahap pembentukan identitas dan paling terpapar standar kecantikan digital.
+
+:::
+
+::: {.column width="50%"}
+
+**2. Sekunder**
+
+- Pembaca Medium yang lebih luas.
+- Organisasi kemahasiswaan yang dapat meneruskan pesan.
+- Dosen dan komunitas yang membahas isu representasi.
+
+:::
+
+:::
+
+**Konsekuensi gaya bahasa:** argumentatif tetapi tidak menghakimi, sebab audiens yang merasa disalahkan berhenti membaca sebelum sampai pada bagian solusi.
+
+---
 
 ## Intent
 
-Pesan inti dalam satu kalimat:
+### Tujuan dan pesan utama
+
+Artefak dirancang untuk menggeser cara pembaca memahami colorism, dari persoalan pribadi menjadi persoalan bersama.
+
+**Pesan utama:**
 
 > Warna kulit tidak pernah menjadi ukuran nilai seseorang, dan sikap kita sehari-hari ikut menentukan apakah anggapan sebaliknya terus bertahan.
 
-Fokus bergeser dari **kesalahan pribadi** ke **tanggung jawab bersama**.
+### Tujuan yang ingin dicapai
+
+1. Pembaca mengenali colorism sebagai persoalan struktural.
+2. Pembaca berhenti menganggap candaan tentang warna kulit sebagai hal netral.
+3. Pembaca lebih kritis terhadap klaim pemasaran produk pemutih.
+4. Pembaca melihat posisinya sendiri dalam siklus tanpa merasa dituduh.
+
+**Fokus:** bukan menuduh individu, tetapi memindahkan tanggung jawab dari kesalahan pribadi ke tanggung jawab bersama.
+
+---
 
 ## Design
 
-- **Platform:** Medium — jangkauan di luar lingkaran akademik
-- **Judul:** spesifik dan emosional, mudah ditemukan lewat pencarian
-- **Sudut pandang:** mahasiswa STI — teknologi tidak netral, algoritma ikut membentuk persepsi
+### Bentuk dan alasan pemilihan
 
-. . .
+- **Platform:** Medium — mendukung tulisan panjang, mudah dibagikan, tanpa biaya.
+- **Judul:** spesifik dan emosional, mudah ditemukan lewat pencarian.
+- **Sudut pandang:** mahasiswa STI — teknologi tidak netral, algoritma dan iklan ikut membentuk persepsi tentang kecantikan.
+- **Alur:** masalah → akar → solusi, agar pembaca tidak berhenti pada rasa bersalah.
+
+### Struktur artikel
+
+1. Fenomena — olokan dan iklan pemutih.
+2. Dampak — mental, sosial, konsumsi.
+3. Akar historis — kolonialisme.
+4. Siklus — media memperkuat standar.
+5. Respons — langkah kecil dari mahasiswa STI.
 
 **Kelemahan yang diakui:** belum ada visual, data primer, dan ajakan bertindak eksplisit.
 
+---
+
 ## Action
 
-**Sudah/akan dilakukan:**
+### Tahapan penerapan dan evaluasi
 
-- Membagikan tautan ke media sosial pribadi dan grup kelas
-- Membuka diskusi dengan teman sebaya
-- Mengajak organisasi kemahasiswaan menjadikannya bahan diskusi
+1. **Distribusi awal**
+   - Membagikan tautan ke media sosial pribadi dan grup kelas.
+   - Membuka diskusi dengan teman sebaya.
 
-**Rencana lanjutan:** infografis ringkas, versi utas pendek, evaluasi hasil
+2. **Perluasan**
+   - Mengajak organisasi kemahasiswaan menjadikannya bahan diskusi.
+   - Menyusun versi utas pendek dan infografis ringkas.
 
-Ukuran keberhasilan **bukan viralitas**, tapi terbukanya percakapan yang lebih sadar.
+3. **Evaluasi**
+   - Membaca statistik pembaca dan kolom komentar.
+   - Mencatat masukan dari diskusi.
+   - Memperbaiki bagian yang paling sering disalahpahami.
 
-# Evaluasi
+**Indikator keberhasilan:** bukan viralitas, melainkan terbukanya percakapan yang lebih sadar di lingkungan terdekat.
 
-## Indikator Keberhasilan
-
-| Aspek | Indikator | Cara mengukur |
-| --- | --- | --- |
-| Jangkauan | Jumlah pembaca dan pembagian tautan | Statistik Medium dan media sosial |
-| Keterlibatan | Komentar, pertanyaan, tanggapan | Kolom komentar dan diskusi grup |
-| Pemahaman | Pembaca menyebut "colorism" dengan tepat | Kutipan komentar dan catatan diskusi |
-| Tindak lanjut | Kesediaan ikut menyebarkan | Konfirmasi lisan dan kolaborasi |
+---
 
 ## Risiko dan Mitigasi
 
+### Antisipasi sebelum promosi dijalankan
+
 | Risiko | Mitigasi |
 | --- | --- |
-| Pesan terasa menyerang penampilan pembaca | Jaga fokus pada **sistem**, bukan orang |
+| Pesan terasa menyerang penampilan pembaca | Jaga fokus pada sistem, bukan pada orang |
 | Jangkauan sempit, belum punya audiens tetap | Libatkan organisasi kemahasiswaan sebagai penyebar |
-| Klaim terlalu luas tanpa data primer | Sebut sumber terbuka, hindari generalisasi |
+| Klaim terlalu luas tanpa data primer | Sebut sumber secara terbuka, hindari generalisasi |
 
-# Penutup
+**Keterbatasan artefak:** jangkauan masih sempit dan belum ada data primer, sehingga langkah lanjutan diarahkan pada penguatan bukti, penambahan visual, dan kolaborasi dengan komunitas kampus.
 
-## Yang Saya Pelajari
-
-- TAIDA mengubah artikel dari **produk akhir** menjadi **awal proses komunikasi**
-- Target yang jelas mencegah tulisan jadi curahan pendapat
-- Audience menentukan pilihan bahasa
-- Action memastikan artefak keluar dari halaman publikasi
-
-. . .
-
-**Keterbatasan:** jangkauan masih sempit, belum ada data primer → arah lanjutan: penguatan bukti, visual, kolaborasi kampus.
+---
 
 ## Daftar Pustaka
 
-- Angela, E. C. (2025). *Diskriminasi warna kulit dalam bermasyarakat*. Medium.
-- BINUS University. (2023, 3 Februari). *Lazimnya colorisme di Indonesia dan upaya menghentikannya*.
-- Chelsa. (2024). *Diskriminasi terhadap tan skin dan beauty privilege perempuan di Indonesia*. Kompasiana.
-- Haryadi, S. K. (2021, 1 Juli). *Sejarah "cantik itu putih" dan kolonialisme di Indonesia*. Magdalene.
-- Nurdin, E. (2020, 12 Juni). *"Hinaan rasis" terhadap mahasiswi Papua*. BBC News Indonesia.
+1. Angela, E. C. (2025). *Diskriminasi warna kulit dalam bermasyarakat*. Medium. https://medium.com/@SilinderPejal/diskriminasi-warna-kulit-dalam-bermasyarakat-cb8bc29d6a15
 
-## Terima Kasih
+2. BINUS University. (2023, 3 Februari). *Lazimnya colorisme di Indonesia dan upaya menghentikannya*. Communication BINUS. https://communication.binus.ac.id/2023/02/03/lazimnya-colorisme-di-indonesia-dan-upaya-menghentikannya/
 
-**Tirta Wening Putri Harsono** · 18225095
+3. Chelsa. (2024). *Diskriminasi terhadap tan skin dan beauty privilege perempuan di Indonesia*. Kompasiana. https://www.kompasiana.com/chelsa2525/6676b3a2ed64150dfa3798b2/diskriminasi-terhadap-tan-skin-dan-beauty-privilege-perempuan-di-indonesia
 
-::: {.notes}
-Siapkan tautan artikel di chat atau clipboard sebelum sesi tanya jawab.
-:::
+4. Haryadi, S. K. (2021, 1 Juli). *Sejarah "cantik itu putih" dan kolonialisme di Indonesia*. Magdalene. https://magdalene.co/story/sejarah-cantik-itu-putih-dan-kolonialisme-di-indonesia/
+
+5. Nurdin, E. (2020, 12 Juni). *"Hinaan rasis" terhadap mahasiswi Papua*. BBC News Indonesia. https://www.bbc.com/indonesia/dunia-53009570

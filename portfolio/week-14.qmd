@@ -1,25 +1,506 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+description: "Merancang pesan tertulis yang mencatat kesepakatan pembagian tugas tim IF2040 sekaligus mencatat dissent yang belum selesai, dengan ChatGPT sebagai Mirror dan Coach untuk menguji bagaimana pesan itu terbaca oleh tiap pihak — sementara keputusan isi, otoritas, dan hubungan tetap dipegang manusia."
+categories: [AI, Ethics, Communication]
 ---
 
 ## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih dan membatasi peran AI dalam proses komunikasi sambil menjaga human competence, authority, dan relationship.
+
+Kompetensi ini ditunjukkan melalui kemampuan menggunakan AI untuk mengevaluasi dan memperbaiki penyampaian pesan tanpa menyerahkan tanggung jawab atas kebenaran informasi, keputusan teknis, dan hubungan dengan audiens kepada AI.
 
 ## Evidence wajib
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+- Persons, characters, objective, dan state dalam situasi komunikasi.
+- Peran AI, prompt asli, output AI, serta revisi manusia.
+- Privacy, authority, dan risk review.
+- Alasan menggunakan AI pada bagian tertentu tetapi tidak menyerahkan seluruh proses komunikasi kepada AI.
+- Bukti feedback, verifikasi informasi, dan tindak lanjut.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:**
+
+4 November 2026, pukul 09.10–11.05, sehari setelah rapat negosiasi pembagian ulang tugas besar IF2040 Pemodelan Basis Data (Minggu 11). Deadline pengumpulan laporan Jumat, 6 November 2026.
+
+Rapat pada 3 November berakhir dengan kesepakatan yang tidak sepenuhnya memuaskan semua pihak. Ada tiga hal yang tertinggal dari rapat itu dan belum punya tempat: keberatan S yang minta kontribusi dicatat apa adanya, permintaan N agar topik pembagian kontribusi tidak dibahas lagi di grup, dan kebutuhan R agar kesepakatan punya acuan tertulis sebelum deadline.
+
+Aku yang menyusun log kontribusi, jadi aku juga yang harus menulis pesan rangkuman kesepakatan itu ke grup. Masalahnya, pesan yang biasa kupakai untuk merangkum hasil rapat — daftar tugas, tenggat, selesai — justru berisiko menghapus bagian yang paling penting: bahwa pembagian ini adalah kompromi, bukan kesepakatan yang adil untuk semua orang.
+
+Aku menggunakan ChatGPT untuk mengevaluasi draft pesan itu dari sudut pandang tiga pembaca berbeda, lalu memverifikasi isinya secara terpisah kepada R, S, dan N sebelum pesan dikirim ke grup.
+
+**Persons, characters, dan relationship:**
+
+1. **Aku (D) — Penyusun rangkuman dan log kontribusi.** Bukan ketua, tidak punya kewenangan memutuskan isi kesepakatan. Tugas komunikasiku adalah memastikan kesepakatan tercatat tanpa mengubah isinya dan tanpa mempermalukan siapa pun.
+2. **R — Ketua kelompok.** Pemegang otoritas atas isi kesepakatan, tenggat internal, dan penyampaian ke dosen. Sumber verifikasi untuk semua pernyataan tentang apa yang disepakati.
+3. **S — Anggota paling produktif.** Menyatakan keberatan spesifik di rapat: ia menerima pembagian ini, tetapi tidak menganggapnya adil, dan ingin kontribusi dicatat apa adanya. Pihak yang paling berkepentingan atas kalimat dissent.
+4. **N — Anggota yang tertinggal.** Meminta topik pembagian kontribusi tidak dibahas lagi di grup karena merasa posisinya rapuh. Pihak yang paling berkepentingan atas kalimat yang menyangkut dirinya.
+5. **T — Teman di luar kelompok.** Tidak mengetahui konteks rapat sama sekali. Berperan sebagai pembaca uji: diminta menjelaskan kembali isi pesan untuk melihat bagian yang masih ambigu.
+
+**Objective dan initial state:**
+
+Objective komunikasiku:
+
+- Mencatat pembagian tugas dan tenggat secara konkret agar tidak ada versi yang berbeda-beda di kepala masing-masing anggota.
+- Mencatat bahwa keberatan S tetap ada dan tidak dihapus, tanpa mengubahnya menjadi tuduhan terhadap N.
+- Menghormati permintaan N agar topik itu tidak dibuka lagi di grup, tanpa berarti menutup kemungkinan koreksi.
+- Tidak mengklaim bahwa semua anggota menganggap pembagian ini adil.
+- Menempatkan log kontribusi sebagai catatan, bukan sebagai penilaian atau hukuman.
+
+Sebelum menggunakan AI, draft pertamaku sudah selesai dan secara teknis lengkap: daftar tugas, tenggat, titik evaluasi, tautan log. Yang belum kuperiksa adalah bagaimana pesan itu terbaca oleh orang yang ada di dalamnya — terutama N, yang akan membaca namanya sebagai baris pertama daftar.
+
+## Evidence
+
+### 1. Matriks pemilihan dan pembatasan peran AI
+
+| Tugas komunikasi | Risiko | Peran AI yang dipilih | Peran AI yang dibatasi atau ditolak | Batas tanggung jawab manusia |
+|---|---|---|---|---|
+| Mengevaluasi draft rangkuman dari sudut pandang tiap pembaca | Sedang | Mirror | AI tidak menentukan apakah kesepakatan itu adil | Aku menilai apakah pesan sudah sesuai dengan yang benar-benar terjadi di rapat |
+| Mencari alternatif kalimat yang lebih netral | Rendah–sedang | Coach | AI tidak menambahkan fakta tentang siapa mengerjakan apa | Aku memilih kalimat dan menyesuaikannya dengan gaya bicara kelompok |
+| Menyatakan isi kesepakatan dan tenggat | Tinggi | Tidak digunakan | AI tidak boleh merumuskan atau mengubah isi kesepakatan | R sebagai ketua; isi diambil dari hasil rapat 3 November |
+| Menilai besar kontribusi anggota | Tinggi | Tidak digunakan | AI tidak membuat persentase atau peringkat kontribusi | Log disusun dari catatan faktual, bukan penilaian |
+| Menyampaikan dissent S | Tinggi | Tidak digunakan untuk merumuskan | AI tidak boleh memperhalus atau menghapus keberatan | S sendiri yang mengonfirmasi kalimatnya |
+| Menentukan kanal koreksi (grup atau dokumen) | Sedang–tinggi | AI hanya membantu mengevaluasi kejelasan | AI tidak memutuskan kanal komunikasi kelompok | Aku dan N; N yang meminta topik itu tidak dibahas di grup |
+| Menyusun pesan final | Sedang–tinggi | AI sebagai bahan evaluasi | Tidak menyerahkan pesan final sepenuhnya kepada AI | Aku menulis ulang, R menyetujui isi, S dan N mengecek bagian yang menyangkut mereka |
+
+Dari pembagian ini, AI dipakai untuk menguji keterbacaan pesan, bukan untuk memutuskan apa yang pantas dicatat atau bagaimana hubungan antaranggota seharusnya berbentuk.
+
+### 2. Prompt asli dan output AI
+
+**AI yang digunakan:** ChatGPT
+
+**Peran AI:** Mirror dan Coach
+
+**Prompt asli yang digunakan:**
+
+> Aku anggota kelompok tugas besar IF2040. Kemarin kami rapat dan menyepakati pembagian ulang tugas. Ada satu anggota yang menyatakan keberatannya secara spesifik dan minta keberatan itu dicatat. Ada satu anggota lain yang minta topik pembagian kontribusi tidak dibahas lagi di grup karena merasa posisinya sudah cukup rapuh.
+>
+> Aku mau menulis satu pesan rangkuman di grup yang mencatat kesepakatan dan tetap mencatat keberatan itu, tanpa membuat siapa pun merasa dipermalukan.
+>
+> Bantu evaluasi draft ini dari sudut pandang tiga pembaca: ketua kelompok, anggota yang paling banyak menambal pekerjaan orang lain, dan anggota yang baru pertama kali menyetor. Tunjukkan kalimat yang bisa terbaca sebagai menyalahkan, sebagai klaim bahwa semua setuju, atau sebagai penilaian kinerja. Berikan alternatif kalimat yang lebih netral.
+>
+> Jangan menambahkan fakta tentang siapa mengerjakan apa, jangan membuat persentase kontribusi, dan jangan menyimpulkan bahwa pembagian ini adil.
+
+**Draft awal yang dievaluasi:**
+
+> "Halo semua, ini rangkuman hasil rapat kemarin. N: landasan teori, daftar pustaka, format. S: cek konsistensi ERD. R: bagian 4. Aku: bagian 5 dan log kontribusi. Evaluasi Kamis jam 8 malam. Log kontribusinya ada di link ini. Kalau ada yang keberatan, bilang ya."
+
+**Output AI yang digunakan sebagai bahan evaluasi:**
+
+AI menunjukkan tiga hal:
+
+1. Kalimat "kalau ada yang keberatan, bilang ya" membuka kembali topik yang justru diminta ditutup, dan menempatkan keberatan sebagai hal yang harus diucapkan ulang di depan semua orang.
+2. Daftar tugas yang langsung dimulai dari nama N membuat bagian N terbaca sebagai pembanding bagi bagian orang lain, padahal isinya lebih sedikit karena keterbatasan akses, bukan karena kemauan.
+3. Pesan itu tidak menyebut bahwa masih ada catatan yang belum selesai, sehingga terbaca seolah semua pihak menerima pembagian tersebut.
+
+AI juga memberikan contoh alternatif:
+
+> "Pembagian ini sudah disepakati bersama dan diterima oleh seluruh anggota. Terima kasih atas kerja sama semua pihak."
+
+Aku tidak menggunakan kalimat tersebut. Kalimat itu persis klaim yang ingin kuhindari: S sudah mengatakan di rapat bahwa ia menerima pembagian ini tetapi tidak menganggapnya adil.
+
+### 3. Human revision table
+
+| Output atau masalah dari AI | Revisi manusia | Alasan revisi | Prinsip yang dijaga |
+|---|---|---|---|
+| Kalimat "kalau ada yang keberatan, bilang ya" | Diganti dengan arahan koreksi ke dokumen bersama, bukan ke grup | N meminta topik itu tidak dibahas lagi di grup; koreksi tetap mungkin tanpa mengulang percakapan yang menyakitkan | Menghormati batas yang diminta pihak lain |
+| Daftar dimulai dari N | Urutan diubah mengikuti bagian laporan (1–5), bukan mengikuti siapa yang paling sedikit menyetor | Urutan laporan netral; urutan berdasarkan beban membaca seperti penilaian | Netralitas penyajian |
+| AI menawarkan klaim "diterima oleh seluruh anggota" | Ditolak; diganti dengan catatan bahwa pembagian ini bukan berarti semua pihak menganggapnya adil | S menyatakan keberatannya secara eksplisit di rapat | Kejujuran dan akurasi |
+| AI menyarankan menambahkan persentase kontribusi | Ditolak sepenuhnya | Tidak ada dasar faktual, dan mengubah catatan menjadi penilaian | Authority boundary |
+| AI menyarankan "yang tidak setuju silakan hubungi ketua" | Ditolak; koreksi diarahkan ke dokumen, bukan ke jalur formal | Mengubah dissent menjadi keluhan resmi dan menempatkan N sebagai pihak yang bermasalah | Relationship |
+| Pesan terlalu panjang untuk dibaca di grup | Dipisah menjadi daftar bernomor dan satu paragraf catatan | Anggota membaca pesan grup sambil melakukan hal lain | Audience-centered communication |
+| Tidak ada keterangan status log | Ditambahkan bahwa log adalah catatan, bukan pengganti penilaian dosen | Mencegah log dibaca sebagai penilaian yang punya akibat akademik | Transparansi |
+
+**Versi final setelah revisi:**
+
+> "Rangkuman kesepakatan rapat 3 November, biar kita punya acuan yang sama:
+>
+> 1. Bagian 1 & 3 — R (plus penyatuan laporan)
+> 2. Bagian 2 — S, sudah selesai; S lanjut cek konsistensi ERD, kamus data, dan hasil normalisasi, Kamis malam ±45 menit
+> 3. Bagian 4 — R, mulai Rabu malam, dari ERD yang sudah ada
+> 4. Bagian 5 — aku (kamus data dan dokumentasi)
+> 5. Landasan teori, daftar pustaka, dan format — N, tenggat Kamis 12.00
+>
+> Titik evaluasi: Kamis, 20.00.
+>
+> Log kontribusi ada di dokumen bersama ini: [tautan]. Isinya mencatat siapa mengerjakan apa sesuai kesepakatan di atas, termasuk bagian yang belum selesai. Log ini catatan kerja, bukan penilaian, dan bukan pengganti penilaian dosen.
+>
+> Satu hal yang perlu tetap tercatat: pembagian ini bukan berarti semua pihak menganggapnya sudah adil. Keberatan yang disampaikan di rapat sudah ditulis di bagian catatan pada dokumen yang sama, tidak dihapus.
+>
+> Kalau ada yang perlu dikoreksi soal isi log, kirim ke aku lewat dokumen itu, bukan lewat grup. Aku yang memperbarui log dan mengabari kalau ada perubahan yang perlu diketahui semua orang."
+
+Kalimat terakhir itu yang paling banyak berubah dari draft awal. Versi pertamaku membuka ruang koreksi di grup; versi final menutupnya di grup dan membukanya di dokumen. Isinya sama, kanalnya berbeda, dan perbedaan itu yang membuat N bersedia membaca pesannya.
+
+### 4. Verifikasi otoritas dan evidence percakapan
+
+Verifikasi tidak dilakukan sekali ke grup, tetapi per orang, karena tiap pihak memegang otoritas atas bagian yang berbeda: R atas isi kesepakatan, S atas kalimat keberatannya sendiri, N atas batas yang menyangkut dirinya.
+
+**4 November 2026 — Chat pribadi dengan R, 09.10–09.28 (verifikasi isi kesepakatan)**
+
+> **Aku — 09.10:** "R, aku mau kirim rangkuman kesepakatan kemarin ke grup. Sebelum itu aku mau kamu cek isinya dulu, soalnya kamu yang pegang keputusan."
+>
+> **R — 09.12:** "Kirim sini dulu."
+>
+> **Aku — 09.14:** *(mengirim draft lengkap)*
+>
+> **R — 09.19:** "Bagian 4 mulai Rabu malam, bukan Rabu siang. Sisanya sesuai."
+>
+> **Aku — 09.21:** "Oke, aku betulkan. Satu lagi: aku mau ada kalimat bahwa pembagian ini nggak berarti semua pihak menganggapnya adil. Kamu oke?"
+>
+> **R — 09.24:** "Oke. Memang begitu keadaannya. Tapi jangan sampai kesannya kelompok kita nggak solid."
+>
+> **Aku — 09.26:** "Aku taruh di bagian catatan, bukan di pembuka. Jadi bukan hal pertama yang dibaca."
+>
+> **R — 09.28:** "Nah itu lebih aman."
+
+**4 November 2026 — Chat pribadi dengan S, 09.35–09.52 (verifikasi kalimat dissent)**
+
+> **Aku — 09.35:** "S, aku mau kirim rangkuman ke grup. Ada satu bagian soal keberatanmu. Aku nggak mau salah nulis, jadi aku minta kamu yang cek kalimatnya."
+>
+> **Aku — 09.36:** "'S menerima pembagian ini, tetapi tidak menganggapnya adil, dan meminta kontribusi dicatat apa adanya.'"
+>
+> **S — 09.41:** "Bagusnya jangan 'keberatan', terlalu formal."
+>
+> **Aku — 09.42:** "Mau diganti apa?"
+>
+> **S — 09.44:** "Intinya aja: kontribusi dicatat apa adanya, bukan dibikin kelihatan seimbang. Itu yang aku minta."
+>
+> **Aku — 09.46:** "Kalau kalimatnya: 'S mencatat bahwa kontribusi perlu tercatat apa adanya, bukan dibuat terlihat seimbang.'"
+>
+> **S — 09.48:** "Iya. Itu cukup."
+>
+> **Aku — 09.50:** "Aku juga mau bilang terima kasih sudah nyebut itu di rapat. Kalau nggak, aku nggak akan tahu."
+>
+> **S — 09.52:** "Nggak apa-apa. Aku cuma nggak mau diulang lagi di grup."
+
+**4 November 2026 — Chat pribadi dengan N, 10.02–10.20 (verifikasi batas dan kanal koreksi)**
+
+> **Aku — 10.02:** "N, aku mau kirim rangkuman ke grup. Kamu disebut di daftar tugas. Aku mau kamu lihat dulu kalimatnya sebelum aku kirim."
+>
+> **N — 10.05:** "Aku takut dibahas lagi."
+>
+> **Aku — 10.06:** "Aku nggak akan bahas alasannya. Cuma bagian tugasmu dan tenggatnya. Kalau kamu nggak nyaman, aku bisa tulis tanpa keterangan tambahan apa pun."
+>
+> **N — 10.09:** "Jangan ada kata 'menyusul' atau 'tertinggal' ya."
+>
+> **Aku — 10.10:** "Nggak ada."
+>
+> **N — 10.13:** "Terus soal koreksi, jangan suruh orang bilang di grup."
+>
+> **Aku — 10.14:** "Aku arahkan ke dokumen. Kamu oke?"
+>
+> **N — 10.16:** "Oke. Itu lebih aman."
+>
+> **Aku — 10.18:** "Satu lagi: log kontribusi itu catatan, bukan penilaian. Aku tulis begitu biar nggak ada yang salah sangka."
+>
+> **N — 10.20:** "Bagus kalau gitu."
+
+**4 November 2026 — Uji pemahaman dengan T, 10.40–10.58 (pembaca di luar konteks)**
+
+> **Aku — 10.40:** "T, boleh baca ini sebentar? Anggap kamu nggak tahu apa-apa soal kelompokku. Terus jelasin ke aku: menurutmu pesan ini isinya apa?"
+>
+> **T — 10.44:** "Jadi kalian bagi tugas, ada tenggat Kamis, ada evaluasi Kamis malam. Ada log kontribusi."
+>
+> **Aku — 10.46:** "Ada yang menurutmu aneh atau nggak jelas?"
+>
+> **T — 10.49:** "Yang 'bukan berarti semua pihak menganggapnya adil' itu. Aku nggak tahu siapa yang nggak setuju, dan apakah itu masih masalah atau sudah selesai."
+>
+> **Aku — 10.51:** "Menurutmu perlu dijelaskan siapa?"
+>
+> **T — 10.53:** "Nggak juga. Tapi kalau nggak dijelaskan, orang bisa nebak-nebak."
+>
+> **Aku — 10.55:** "Aku nggak bisa sebut nama, karena itu permintaan orangnya. Tapi aku bisa tulis bahwa catatan lengkapnya ada di dokumen."
+>
+> **T — 10.58:** "Itu cukup."
+
+**4 November 2026 — Pesan dikirim ke grup, 11.05.**
+
+**Analisis evidence:**
+
+Tiga hal yang terlihat dari proses verifikasi ini.
+
+Pertama, AI menemukan masalah yang benar tetapi menawarkan solusi yang salah. Kalimat "kalau ada yang keberatan, bilang ya" memang bermasalah, dan AI benar menunjuknya. Namun solusi yang ditawarkan — "diterima oleh seluruh anggota" — justru menghapus masalahnya, bukan menyelesaikannya. Yang kuperlukan bukan kalimat yang lebih halus, melainkan kanal yang berbeda.
+
+Kedua, verifikasi per orang menghasilkan perubahan yang tidak akan muncul dari verifikasi ke grup. R mengoreksi satu detail faktual (Rabu malam, bukan Rabu siang) dan satu soal penempatan. S mengubah diksi yang menurutnya terlalu formal. N menambahkan larangan kata yang bahkan tidak terpikirkan olehku maupun AI. Tidak satu pun dari tiga koreksi itu bisa muncul dari satu pesan yang dikirim ke semua orang sekaligus.
+
+Ketiga, uji pemahaman T menemukan celah yang tidak ditemukan oleh tiga orang di dalam kelompok. Mereka sudah tahu konteksnya, jadi kalimat tentang dissent terbaca jelas bagi mereka. Bagi T, kalimat itu menggantung.
+
+### 5. Feedback dan evaluasi setelah pesan dikirim
+
+**4 November 2026**
+
+> **R — 13.20:** "Sudah aku baca. Oke."
+>
+> **S — 13.34:** "Iya, cukup."
+>
+> **Aku — 13.40:** "Kalau ada yang perlu dikoreksi soal log, tulis di dokumen ya, jangan di sini."
+
+N tidak membalas di grup. Ia membalas di chat pribadi pada 13.52: "Udah aku baca. Makasih nggak bahas lagi."
+
+**Adaptasi setelah feedback:**
+
+Ketidakadaan balasan N di grup awalnya kubaca sebagai ketidaknyamanan yang belum selesai. Setelah kupikir ulang, itu justru hasil yang ia minta sendiri di rapat: hadir dalam kesepakatan tanpa harus menjadi bahan pembicaraan. Aku memutuskan untuk tidak mengejar konfirmasi publik darinya, karena mengejarnya berarti mengulang persis hal yang ia minta dihentikan.
+
+Perubahan lain: aku menambahkan satu baris di dokumen log yang menyatakan bahwa ketiadaan balasan di grup bukan berarti ketidaksetujuan, dan bahwa koreksi bisa disampaikan kapan saja lewat dokumen. Baris itu kutulis setelah membaca ulang pesanku sendiri dan menyadari bahwa "kalau ada koreksi, kirim lewat dokumen" masih bisa terbaca sebagai kewajiban untuk segera menjawab.
+
+## Risiko, privasi, dan batas peran AI
+
+### 1. Privacy review
+
+Yang dimasukkan ke ChatGPT:
+
+- Konteks umum: tugas besar kelompok, pembagian bagian, tenggat.
+- Peran yang ditulis secara abstrak: "ketua kelompok", "anggota yang paling banyak menambal pekerjaan orang lain", "anggota yang baru pertama kali menyetor".
+- Draft pesan yang belum dikirim.
+
+Yang tidak dimasukkan:
+
+- Nama, NIM, nomor telepon, atau akun media sosial siapa pun.
+- Isi chat pribadi dengan R, S, dan N.
+- Tautan dokumen bersama dan isi log kontribusi.
+- Nama mata kuliah lengkap dan identitas kelas.
+
+Kode mata kuliah sempat kusebut dalam prompt. Aku menilainya bukan informasi sensitif karena tidak mengidentifikasi orang, tetapi identitas anggota kelompok jelas tidak kumasukkan. Batas yang kupakai sederhana: AI boleh tahu situasinya, tidak boleh tahu siapa orangnya.
+
+### 2. Authority review
+
+Ada tiga otoritas berbeda dalam pesan ini, dan ketiganya bukan milikku:
+
+- **R** memegang otoritas atas isi kesepakatan. Setiap pernyataan tentang apa yang disepakati harus lewat dia, termasuk detail kecil seperti hari mulai pengerjaan bagian 4.
+- **S** memegang otoritas atas kalimat yang menyatakan keberatannya. Aku tidak boleh memperhalus atau memperkuatnya atas namanya.
+- **N** memegang otoritas atas batas yang menyangkut dirinya: kata apa yang tidak boleh muncul, dan di kanal mana topik itu boleh dibahas.
+
+AI tidak memegang satu pun dari ketiganya. AI hanya membantuku melihat bagaimana pesan itu terbaca, dan itupun harus kuperiksa ulang ke orang yang berwenang.
+
+### 3. Audit risiko AI
+
+| Risiko AI | Bentuk risiko dalam pengalaman | Mitigasi |
+|---|---|---|
+| Hallucination | AI bisa mengarang detail kesepakatan yang tidak pernah dibahas di rapat | Semua isi diambil dari catatan rapat dan diverifikasi ke R |
+| Overclaim | AI menawarkan kalimat "diterima oleh seluruh anggota", padahal S menyatakan sebaliknya | Kalimat ditolak; diganti catatan bahwa pembagian ini bukan berarti adil bagi semua |
+| Smoothing / penghalusan dissent | AI cenderung membuat keberatan terdengar seperti hal yang sudah selesai | Kalimat dissent dikirim ke S untuk disetujui kata per kata |
+| Loss of context | AI tidak tahu bahwa N meminta topik itu tidak dibahas di grup | Arahan kanal koreksi ditentukan oleh N, bukan oleh saran AI |
+| Authority error | Saran AI bisa terbaca sebagai keputusan kelompok | Draft diberi label jelas sebagai bahan evaluasi, bukan hasil kesepakatan |
+| Dependency | Terlalu mengandalkan AI bisa membuatku melewatkan pengecekan ke R | Verifikasi ke R dilakukan sebelum dan sesudah revisi |
+| Privacy leakage | Identitas anggota bisa ikut masuk ke prompt | Peran ditulis abstrak; nama, NIM, dan isi chat pribadi tidak disertakan |
+| Loss of authenticity | Pesan bisa terdengar seperti pengumuman resmi, bukan gaya bicara kelompok | Diksi disesuaikan setelah S menyebut satu kata terasa terlalu formal |
+| Tone mismatch | Nada yang pas untuk dokumen belum tentu pas untuk grup WhatsApp | Pesan dipecah: daftar singkat untuk grup, catatan lengkap untuk dokumen |
+
+### 4. Alasan tidak menggunakan lebih banyak AI
+
+Aku tidak menyerahkan seluruh proses komunikasi kepada AI karena masalah dalam pesan ini bukan masalah kalimat, melainkan masalah hubungan.
+
+AI bisa menunjukkan bahwa satu kalimat berpotensi terbaca sebagai menyalahkan. AI tidak bisa tahu bahwa N akan membaca namanya sebagai baris pertama daftar tugas dan merasa sedang dibandingkan. AI juga tidak bisa tahu bahwa S butuh kalimatnya sendiri, bukan kalimat yang lebih halus versi orang lain.
+
+Aku juga tidak menggunakan AI untuk:
+
+- Menentukan isi kesepakatan atau tenggat.
+- Menilai besar kontribusi anggota, dalam bentuk persentase atau peringkat.
+- Merumuskan keberatan S atas namanya.
+- Memutuskan di kanal mana topik boleh dibahas.
+- Menggantikan pengecekan ke R sebagai pemegang otoritas isi.
+- Menggantikan pembaca uji yang benar-benar tidak tahu konteksnya.
+
+Menurutku, penggunaan AI yang terbatas di sini justru yang membuat pesannya bisa diterima. Kalau aku membiarkan AI menulis versi final, hasilnya mungkin lebih rapi — dan justru karena lebih rapi, dissent S akan terlihat seperti sudah selesai.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & Character** | Empat pihak dengan otoritas berbeda atas bagian pesan yang berbeda: R atas isi, S atas kalimat keberatannya, N atas batas dan kanalnya, aku atas penyusunan. Aku penyusun, bukan pemilik isi — dan pesan ini hanya bisa benar kalau tiap orang mengecek bagiannya sendiri. |
+| **Objective & State** | Tujuannya mencatat kesepakatan tanpa menghapus dissent dan tanpa membuka kembali topik yang diminta ditutup. State-nya rumit: satu pihak butuh kepastian tertulis, satu pihak butuh keberatannya terlihat, satu pihak butuh tidak terlihat. Ketiganya harus muat dalam satu pesan. |
+| **Repertoire & Language** | ChatGPT dipakai sebagai Mirror untuk melihat pesan dari tiga sudut pembaca, dan sebagai Coach untuk alternatif kalimat netral. Yang dipertahankan dari AI hanya diagnosisnya; solusinya ditolak karena menghapus dissent. Repertoire manusianya: pemisahan kanal (grup vs dokumen), verifikasi per orang, dan uji pemahaman oleh pembaca luar. |
+| **Response & Adaptation** | Adaptasi terjadi tiga kali: menolak klaim "diterima seluruh anggota", memindahkan ruang koreksi dari grup ke dokumen setelah N memintanya, dan menambahkan penunjuk ke dokumen setelah T menyebut kalimat dissent menggantung. Ketiganya berasal dari manusia, bukan dari AI. |
+| **Agreement, Action & Relationship** | Kesepakatan tercatat dengan tenggat per orang dan titik evaluasi; dissent S tercatat dalam kalimat yang ia setujui sendiri; batas N dihormati dengan tidak membahas topik itu di grup. Hubungan dengan S membaik karena kalimatnya dipakai hampir apa adanya; hubungan dengan N tetap hati-hati, dan justru kehati-hatian itu yang dijaga. |
+
+## Penggunaan AI
+
+ChatGPT digunakan satu kali, pada tahap evaluasi draft, sebelum pesan diverifikasi ke siapa pun.
+
+Peran AI dibatasi pada:
+
+- Mengidentifikasi kalimat yang berpotensi terbaca sebagai menyalahkan, sebagai klaim bahwa semua setuju, atau sebagai penilaian kinerja.
+- Membantu melihat draft dari tiga sudut pembaca yang berbeda kepentingan.
+- Memberikan alternatif kalimat netral sebagai bahan pertimbangan.
+
+Prompt yang digunakan adalah prompt asli dan memuat batasan eksplisit: jangan menambahkan fakta tentang siapa mengerjakan apa, jangan membuat persentase kontribusi, jangan menyimpulkan bahwa pembagian ini adil.
+
+Output AI tidak dipakai langsung. Satu sarannya diterima sebagai diagnosis, satu sarannya ditolak karena justru menghapus dissent, dan satu sarannya (persentase kontribusi) ditolak karena tidak ada dasar faktual. Keputusan akhir, verifikasi isi, dan penentuan kanal komunikasi tetap dilakukan oleh manusia.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+
+1. **R — Ketua kelompok:** Mengoreksi detail pelaksanaan (bagian 4 mulai Rabu malam, bukan Rabu siang) dan meminta catatan dissent diletakkan di bagian akhir, bukan pembuka, agar kelompok tidak terkesan tidak solid.
+2. **S — Anggota paling produktif:** Mengganti diksi "keberatan" yang menurutnya terlalu formal, dan menegaskan inti yang ingin dicatat: kontribusi dicatat apa adanya, bukan dibuat terlihat seimbang.
+3. **N — Anggota yang tertinggal:** Melarang kata "menyusul" dan "tertinggal", serta meminta koreksi tidak diarahkan ke grup.
+4. **T — Pembaca di luar konteks:** Menunjukkan bahwa kalimat tentang dissent menggantung tanpa penjelasan siapa dan apakah masih berlanjut.
+
+**Adaptation / replay:**
+
+Setelah feedback, aku menambahkan penunjuk ke dokumen pada kalimat dissent, dan menambahkan satu baris di log yang menyatakan bahwa ketiadaan balasan di grup bukan berarti ketidaksetujuan.
+
+Pada Kamis, 6 November 2026 pukul 20.00, titik evaluasi berlangsung sesuai kesepakatan. Log kontribusi diperbarui pada malam yang sama, dan bagian yang belum selesai dicatat sebagai belum selesai, bukan dihapus.
+
+**Next practice:**
+
+Pada komunikasi tertulis berikutnya, aku akan menerapkan urutan yang sama: susun draft, minta AI membaca dari sudut pandang tiap penerima, lalu verifikasi bagian yang menyangkut tiap orang kepada orang itu sendiri sebelum pesan dikirim.
+
+Aku juga akan lebih berhati-hati terhadap saran AI yang membuat pesan terasa lebih selesai daripada kenyataannya. Kalimat yang menghapus dissent bukan kalimat yang lebih baik, hanya kalimat yang lebih rapi.
+
+## Tindak Lanjut
+
+**Waktu:** 10 November 2026, pukul 09.20–14.40.
+
+Laporan IF2040 sudah dikumpulkan pada 6 November, dan dua hari setelahnya dosen mengembalikan catatan revisi. Ada tiga hal yang diminta: kamus data disamakan dengan DDL yang benar-benar dijalankan, penjelasan normalisasi untuk satu tabel dilengkapi, dan format daftar pustaka dirapikan. R meminta aku menyusun catatan revisi sekaligus pesan ringkasannya untuk grup.
+
+Kali ini aku mengubah urutannya. Pada siklus sebelumnya, aku menyusun draft lebih dulu, baru memeriksa apakah isinya benar. Urutan itu yang membuat kalimat tentang dissent hampir hilang. Untuk catatan revisi, aku memastikan dulu apa yang benar-benar sudah diperbaiki dan apa yang belum, baru menyusun kalimatnya.
+
+### 1. Konfirmasi isi sebelum menyusun kalimat
+
+10 November 2026 · Chat pribadi dengan R dan S
+
+> **Aku — 09.20:** "R, sebelum aku bikin catatan revisi, aku mau pastiin dulu apa yang sudah diperbaiki dan apa yang belum. Aku nggak mau nulis 'sudah diperbaiki' untuk hal yang cuma dijelaskan."
+>
+> **R — 09.24:** "Yang kamus data sama DDL sudah. Yang normalisasi belum, S baru mau ngerjain."
+>
+> **Aku — 09.26:** "Berarti di catatan revisi, normalisasi ditulis sebagai apa?"
+>
+> **R — 09.28:** "Ditulis apa adanya. Kita jelaskan kenapa tabel itu diperlakukan begitu, bukan pura-pura sudah 3NF sempurna."
+>
+> **Aku — 09.30:** "Oke. Aku tanya S dulu soal klaim teknisnya, soalnya itu bagian dia."
+
+> **Aku — 09.34:** "S, untuk catatan revisi, kalimat soal normalisasi aku ambil dari kamu ya. Aku nggak mau salah jelasin."
+>
+> **S — 09.41:** "Tabel peminjaman itu sebenarnya udah 3NF, cuma penjelasannya belum ada di laporan. Jadi bukan diperbaiki, tapi dilengkapi."
+>
+> **Aku — 09.43:** "Boleh aku tulis: 'penjelasan normalisasi tabel peminjaman dilengkapi, struktur tabel tidak berubah'?"
+>
+> **S — 09.45:** "Iya. Itu tepat."
+>
+> **Aku — 09.47:** "Makasih. Aku juga mau tanya: daftar pustaka siapa yang pegang?"
+>
+> **S — 09.49:** "N. Dia yang ngerjain dari awal."
+
+### 2. Menguji draft dengan pembaca di luar konteks
+
+10 November 2026 · Chat pribadi dengan T
+
+> **Aku — 11.15:** "T, baca lagi boleh? Kali ini catatan revisi buat dosen. Anggap kamu yang ngoreksi. Menurutmu, dari tulisan ini, apa yang sudah diperbaiki dan apa yang belum?"
+>
+> **T — 11.22:** "Yang kamus data jelas sudah. Yang normalisasi aku bingung: ini sudah diperbaiki atau cuma dijelaskan?"
+>
+> **Aku — 11.24:** "Nah, itu masalahnya. Harusnya kebaca bedanya."
+>
+> **T — 11.26:** "Kalau aku sih bakal tanya. Mending dipisah: yang diperbaiki, yang dilengkapi penjelasannya, yang belum dikerjakan."
+>
+> **Aku — 11.28:** "Berarti tiga kolom, bukan satu daftar."
+>
+> **T — 11.30:** "Iya. Biar nggak kelihatan semuanya beres."
+
+### 3. Mengevaluasi saran AI dan memeriksa kebenarannya
+
+10 November 2026 · Chat pribadi dengan R
+
+> **Aku — 12.05:** "Aku minta ChatGPT baca draft catatan revisinya. Sarannya: pakai kalimat 'seluruh catatan dari dosen telah ditindaklanjuti' biar ringkas dan terdengar tuntas."
+>
+> **R — 12.08:** "Tapi kan normalisasi belum dikerjain."
+>
+> **Aku — 12.09:** "Iya. Itu sebabnya aku nggak pakai. Kalimatnya bikin catatan kita kelihatan lebih selesai dari kenyataannya."
+>
+> **R — 12.11:** "Jangan dipakai. Mending kita kelihatan belum selesai tapi jujur."
+>
+> **Aku — 12.12:** "Setuju. Aku juga nolak saran lain: AI nyaranin nambahin persentase kemiripan sama laporan sebelumnya. Nggak ada datanya."
+>
+> **R — 12.14:** "Nggak usah. Nggak ada yang minta."
+
+### 4. Verifikasi bagian yang menyangkut orang lain
+
+10 November 2026 · Chat pribadi dengan N
+
+> **Aku — 13.10:** "N, di catatan revisi ada bagian daftar pustaka yang kamu pegang. Aku tulis: 'format daftar pustaka disesuaikan dengan pedoman sitasi, isi referensi tidak berubah.' Betul?"
+>
+> **N — 13.18:** "Betul. Aku cuma rapihin format, referensinya sama."
+>
+> **Aku — 13.19:** "Aku nggak akan nulis apa-apa soal yang kemarin."
+>
+> **N — 13.21:** "Makasih. Boleh aku lihat versi lengkapnya sebelum dikirim?"
+>
+> **Aku — 13.22:** "Boleh, aku kirim di dokumen yang sama, bukan di grup."
+
+### 5. Hasil revisi dan persetujuan sebelum dikirim
+
+10 November 2026 · Grup WhatsApp kelompok
+
+> **Aku — 14.20:** "Catatan revisi sudah aku susun jadi tiga bagian: yang diperbaiki, yang dilengkapi penjelasannya, dan yang belum dikerjakan. Versi lengkapnya di dokumen. Ringkasannya:
+>
+> 1. Diperbaiki: kamus data disamakan dengan DDL yang dijalankan (R)
+> 2. Dilengkapi penjelasannya: normalisasi tabel peminjaman — struktur tidak berubah (S)
+> 3. Dirapikan: format daftar pustaka, isi referensi tetap (N)
+>
+> Satu hal yang belum: penjelasan normalisasi baru akan masuk setelah S selesai, jadi di catatan ini ditulis sebagai belum dikerjakan, bukan sebagai selesai."
+>
+> **R — 14.26:** "Sesuai."
+>
+> **S — 14.31:** "Oke. Nanti aku kabari kalau penjelasannya sudah masuk."
+>
+> **N — 14.34:** "Sudah aku baca. Oke."
+>
+> **Aku — 14.40:** "Kalau ada koreksi, tulis di dokumen ya."
+
+### Analisis Tindak Lanjut
+
+Pesan terakhir di grup hanya empat baris, tetapi di belakangnya ada lima pengecekan yang tidak terlihat: konfirmasi ke R soal status tiap butir, konfirmasi ke S soal klaim teknis, uji pemahaman oleh T, penolakan dua saran AI, dan pengecekan bagian N oleh N sendiri.
+
+Yang berubah dari siklus sebelumnya bukan penggunaan AI-nya, melainkan urutannya:
+
+1. **Isi dikonfirmasi sebelum kalimat disusun.** Pada siklus pertama, draft sudah jadi sebelum aku tahu pasti apa yang benar. Kali ini aku tahu lebih dulu mana yang selesai dan mana yang belum, sehingga tidak ada kalimat yang harus ditarik kembali.
+2. **Status dibedakan, bukan disamaratakan.** Tiga kategori — diperbaiki, dilengkapi penjelasannya, belum dikerjakan — membuat catatan tidak bisa dibaca sebagai "semua beres". Ini pelajaran langsung dari kalimat "diterima oleh seluruh anggota" yang ditawarkan AI di siklus pertama.
+3. **Saran AI yang membuat hasil terlihat lebih tuntas ditolak.** Kalimat "seluruh catatan telah ditindaklanjuti" secara harfiah salah, dan itulah bentuk kesalahan yang paling mudah lolos karena terdengar profesional.
+4. **Klaim teknis diverifikasi ke pemiliknya.** Kalimat soal normalisasi bukan hasil pemahamanku sendiri; S yang menentukan bahwa tabel itu "dilengkapi penjelasannya", bukan "diperbaiki". Perbedaan satu kata itu mengubah kesan pembaca terhadap pekerjaan kelompok.
+5. **Kanal dipisah sejak awal.** Ringkasan di grup, rincian di dokumen, koreksi lewat dokumen. N tidak perlu meminta dua kali seperti sebelumnya.
+6. **Pembaca uji dipakai sebelum, bukan sesudah.** T membaca draft jam 11.15, bukan setelah pesan terkirim. Perubahan dari satu daftar menjadi tiga kategori terjadi karena ia bilang bingung membedakan "diperbaiki" dan "dijelaskan".
+
+### Adaptation dan Next Practice
+
+Perubahan paling terasa ada pada hubungan dengan N. Pada siklus pertama, ia meminta topik pembagian kontribusi tidak dibahas lagi di grup, dan aku memenuhinya dengan cara menghindari topik itu sepenuhnya. Di siklus ini, ia menyetor bagiannya tepat waktu, mengecek sendiri kalimat yang menyangkut dirinya, dan membalas di grup dengan "Oke" — hal yang tidak ia lakukan sebelumnya. Aku tidak tahu pasti apakah itu karena prosesnya berubah atau karena keadaannya memang berbeda, tetapi aku mencatat bahwa tidak membahas sesuatu bukan sama dengan tidak mengakuinya.
+
+Untuk komunikasi berikutnya, aku akan mempertahankan urutan ini:
+
+1. **Pastikan status sebenarnya lebih dulu.** Apa yang selesai, apa yang belum, siapa yang berwenang menyatakannya.
+2. **Pisahkan kategori status dalam tulisan.** Hindari satu daftar yang mencampur pekerjaan selesai dan pekerjaan yang baru dijelaskan.
+3. **Minta pemilik klaim memeriksa kalimatnya.** Terutama untuk pernyataan teknis dan pernyataan tentang diri orang lain.
+4. **Uji draft dengan orang yang tidak punya kepentingan.** Pembaca di dalam kelompok sudah tahu konteksnya, jadi mereka tidak bisa menemukan bagian yang menggantung.
+5. **Curigai saran AI yang membuat hasil terlihat lebih rapi.** Kalimat yang lebih halus belum tentu lebih benar.
+6. **Tentukan kanal sebelum mengirim, bukan setelah ada yang keberatan.**
+
+**Pembelajaran utama:** Pada siklus pertama, AI membantuku melihat bahwa pesanku bermasalah, tetapi solusi yang ia tawarkan menghapus masalahnya. Pada siklus kedua, aku memakai AI untuk hal yang sama, dengan hasil yang lebih terkendali karena urutan kerjanya sudah benar: kebenaran isi lebih dulu, kejelasan penyampaian setelahnya, dan hubungan dengan penerima sebagai pertimbangan yang tidak diserahkan ke AI.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membedakan otoritas R atas isi, S atas kalimat keberatannya, N atas batas dan kanal, serta posisiku sebagai penyusun yang tidak memiliki isi pesan. |
+| Objective & State | 4 | Menetapkan tujuan yang memuat tiga kebutuhan yang saling bertegangan: kepastian tertulis, dissent yang terlihat, dan batas yang dihormati. |
+| Repertoire, Language & AI | 4 | Prompt asli dengan batasan eksplisit; diagnosis AI diterima, solusinya ditolak karena menghapus dissent; diksi disesuaikan setelah S mengoreksi. |
+| Response & Adaptation | 4 | Adaptasi berlapis: menolak klaim "diterima seluruh anggota", memindahkan kanal koreksi setelah N memintanya, dan memperjelas kalimat dissent setelah T menunjukkan celahnya. Pada Tindak Lanjut 10 November, urutan kerja diubah atas inisiatif sendiri — isi dikonfirmasi sebelum kalimat disusun, status dibedakan menjadi tiga kategori, dan pembaca uji dipakai sebelum pesan dikirim, bukan sesudah. |
+| Agreement, Action & Relationship | 3 | Kesepakatan tercatat dengan tenggat dan titik evaluasi; dissent S memakai kalimat yang ia setujui sendiri; batas N dihormati. Hubungan dengan N membaik pada siklus kedua, tetapi pemulihannya belum bisa dipastikan berasal dari perubahan proses. |
+
+**Total: 19 / 20 — Lanjut.**
+
+::: {.assessor-only}
+## Assessment dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-{{< include ../includes/evidence-template.md >}}

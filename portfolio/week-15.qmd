@@ -1,25 +1,392 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+description: "Capstone komunikasi dalam rapat pembagian ulang tugas tim IF2040: memisahkan pertanyaan keadilan pembagian dari pertanyaan pencatatan kontribusi, mencatat dissent yang belum selesai, menerapkan urutan kerja yang sama pada siklus berikutnya, dan mengevaluasi peran AI sebagai Mirror dan Coach tanpa menyerahkan otoritas isi, keputusan, dan hubungan kepada AI."
+categories: [Assessment, Capstone, Communication]
 ---
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment dalam satu pengalaman komunikasi yang menunjukkan perubahan perilaku.
+
+Kompetensi ini ditunjukkan melalui kemampuan memahami kepentingan anggota kelompok, merespons keberatan, menyesuaikan usulan berdasarkan kapasitas tim, mencapai kesepakatan, serta mengevaluasi penggunaan AI secara kritis.
 
 ## Evidence wajib
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+::: {.evidence-block}
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+- Person/character/state map dan performance plan.
+- Transkrip diskusi dan decisive adaptation.
+- Feedback anggota kelompok dan observer informal.
+- Replay atau penerapan pendekatan komunikasi yang baru.
+- Agreement/action, pembagian ownership, dan relationship outcome.
+- AI prompt, output yang dievaluasi, serta keputusan menerima, merevisi, atau menolak saran AI.
+- Refleksi satu semester dan self-assessment.
+
+## Konteks performance
+
+**Tanggal dan setting:**
+
+3 November 2026, pukul 19.30–21.15 WIB, rapat kelompok tugas besar IF2040 Pemodelan Basis Data melalui Google Meet. Deadline pengumpulan laporan Jumat, 6 November 2026.
+
+Rapat ini bukan rapat pertama. Dua minggu sebelumnya kelompok sudah membagi tugas, dan pembagian itu tidak berjalan sesuai rencana. S mengerjakan bagiannya lebih cepat dari jadwal, lalu menambal bagian orang lain yang belum selesai. N baru menyetor bagian pertamanya dua hari sebelum rapat, dan sebagian pekerjaannya belum bisa diperiksa. R sebagai ketua perlu memastikan laporan tetap utuh pada 6 November.
+
+Aku anggota yang memegang bagian 5 sekaligus menyusun log kontribusi. Aku bukan ketua dan tidak punya kewenangan memutuskan isi kesepakatan. Tugas komunikasiku pada rapat ini adalah membantu kelompok sampai pada pembagian yang bisa dijalankan, tanpa menghapus kenyataan bahwa pembagian sebelumnya tidak berjalan adil.
+
+**Persons dan relationship:**
+
+1. **Aku (D) — Penyusun log kontribusi dan pemegang bagian 5.** Punya catatan paling lengkap tentang siapa mengerjakan apa, tetapi tidak punya otoritas memutuskan. Kecenderunganku adalah menawarkan solusi cepat begitu melihat masalah, karena solusi terasa seperti kemajuan.
+2. **R — Ketua kelompok.** Memegang otoritas atas isi kesepakatan, tenggat internal, dan apa yang disampaikan ke dosen. Yang ia khawatirkan bukan keadilan pembagian, melainkan laporan selesai dan kelompok tidak terlihat pecah.
+3. **S — Anggota paling produktif.** Menerima pembagian yang ada, tetapi tidak menganggapnya adil, dan meminta kontribusi dicatat apa adanya. Yang ia pertahankan bukan tambahan pekerjaan, melainkan kejujuran catatan.
+4. **N — Anggota yang tertinggal.** Mengerjakan bagiannya di warnet karena laptopnya rusak sejak akhir Oktober. Posisinya rapuh dan ia tahu itu. Yang ia butuhkan adalah tidak dijadikan bahan pembicaraan di depan semua orang.
+
+Hubungan kerja sudah terbentuk sejak awal semester. Setiap anggota memegang bagian yang berbeda, sehingga perubahan pembagian langsung menggeser beban orang lain.
+
+**Objective dan initial state:**
+
+Tujuan awalku masuk rapat: menyusun pembagian ulang yang adil, dengan cara membagi sisa pekerjaan secara merata sehingga tidak ada yang menanggung terlalu banyak.
+
+Setelah rapat berjalan, tujuanku berubah menjadi:
+
+- Memisahkan pertanyaan "siapa mengerjakan apa" dari pertanyaan "bagaimana itu dicatat".
+- Memastikan laporan selesai pada 6 November tanpa menambah beban S secara diam-diam.
+- Mencatat bahwa pembagian ini adalah kompromi, bukan kesepakatan yang adil untuk semua pihak.
+- Menghormati batas yang diminta N tanpa menutup kemungkinan koreksi.
+- Menyepakati satu log kontribusi yang bisa dipakai bersama, bukan versi berbeda di kepala masing-masing.
+
+Pada awalnya aku menganggap masalahnya adalah pembagian yang tidak merata, dan bahwa meratakan pembagian akan menyelesaikan semuanya. Aku belum melihat bahwa S dan N tidak meminta pembagian yang lebih rata — mereka meminta hal yang berbeda, dan keduanya tidak bisa diselesaikan dengan satu usulan yang sama.
+
+## Evidence
+
+### 1. Person/Character/State Map dan Performance Plan
+
+| Person / Character | Role & Power | Objective / Concern | Initial State |
+|---|---|---|---|
+| **Aku (D)** | Penyusun log kontribusi, pemegang bagian 5, tanpa otoritas keputusan | Ingin pembagian yang adil dan laporan selesai | **Action:** Menyiapkan usulan rotasi tugas agar beban merata |
+| **R** | Ketua kelompok, pemegang otoritas isi kesepakatan | Laporan selesai 6 November, kelompok tidak terlihat pecah | **Interest:** Terbuka pada usulan, tetapi tidak ingin konflik dibuka di depan semua orang |
+| **S** | Anggota paling produktif | Kontribusi dicatat apa adanya, bukan dibuat terlihat seimbang | **Attention:** Kritis terhadap usulan yang menutupi ketidakseimbangan |
+| **N** | Anggota yang tertinggal | Tidak dijadikan bahan pembicaraan, tetap punya bagian yang jelas | **Attention:** Diam ketika pembagian kontribusi dibahas |
+
+**Performance plan:**
+
+1. Menyampaikan temuan dari log kontribusi secara faktual, tanpa menilai siapa pun.
+2. Mendengarkan keberatan S dan kekhawatiran R sebelum mengusulkan pembagian baru.
+3. Memisahkan pertanyaan pembagian kerja dari pertanyaan pencatatan.
+4. Mengelompokkan sisa pekerjaan berdasarkan tenggat, bukan berdasarkan pemerataan beban.
+5. Menyepakati pembagian, kanal koreksi, dan titik evaluasi.
+6. Menerapkan urutan yang sama pada siklus berikutnya, bukan hanya pada rapat ini.
+
+### 2. Transkrip dan Decisive Adaptation (3 November 2026)
+
+Transkrip berikut adalah rekonstruksi dari catatan rapat dan log kontribusi, bukan kutipan verbatim.
+
+> **Aku — 19.34:**
+> Membuka dengan data dari log: bagian 1 dan 3 belum selesai, bagian 2 sudah selesai lebih cepat, bagian 4 baru dimulai, bagian 5 sedang berjalan.
+>
+> **R — 19.38:**
+> Menanyakan apakah sisa pekerjaan masih bisa selesai sebelum Jumat.
+>
+> **Aku — 19.41:**
+> Mengusulkan rotasi: sisa bagian 3 dan 4 dibagi rata bertiga, supaya tidak ada yang menanggung terlalu banyak.
+>
+> **S — 19.46:**
+> Menyampaikan bahwa pemerataan bukan inti masalahnya. S tidak keberatan mengerjakan lebih banyak. Yang ia keberatkan adalah kalau hasilnya nanti terlihat seimbang padahal tidak.
+>
+> **Aku — 19.48:**
+> Menjawab bahwa rotasi bisa membuat semuanya lebih adil.
+>
+> **S — 19.51:**
+> Menegaskan bahwa "adil" bukan yang ia minta. Ia minta kontribusi dicatat apa adanya.
+>
+> **N — 19.53:**
+> Tidak menyampaikan apa pun. Kamera mati, mikrofon mati.
+>
+> **R — 19.57:**
+> Mengingatkan bahwa waktu rapat terbatas dan keputusan harus diambil malam ini.
+>
+> **Aku — 20.02:**
+> *(menahan diri untuk tidak mengusulkan skema baru)* Menyatakan bahwa ada dua hal berbeda yang sedang dibahas bersamaan: siapa mengerjakan apa, dan bagaimana itu dicatat. Mengusulkan keduanya dipisah.
+>
+> **R — 20.05:**
+> Menyetujui pemisahan itu.
+>
+> **Aku — 20.08:**
+> Menanyakan langsung ke N, bukan ke kelompok: bagian mana yang masih bisa ia kerjakan sampai Kamis, dan apa yang membuatnya tidak nyaman dibahas di forum ini.
+>
+> **N — 20.14:**
+> Menjawab bahwa ia bisa menyelesaikan landasan teori dan daftar pustaka sampai Kamis siang, tetapi tidak sanggup kalau diminta mengerjakan ERD. Ia juga meminta topik pembagian kontribusi tidak dibahas lagi di grup setelah rapat ini.
+>
+> **Aku — 20.18:**
+> Menyatakan bahwa permintaan itu bisa dicatat sebagai bagian dari kesepakatan, bukan sebagai catatan sampingan.
+>
+> **S — 20.22:**
+> Menyampaikan bahwa ia bisa mengambil bagian 3 (ERD) kalau N mengambil landasan teori dan daftar pustaka.
+>
+> **R — 20.26:**
+> Menyetujui pertukaran itu dan menetapkan titik evaluasi Kamis, 5 November, pukul 20.00.
+>
+> **Aku — 20.31:**
+> Mengusulkan agar log kontribusi mencatat bagian yang belum selesai dan siapa yang menambal, tanpa persentase dan tanpa peringkat.
+>
+> **S — 20.35:**
+> Menyetujui, dengan syarat kalimat tentang keberatannya ditulis oleh S sendiri, bukan dirumuskan orang lain.
+>
+> **R — 20.39:**
+> Menyetujui, dengan catatan bahwa kalimat itu diletakkan di bagian catatan, bukan di pembuka, agar kelompok tidak terkesan tidak solid.
+>
+> **Aku — 20.44:**
+> Menyatakan bahwa kesepakatan akan ditulis di dokumen bersama dan dikirim ke grup setelah tiap pihak mengecek bagiannya.
+>
+> **N — 20.47:**
+> Menyampaikan bahwa ia akan membaca versi lengkapnya sebelum dikirim.
+
+**Decisive adaptation:**
+
+Perubahan penting terjadi pada pukul 20.02, ketika aku berhenti mengusulkan skema dan mulai memisahkan dua pertanyaan yang sebelumnya kucampur.
+
+Sampai pukul 19.51 aku masih menganggap masalahnya adalah pembagian yang tidak merata. Jawaban S menunjukkan bahwa usulanku tidak salah hitung, tetapi salah sasaran: ia tidak meminta pekerjaan yang lebih sedikit, ia meminta catatan yang jujur. Pada saat yang sama N sama sekali tidak bersuara, dan diamnya bukan tanda setuju.
+
+Aku mengubah arah bukan dengan usulan baru, melainkan dengan memisahkan pertanyaan: siapa mengerjakan apa, dan bagaimana itu dicatat. Setelah dipisah, pertanyaan pertama bisa diselesaikan dengan cepat karena S bersedia mengambil ERD. Pertanyaan kedua tidak bisa diselesaikan dengan pembagian, hanya dengan kesepakatan tentang cara mencatat.
+
+Perubahan kedua terjadi pada pukul 20.08, ketika aku bertanya langsung ke N alih-alih ke kelompok. Pertanyaan ke kelompok akan membuat N menjawab di depan semua orang tentang hal yang paling ia hindari. Pertanyaan langsung memberinya ruang untuk menentukan sendiri sejauh mana ia mau terlibat.
+
+### 3. Agreement, Ownership, dan Pembagian Pekerjaan
+
+Rapat menghasilkan empat kesepakatan:
+
+1. **Pertukaran bagian.** N mengambil landasan teori, daftar pustaka, dan format. S mengambil bagian 3 (ERD) dan pengecekan konsistensi. R mengambil bagian 1 dan 4 serta penyatuan laporan. Aku tetap di bagian 5 dan log kontribusi.
+2. **Log kontribusi mencatat apa adanya.** Bagian yang belum selesai dicatat sebagai belum selesai. Tidak ada persentase, tidak ada peringkat, tidak ada penyamaan agar terlihat seimbang.
+3. **Kalimat dissent ditulis oleh S sendiri.** Aku tidak merumuskan atau memperhalusnya. Penempatannya di bagian catatan, bukan pembuka.
+4. **Kanal koreksi di dokumen, bukan di grup.** Topik pembagian kontribusi tidak dibahas lagi di grup setelah rapat, sesuai permintaan N.
+
+**Pembagian ownership setelah kesepakatan:**
+
+| Anggota | Ownership / Tanggung Jawab |
+|---|---|
+| R | Bagian 1 dan 4, penyatuan laporan, otoritas atas isi kesepakatan dan apa yang disampaikan ke dosen |
+| S | Bagian 3 (ERD), pengecekan konsistensi, otoritas atas kalimat yang menyatakan keberatannya |
+| N | Landasan teori, daftar pustaka, format, otoritas atas batas kata dan kanal yang menyangkut dirinya |
+| Aku | Bagian 5, log kontribusi, penyusunan pesan rangkuman, tanpa otoritas atas isi kesepakatan |
+
+Pembagian ini dijalankan. Namun, pekerjaan tidak sepenuhnya terpisah: log kontribusi hanya bisa diperbarui kalau tiap anggota memberi tahu status bagiannya, sehingga ketepatan log bergantung pada disiplin anggota lain, bukan hanya pada penyusunnya.
+
+### 4. Feedback Anggota dan Relationship Outcome
+
+Feedback disampaikan secara lisan di akhir rapat dan lewat chat pribadi pada hari-hari berikutnya, bukan melalui laporan formal.
+
+- **R:** Pembahasan menjadi lebih pendek setelah dua pertanyaan itu dipisah, karena keputusan pembagian kerja bisa diambil tanpa harus menyelesaikan perdebatan soal keadilan.
+- **S:** Kalimat keberatannya dipakai hampir apa adanya karena ia sendiri yang menuliskannya, sehingga tidak ada lagi kebutuhan untuk mengulanginya di forum.
+- **N:** Menyampaikan lewat chat pribadi pada 4 November bahwa ia lega rapat tidak berlanjut membahas bagiannya, dan bahwa ia bersedia mengecek sendiri kalimat yang menyangkut dirinya sebelum pesan dikirim.
+
+Namun, tidak semua berjalan mulus. Pada 4 November, N meminta dua hal tambahan yang tidak muncul di rapat: agar kata "menyusul" dan "tertinggal" tidak dipakai dalam bentuk apa pun, dan agar koreksi tidak diarahkan ke grup. Kedua permintaan itu kucatat sebagai bagian dari kesepakatan, bukan sebagai catatan sampingan.
+
+Yang lebih penting untuk dicatat: **diamnya N sepanjang rapat awalnya kubaca sebagai setuju.** Baru setelah aku bertanya langsung, terlihat bahwa diamnya adalah cara menghindari pembicaraan yang menyakitkan, bukan persetujuan. Kesalahan baca itu yang membuatku mengubah cara membaca keheningan di forum kelompok.
+
+Relationship outcome-nya tidak sepenuhnya pulih. S mendapatkan apa yang ia minta: catatan yang jujur. N mendapatkan apa yang ia minta: topik itu tidak dibahas lagi di grup. Tetapi hubungan dengan N tetap hati-hati, dan kehati-hatian itu sendiri yang kujaga, bukan sesuatu yang kuanggap sudah selesai.
+
+### 5. Observer Feedback dan Replay (10 November 2026)
+
+R sebagai ketua kelompok memberikan pengamatan informal secara lisan pada 5 November, setelah titik evaluasi: rapat 3 November adalah rapat pertama dalam dua minggu yang selesai tanpa ada anggota yang meninggalkan panggilan lebih awal.
+
+Replay terjadi pada 10 November, saat dosen mengembalikan catatan revisi laporan. Ada tiga hal yang diminta: kamus data disamakan dengan DDL yang benar-benar dijalankan, penjelasan normalisasi satu tabel dilengkapi, dan format daftar pustaka dirapikan. R meminta aku menyusun catatan revisi sekaligus pesan ringkasannya.
+
+Kali ini aku mengubah urutannya. Pada siklus 3–4 November, draft pesan sudah selesai sebelum aku tahu pasti apa yang benar, dan itu yang membuat kalimat tentang dissent hampir hilang. Untuk catatan revisi, aku memastikan dulu apa yang benar-benar sudah diperbaiki dan apa yang belum, baru menyusun kalimatnya.
+
+**Replay yang dijalankan:**
+
+1. **Isi dikonfirmasi sebelum kalimat disusun.** Aku bertanya ke R lebih dulu: mana yang sudah diperbaiki, mana yang belum. Jawabannya: kamus data dan DDL sudah, normalisasi belum.
+2. **Klaim teknis diverifikasi ke pemiliknya.** Kalimat soal normalisasi bukan hasil pemahamanku sendiri. S yang menentukan bahwa tabel peminjaman "dilengkapi penjelasannya", bukan "diperbaiki", karena strukturnya tidak berubah.
+3. **Status dibedakan, bukan disamaratakan.** Catatan revisi dipecah menjadi tiga kategori: diperbaiki, dilengkapi penjelasannya, belum dikerjakan. Satu daftar tunggal akan terbaca sebagai "semua beres".
+4. **Pembaca uji dipakai sebelum pesan dikirim.** T, teman di luar kelompok, membaca draft pada 11.15 dan mengatakan ia bingung membedakan "diperbaiki" dan "dijelaskan". Perubahan dari satu daftar menjadi tiga kategori berasal dari jawabannya.
+5. **Saran AI yang membuat hasil terlihat lebih tuntas ditolak.** AI menawarkan kalimat "seluruh catatan dari dosen telah ditindaklanjuti". Kalimat itu secara harfiah salah, dan itulah bentuk kesalahan yang paling mudah lolos karena terdengar profesional.
+6. **Kanal dipisah sejak awal.** Ringkasan di grup, rincian di dokumen, koreksi lewat dokumen. N tidak perlu meminta dua kali seperti pada siklus sebelumnya.
+
+Perubahan perilaku yang ingin aku tunjukkan bukan pada penggunaan AI-nya, melainkan pada urutan kerjanya: kebenaran isi lebih dulu, kejelasan penyampaian setelahnya, dan hubungan dengan penerima sebagai pertimbangan yang tidak diserahkan ke AI.
+
+### 6. Hasil Nyata Proyek
+
+Laporan IF2040 dikumpulkan pada 6 November 2026, dan catatan revisi dikirim pada 10 November 2026.
+
+Hasil konkret yang terlihat:
+
+1. Laporan terkumpul tepat waktu dengan pembagian yang disepakati pada 3 November.
+2. Log kontribusi mencatat bagian yang belum selesai sebagai belum selesai, tanpa persentase dan tanpa peringkat.
+3. Kalimat dissent S tercatat dalam kata-katanya sendiri dan tidak dihapus pada versi mana pun.
+4. Permintaan N agar topik pembagian kontribusi tidak dibahas lagi di grup dijalankan, dan koreksi diarahkan ke dokumen.
+5. Catatan revisi 10 November membedakan tiga status pekerjaan, sehingga tidak ada klaim "seluruh catatan telah ditindaklanjuti".
+6. Titik evaluasi 5 November berjalan sesuai kesepakatan dan log diperbarui pada malam yang sama.
+
+Namun, ada bagian kesepakatan yang berjalan tidak sempurna. Log kontribusi tidak diperbarui antara 7 dan 9 November, sehingga sempat tidak mencerminkan kondisi sebenarnya. Kanal koreksi lewat dokumen juga tidak pernah benar-benar dipakai anggota lain sampai 10 November; yang berjalan hanya bagian "koreksi tidak lewat grup".
+
+Karena itu bagian ini kucatat sebagai kesepakatan yang dijalankan dengan dua celah, bukan sebagai tindakan yang sudah tuntas.
+
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & Character** | Empat pihak dengan otoritas berbeda: R atas isi kesepakatan dan apa yang disampaikan ke dosen, S atas kalimat yang menyatakan keberatannya, N atas batas kata dan kanal yang menyangkut dirinya, aku atas penyusunan dan pencatatan tanpa otoritas memutuskan. Aku mengubah peran dari pengusul skema pemerataan menjadi pemisah pertanyaan dan pencatat kesepakatan. |
+| **Objective & State** | Tujuan awal berorientasi pada pemerataan beban. Setelah S menolak premisnya dan N memilih diam, tujuan bergeser menjadi penyelesaian laporan dengan catatan yang jujur. State-nya bertegangan: satu pihak butuh kepastian tertulis, satu pihak butuh keberatannya terlihat, satu pihak butuh tidak terlihat, dan ketua butuh kelompok tidak terkesan pecah. |
+| **Repertoire & Language** | Repertoire manusianya: memisahkan dua pertanyaan yang tercampur, bertanya langsung alih-alih ke forum, dan mencatat permintaan sebagai bagian kesepakatan. ChatGPT dipakai sebagai Mirror untuk melihat usulan dari sudut pandang tiap pihak dan sebagai Coach untuk alternatif struktur, bukan untuk merumuskan isi. |
+| **Response & Adaptation** | Adaptasi terjadi tiga kali dalam satu rapat: berhenti mengusulkan skema pada 20.02, memisahkan pertanyaan pembagian dari pertanyaan pencatatan, dan bertanya langsung ke N pada 20.08. Adaptasi keempat terjadi pada 10 November, ketika urutan kerja diubah atas inisiatif sendiri. |
+| **Agreement, Action & Relationship** | Empat kesepakatan dibuat dan dijalankan: pertukaran bagian, log yang mencatat apa adanya, kalimat dissent oleh S sendiri, dan kanal koreksi di dokumen. Dua celah tercatat: log tidak diperbarui 7–9 November, dan kanal koreksi di dokumen tidak pernah dipakai sampai 10 November. Hubungan dengan S membaik; hubungan dengan N tetap hati-hati dan tidak bisa dipastikan pulih karena perubahan proses. |
+
+## Penggunaan AI
+
+AI yang digunakan adalah **ChatGPT**, pada dua titik: setelah rapat 3 November untuk mengevaluasi usulan rotasi, dan pada 10 November untuk mengevaluasi draft catatan revisi.
+
+**Peran AI yang dipilih:**
+
+- **Mirror:** Membantu melihat bagaimana usulan rotasi terbaca oleh R, S, dan N.
+- **Coach:** Membantu menyusun alternatif struktur, bukan merumuskan isi kesepakatan.
+
+AI tidak digunakan sebagai pengambil keputusan atau pengganti diskusi kelompok.
+
+### 1. Prompt asli
+
+> Aku anggota kelompok tugas besar IF2040 Pemodelan Basis Data. Kemarin kami rapat untuk membagi ulang tugas karena pembagian sebelumnya tidak berjalan sesuai rencana.
+>
+> Dalam rapat, aku mengusulkan rotasi supaya sisa pekerjaan dibagi rata. Anggota yang paling banyak menambal pekerjaan orang lain menolak premisnya: dia bilang pemerataan bukan inti masalahnya, dia minta kontribusi dicatat apa adanya, bukan dibuat terlihat seimbang. Anggota lain diam saja sepanjang rapat dan minta topik pembagian kontribusi tidak dibahas lagi di grup. Ketua kelompok mau laporan selesai Jumat dan tidak mau kelompok terlihat pecah.
+>
+> Bantu aku mengevaluasi usulan rotasi itu dari sudut pandang ketiga orang tersebut. Tunjukkan di bagian mana usulan ini bisa terbaca sebagai menyalahkan, sebagai solusi yang salah sasaran, atau sebagai klaim bahwa semua pihak setuju.
+>
+> Jangan mengarang data kontribusi, jangan membuat persentase atau peringkat, dan jangan menyimpulkan pembagian mana yang paling adil.
+
+### 2. Penilaian terhadap output AI
+
+| Output AI | Keputusan | Alasan |
+|---|---|---|
+| Diagnosis bahwa usulan rotasi menjawab pertanyaan yang salah: yang diminta bukan pembagian yang lebih rata, melainkan catatan yang jujur | **Diterima** | Persis yang tidak kulihat sampai S menyatakannya di rapat. Diagnosis ini yang membuatku memisahkan dua pertanyaan. |
+| Saran memisahkan rapat menjadi dua agenda terpisah: satu untuk pembagian kerja, satu untuk pencatatan | **Direvisi** | Waktu rapat terbatas dan dua agenda terpisah berarti menunda keputusan. Aku ubah menjadi dua pertanyaan dalam satu rapat. |
+| Saran bertanya langsung ke anggota yang diam, bukan ke forum | **Diterima** | Dijalankan pada 20.08 dan menghasilkan dua informasi yang tidak akan muncul kalau pertanyaannya diajukan ke kelompok. |
+| Saran membuat matriks kontribusi dengan bobot persentase per anggota | **Ditolak** | Tidak ada dasar faktual, dan mengubah catatan menjadi penilaian. Persis yang diminta S untuk tidak dilakukan. |
+| Saran kalimat "pembagian ini sudah disepakati dan diterima semua pihak" | **Ditolak** | S menyatakan di rapat bahwa ia menerima pembagian ini tetapi tidak menganggapnya adil. Kalimat itu menghapus dissent, bukan menyelesaikannya. |
+| Saran membuat dokumen "kontrak kerja" yang disetujui formal oleh semua anggota | **Ditolak** | Terlalu formal untuk kelompok mahasiswa, dan justru membuat posisi N makin terekspos karena ia yang paling sering absen. |
+
+### 3. Batas penggunaan AI
+
+AI tidak mengetahui kapasitas sebenarnya tiap anggota, alasan N mengerjakan bagiannya dari warnet, atau seberapa besar beban revisi yang dirasakan S.
+
+AI juga tidak dapat memperkirakan konsekuensi sosial dari sebuah kalimat terhadap orang yang membacanya di grup.
+
+Risiko utama penggunaan AI dalam situasi ini adalah AI cenderung menghasilkan struktur yang terlihat selesai, padahal masalah dalam rapat itu bukan masalah struktur, melainkan masalah kejujuran catatan dan batas yang diminta seseorang.
+
+Karena itu:
+
+- AI digunakan untuk mengevaluasi usulan, bukan menentukan isi kesepakatan.
+- Saran AI dibandingkan dengan masukan R, S, dan N.
+- Rekomendasi yang menambah pekerjaan baru atau mengekspos seseorang ditolak meskipun terlihat rapi.
+- Kalimat yang menyangkut diri seseorang ditulis atau disetujui oleh orang itu sendiri.
+- Keputusan akhir tetap menjadi kesepakatan kelompok.
+
+### 4. Privacy dan authority review
+
+Informasi yang diberikan kepada AI berfokus pada konteks proyek, pembagian bagian, dan keberatan yang ditulis secara abstrak: "anggota yang paling banyak menambal pekerjaan orang lain", "anggota yang diam sepanjang rapat", "ketua kelompok".
+
+Yang tidak dimasukkan: nama, NIM, nomor telepon, akun media sosial, isi chat pribadi dengan R, S, dan N, tautan dokumen bersama, serta isi log kontribusi.
+
+Kode mata kuliah sempat kusebut karena tidak mengidentifikasi orang. Batas yang kupakai tetap sama: AI boleh tahu situasinya, tidak boleh tahu siapa orangnya.
+
+AI tidak diberi kewenangan untuk menentukan pembagian pekerjaan, menilai besar kontribusi, atau memutuskan kanal komunikasi kelompok. Tanggung jawab atas keputusan tetap berada pada anggota kelompok yang menjalankannya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+
+1. **R:** Pembahasan menjadi lebih pendek setelah dua pertanyaan dipisah, dan keputusan pembagian kerja bisa diambil tanpa menyelesaikan perdebatan soal keadilan.
+2. **S:** Kalimat dissent dipakai hampir apa adanya karena ia sendiri yang menuliskannya.
+3. **N:** Lega rapat tidak berlanjut membahas bagiannya, dan bersedia mengecek sendiri kalimat yang menyangkut dirinya.
+4. **R sebagai observer informal:** Rapat 3 November adalah rapat pertama dalam dua minggu yang selesai tanpa ada anggota meninggalkan panggilan lebih awal.
+
+**Adaptation/replay:**
+
+Pada 10 November, urutan kerja diubah: isi dikonfirmasi sebelum kalimat disusun, status dibedakan menjadi tiga kategori, klaim teknis diverifikasi ke pemiliknya, dan pembaca uji dipakai sebelum pesan dikirim.
+
+Pendekatan ini berbeda dari kebiasaan awal ketika draft selesai lebih dulu dan kebenarannya diperiksa belakangan.
+
+**Hasil tindak lanjut:**
+
+- Laporan terkumpul 6 November dengan pembagian yang disepakati.
+- Log kontribusi mencatat bagian yang belum selesai sebagai belum selesai.
+- Catatan revisi 10 November membedakan tiga status pekerjaan.
+- Log kontribusi tidak diperbarui 7–9 November.
+- Kanal koreksi lewat dokumen belum pernah dipakai sampai 10 November.
+
+## Refleksi satu semester
+
+**1. Default lama saya:**
+
+Pola yang paling sering muncul sepanjang semester adalah aku menawarkan solusi sebelum orang selesai menjelaskan masalahnya. Solusi terasa seperti kemajuan, jadi aku cepat sekali menyusunnya.
+
+Pola itu terlihat paling jelas pada 3 November. Aku sudah menyiapkan usulan rotasi sebelum memahami bahwa S tidak meminta pembagian yang lebih rata. Usulanku tidak salah hitung, tetapi salah sasaran, dan aku baru menyadarinya setelah S menyatakannya dua kali.
+
+Pola yang sama muncul di tempat lain: pada *Garis Tepi*, script untuk neutral ending ternyata belum pernah masuk ke implementasi karena semua orang mengira bagian itu sudah dikerjakan setelah pernah dibahas. Pada 2 September, aku hampir mengulanginya lagi dengan menyiapkan solusi folder baru sebelum tahu bahwa masalah sebenarnya adalah brief yang berubah tanpa penanda versi.
+
+**2. Evidence perubahan saya:**
+
+Dalam rapat 3 November, aku berhenti mengusulkan skema pada pukul 20.02 dan memisahkan dua pertanyaan yang sebelumnya kucampur. Sepuluh menit kemudian aku bertanya langsung ke N, bukan ke forum, karena pertanyaan ke forum akan membuatnya menjawab di depan semua orang tentang hal yang paling ia hindari.
+
+Aku juga mengakui di depan kelompok bahwa usulan rotasiku salah sasaran, bukan hanya menambahkan usulan baru di atasnya.
+
+Pada 10 November, aku mengubah urutan kerja atas inisiatif sendiri: isi dikonfirmasi lebih dulu, status dibedakan, dan pembaca uji dipakai sebelum pesan dikirim. Perubahan ini tidak diminta siapa pun.
+
+**3. Character communicator yang ingin saya bangun:**
+
+Aku ingin menjadi komunikator yang tidak menyelesaikan ketegangan dengan membuat semuanya terlihat rapi.
+
+Karakter yang ingin dikembangkan:
+
+- **Openness:** Bersedia mendengarkan keberatan sampai selesai, bukan sampai cukup untuk menyusun usulan berikutnya.
+- **Humility:** Mengakui bahwa usulan sendiri bisa salah sasaran, bukan hanya kurang lengkap.
+- **Accountability:** Membedakan apa yang sudah dijalankan dari apa yang baru disepakati.
+- **Critical thinking:** Memisahkan pertanyaan yang tercampur sebelum menawarkan solusi.
+- **Adaptability:** Mengubah urutan kerja, bukan hanya isi pesan.
+
+**4. Satu relationship habit saya:**
+
+Sebelum mengusulkan solusi, aku akan bertanya lebih dulu apa yang sebenarnya diminta, dan apakah diam di forum berarti setuju.
+
+Aku juga ingin membiasakan diri memeriksa apakah kesepakatan benar-benar dijalankan, bukan hanya menganggapnya selesai karena sudah disepakati. Pengalaman 7–9 November menunjukkan bahwa kesepakatan yang tidak dirawat akan berhenti berjalan tanpa ada yang menyadarinya.
+
+**5. Aturan pribadi saya untuk AI:**
+
+AI boleh membantu mengevaluasi usulan, menunjukkan bagaimana sebuah kalimat terbaca oleh pihak lain, dan mengidentifikasi pertimbangan yang mungkin terlewat.
+
+Namun, AI tidak boleh merumuskan isi kesepakatan, menilai besar kontribusi, menentukan kanal komunikasi, atau menulis kalimat yang menyangkut diri seseorang tanpa persetujuan orang itu.
+
+Aku juga akan mencurigai saran AI yang membuat hasil terlihat lebih tuntas daripada kenyataannya. Kalimat yang lebih halus belum tentu lebih benar.
+
+**Next practice:**
+
+Pada proyek berikutnya, aku akan memisahkan pertanyaan "siapa mengerjakan apa" dari pertanyaan "bagaimana itu dicatat" sejak awal rapat, karena pengalaman semester ini menunjukkan bahwa dua pertanyaan itu tidak bisa diselesaikan dengan satu usulan yang sama.
+
+Aku juga akan menetapkan waktu pemeriksaan rutin untuk dokumen kesepakatan, dan memastikan kanal koreksi yang disepakati benar-benar dipakai, bukan hanya disepakati.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membedakan otoritas R atas isi kesepakatan, S atas kalimat keberatannya, N atas batas kata dan kanal, serta posisiku sebagai penyusun tanpa otoritas memutuskan. Mengakui di depan kelompok bahwa usulan rotasi salah sasaran. |
+| Objective & State | 4 | Mengubah tujuan dari pemerataan beban menjadi penyelesaian laporan dengan catatan yang jujur, setelah memahami bahwa S dan N meminta hal yang berbeda dan tidak bisa diselesaikan dengan satu usulan. |
+| Repertoire, Language & AI | 4 | Prompt asli dengan batasan eksplisit; diagnosis AI diterima, tiga sarannya ditolak karena menghapus dissent, mengarang data, atau mengekspos seseorang; satu saran direvisi agar sesuai waktu rapat. |
+| Response & Adaptation | 4 | Adaptasi berlapis dalam satu rapat: berhenti mengusulkan skema, memisahkan dua pertanyaan, bertanya langsung ke N. Pada 10 November, urutan kerja diubah atas inisiatif sendiri — isi dikonfirmasi sebelum kalimat disusun dan status dibedakan menjadi tiga kategori. |
+| Agreement, Action & Relationship | 3 | Empat kesepakatan dibuat dan dijalankan, dissent S tercatat dalam kalimatnya sendiri, batas N dihormati. Namun log kontribusi tidak diperbarui 7–9 November dan kanal koreksi di dokumen tidak pernah dipakai sampai 10 November. Hubungan dengan N membaik, tetapi belum bisa dipastikan berasal dari perubahan proses. |
+
+**Total: 19 / 20 — Lanjut.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
+
